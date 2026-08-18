@@ -1,0 +1,45 @@
+id: WV110_WV3
+name: WorldView-110 Camera
+acronym: WV110
+type: multispectral
+platform_type: satellite
+platform:
+  - WorldView-3
+operator:
+  - Vantor
+start_date: 2014-08-13
+status: operational
+availability: private
+contributors:
+  - "https://github.com/davemlz"
+references:
+  - "https://vantor.com/resources/worldview-3-datasheet/"
+  - "https://space.oscar.wmo.int/instruments/view/wv110"
+  - "https://space.oscar.wmo.int/satellites/view/worldview_3"
+  - "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-commercial-satellites-cdp-imagery-worldview-3"
+  - "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1977"
+  - "https://www.indexdatabase.de/db/s-single.php?id=46"
+  - "https://vantor.com/company/constellation/"
+notes: >-
+  This record combines the VNIR, SWIR, and CAVIS channels catalogued for
+  WorldView-3. Band identifiers use the channel names published in the Vantor
+  datasheet, with separators normalized to underscores. The two CAVIS
+  Aerosol-3 channels share a nominal spectral interval and are distinguished
+  by the datasheet's standard and P labels. The datasheet does not provide
+  tabular spectral response samples.
+
+data_links:
+  - "https://vantor.com/product/worldview/2d/"
+  - "https://discover.vantor.com/"
+
+extensions:
+
+  spectral:
+    bands: WV110_WV3_BANDS.csv
+
+  imaging:
+    swath_width: 13.1
+
+  cross_links:
+    idb: "https://www.indexdatabase.de/db/s-single.php?id=46"
+    ceos: "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1977"

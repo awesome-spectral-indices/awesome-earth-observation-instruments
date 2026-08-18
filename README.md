@@ -72,6 +72,7 @@ Use the table of contents below to jump directly to available categories and sub
 - [Satellite Instruments](#catalogue-satellite-instruments)
   - [Multispectral](#catalogue-satellite-multispectral)
   - [Hyperspectral](#catalogue-satellite-hyperspectral)
+  - [Other](#catalogue-satellite-other)
 - [Uav Instruments](#catalogue-uav-instruments)
   - [Multispectral](#catalogue-uav-multispectral)
   - [Rgb](#catalogue-uav-rgb)
@@ -104,10 +105,19 @@ Use the table of contents below to jump directly to available categories and sub
 | [OLI_L8](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/OLI_L8) | Operational Land Imager | Landsat 8 | **operational :white_check_mark:** | [:link: link](https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC08_C02_T1_L2) | [:link: link](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2) |
 | [SLSTR_S3A](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/SLSTR_S3A) | Sea and Land Surface Temperature Radiometer | Sentinel-3A | **operational :white_check_mark:** |  | [:link: link](https://planetarycomputer.microsoft.com/dataset/sentinel-3-synergy-syn-l2-netcdf) |
 | [SLSTR_S3B](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/SLSTR_S3B) | Sea and Land Surface Temperature Radiometer | Sentinel-3B | **operational :white_check_mark:** |  | [:link: link](https://planetarycomputer.microsoft.com/dataset/sentinel-3-synergy-syn-l2-netcdf) |
+| [SPACEVIEW110_WV4](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/SPACEVIEW110_WV4) | SpaceView-110 Imaging System | WorldView-4 | **retired :no_entry:** |  |  |
 | [TIRS2_L9](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/TIRS2_L9) | Thermal Infrared Sensor 2 | Landsat 9 | **operational :white_check_mark:** | [:link: link](https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC09_C02_T1_L2) | [:link: link](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2) |
 | [TIRS_L8](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/TIRS_L8) | Thermal Infrared Sensor | Landsat 8 | **operational :white_check_mark:** | [:link: link](https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LC08_C02_T1_L2) | [:link: link](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2) |
 | [TM_L4](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/TM_L4) | Thematic Mapper | Landsat 4 | **retired :no_entry:** | [:link: link](https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LT04_C02_T1_L2) | [:link: link](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2) |
 | [TM_L5](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/TM_L5) | Thematic Mapper | Landsat 5 | **retired :no_entry:** | [:link: link](https://developers.google.com/earth-engine/datasets/catalog/LANDSAT_LT05_C02_T1_L2) | [:link: link](https://planetarycomputer.microsoft.com/dataset/landsat-c2-l2) |
+| [WV110_WV2](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/WV110_WV2) | WorldView-110 Camera | WorldView-2 | **operational :white_check_mark:** |  |  |
+| [WV110_WV3](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/WV110_WV3) | WorldView-110 Camera | WorldView-3 | **operational :white_check_mark:** |  |  |
+| [WVL1](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/WVL1) | WorldView-Legion Camera | WorldView Legion-1 | **operational :white_check_mark:** |  |  |
+| [WVL2](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/WVL2) | WorldView-Legion Camera | WorldView Legion-2 | **operational :white_check_mark:** |  |  |
+| [WVL3](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/WVL3) | WorldView-Legion Camera | WorldView Legion-3 | **operational :white_check_mark:** |  |  |
+| [WVL4](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/WVL4) | WorldView-Legion Camera | WorldView Legion-4 | **operational :white_check_mark:** |  |  |
+| [WVL5](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/WVL5) | WorldView-Legion Camera | WorldView Legion-5 | **operational :white_check_mark:** |  |  |
+| [WVL6](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/WVL6) | WorldView-Legion Camera | WorldView Legion-6 | **operational :white_check_mark:** |  |  |
 
 <a id="catalogue-satellite-hyperspectral"></a>
 
@@ -116,6 +126,14 @@ Use the table of contents below to jump directly to available categories and sub
 | Id | Name | Platforms | Status | Earth Engine | Planetary Computer |
 | --- | --- | --- | --- | --- | --- |
 | [EMIT](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/EMIT) | Earth Surface Mineral Dust Source Investigation | ISS | **operational :white_check_mark:** | [:link: link](https://developers.google.com/earth-engine/datasets/catalog/NASA_EMIT_L2A_RFL) |  |
+
+<a id="catalogue-satellite-other"></a>
+
+### Other
+
+| Id | Name | Platforms | Status | Earth Engine | Planetary Computer |
+| --- | --- | --- | --- | --- | --- |
+| [WV60_WV1](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/WV60_WV1) | WorldView-60 Camera | WorldView-1 | **operational :white_check_mark:** |  |  |
 
 <a id="catalogue-uav-instruments"></a>
 

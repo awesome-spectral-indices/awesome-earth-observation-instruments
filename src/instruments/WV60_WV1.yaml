@@ -1,0 +1,40 @@
+id: WV60_WV1
+name: WorldView-60 Camera
+acronym: WV60
+type: other
+platform_type: satellite
+platform:
+  - WorldView-1
+operator:
+  - Vantor
+start_date: 2007-09-18
+status: operational
+availability: private
+contributors:
+  - "https://github.com/davemlz"
+references:
+  - "https://vantor.com/resources/worldview-1-datasheet/"
+  - "https://space.oscar.wmo.int/instruments/view/wv60"
+  - "https://space.oscar.wmo.int/satellites/view/worldview_1"
+  - "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1969"
+  - "https://vantor.com/company/constellation/"
+notes: >-
+  WV60 is a panchromatic-only pushbroom camera. Its nominal band interval,
+  nadir ground sample distance, and swath width follow the current Vantor
+  WorldView-1 datasheet. The datasheet does not provide a tabular spectral
+  response function.
+
+data_links:
+  - "https://vantor.com/product/worldview/2d/"
+  - "https://discover.vantor.com/"
+
+extensions:
+
+  spectral:
+    bands: WV60_WV1_BANDS.csv
+
+  imaging:
+    swath_width: 17.7
+
+  cross_links:
+    ceos: "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1969"

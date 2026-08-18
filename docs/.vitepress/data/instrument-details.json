@@ -11892,6 +11892,179 @@
       }
     ]
   },
+  "SPACEVIEW110_WV4": {
+    "id": "SPACEVIEW110_WV4",
+    "summary": "SPACEVIEW110_WV4 (SpaceView-110 Imaging System) is a retired multispectral instrument operated by Maxar on WorldView-4. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "SPACEVIEW110_WV4"
+      },
+      {
+        "label": "Name",
+        "value": "SpaceView-110 Imaging System"
+      },
+      {
+        "label": "Acronym",
+        "value": "SpaceView-110"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "WorldView-4"
+      },
+      {
+        "label": "Operator",
+        "value": "Maxar"
+      },
+      {
+        "label": "Start date",
+        "value": "2016-11-11"
+      },
+      {
+        "label": "End date",
+        "value": "2019-01-07"
+      },
+      {
+        "label": "Status",
+        "value": "retired"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "SpaceView-110 Imaging System",
+      "acronym": "SpaceView-110",
+      "type": "multispectral",
+      "status": "retired",
+      "start_date": "2016-11-11",
+      "end_date": "2019-01-07"
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "5"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "480-850 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "35-350 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "0.31-1.24 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "625",
+        "bandwidth": "350",
+        "common_name": "pan",
+        "gsd": "0.31",
+        "description": "Panchromatic",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 625 350 pan 0.31 panchromatic  "
+      },
+      {
+        "id": "BLUE",
+        "center_wavelength": "480",
+        "bandwidth": "60",
+        "common_name": "blue",
+        "gsd": "1.24",
+        "description": "Blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "blue 480 60 blue 1.24 blue  "
+      },
+      {
+        "id": "GREEN",
+        "center_wavelength": "545",
+        "bandwidth": "70",
+        "common_name": "green",
+        "gsd": "1.24",
+        "description": "Green",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "green 545 70 green 1.24 green  "
+      },
+      {
+        "id": "RED",
+        "center_wavelength": "672.5",
+        "bandwidth": "35",
+        "common_name": "red",
+        "gsd": "1.24",
+        "description": "Red",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red 672.5 35 red 1.24 red  "
+      },
+      {
+        "id": "NIR",
+        "center_wavelength": "850",
+        "bandwidth": "140",
+        "common_name": "nir08",
+        "gsd": "1.24",
+        "description": "Near infrared",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "nir 850 140 nir08 1.24 near infrared  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "13.2"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1976"
+      }
+    ],
+    "related": [],
+    "data_links": [
+      {
+        "url": "https://vantor.com/product/worldview/2d/"
+      },
+      {
+        "url": "https://discover.vantor.com/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://vantor.com/resources/worldview-4-datasheet/"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/instruments/view/spaceview_110"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/worldview_4"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1976"
+      }
+    ]
+  },
   "TIRS2_L9": {
     "id": "TIRS2_L9",
     "summary": "TIRS2_L9 (Thermal Infrared Sensor 2) is an operational multispectral instrument operated by NASA, USGS on Landsat 9. It is associated with a satellite platform and has public data availability.",
@@ -12803,6 +12976,2364 @@
       },
       {
         "url": "https://ntrs.nasa.gov/api/citations/19830013201/downloads/19830013201.pdf"
+      }
+    ]
+  },
+  "WV110_WV2": {
+    "id": "WV110_WV2",
+    "summary": "WV110_WV2 (WorldView-110 Camera) is an operational multispectral instrument operated by Vantor on WorldView-2. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "WV110_WV2"
+      },
+      {
+        "label": "Name",
+        "value": "WorldView-110 Camera"
+      },
+      {
+        "label": "Acronym",
+        "value": "WV110"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "WorldView-2"
+      },
+      {
+        "label": "Operator",
+        "value": "Vantor"
+      },
+      {
+        "label": "Start date",
+        "value": "2009-10-08"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "WorldView-110 Camera",
+      "acronym": "WV110",
+      "type": "multispectral",
+      "status": "operational",
+      "start_date": "2009-10-08",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "9"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "425-950 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "40-350 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "0.46-1.85 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "625",
+        "bandwidth": "350",
+        "common_name": "pan",
+        "gsd": "0.46",
+        "description": "Panchromatic",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 625 350 pan 0.46 panchromatic  "
+      },
+      {
+        "id": "COASTAL",
+        "center_wavelength": "425",
+        "bandwidth": "50",
+        "common_name": "coastal",
+        "gsd": "1.85",
+        "description": "Coastal",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "coastal 425 50 coastal 1.85 coastal  "
+      },
+      {
+        "id": "BLUE",
+        "center_wavelength": "480",
+        "bandwidth": "60",
+        "common_name": "blue",
+        "gsd": "1.85",
+        "description": "Blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "blue 480 60 blue 1.85 blue  "
+      },
+      {
+        "id": "GREEN",
+        "center_wavelength": "545",
+        "bandwidth": "70",
+        "common_name": "green",
+        "gsd": "1.85",
+        "description": "Green",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "green 545 70 green 1.85 green  "
+      },
+      {
+        "id": "YELLOW",
+        "center_wavelength": "605",
+        "bandwidth": "40",
+        "common_name": "yellow",
+        "gsd": "1.85",
+        "description": "Yellow",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "yellow 605 40 yellow 1.85 yellow  "
+      },
+      {
+        "id": "RED",
+        "center_wavelength": "660",
+        "bandwidth": "60",
+        "common_name": "red",
+        "gsd": "1.85",
+        "description": "Red",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red 660 60 red 1.85 red  "
+      },
+      {
+        "id": "RED_EDGE",
+        "center_wavelength": "725",
+        "bandwidth": "40",
+        "common_name": "rededge",
+        "gsd": "1.85",
+        "description": "Red edge",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red_edge 725 40 rededge 1.85 red edge  "
+      },
+      {
+        "id": "NIR_1",
+        "center_wavelength": "832.5",
+        "bandwidth": "125",
+        "common_name": "nir08",
+        "gsd": "1.85",
+        "description": "Near infrared 1",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "nir_1 832.5 125 nir08 1.85 near infrared 1  "
+      },
+      {
+        "id": "NIR_2",
+        "center_wavelength": "950",
+        "bandwidth": "180",
+        "common_name": "nir09",
+        "gsd": "1.85",
+        "description": "Near infrared 2",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "nir_2 950 180 nir09 1.85 near infrared 2  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "16.4"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "IndexDataBase",
+        "url": "https://www.indexdatabase.de/db/s-single.php?id=40"
+      },
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1766"
+      }
+    ],
+    "related": [
+      {
+        "id": "WV110_WV3",
+        "name": "WorldView-110 Camera",
+        "platform": "WorldView-3",
+        "href": "/instruments/WV110_WV3",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://vantor.com/product/worldview/2d/"
+      },
+      {
+        "url": "https://discover.vantor.com/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://vantor.com/resources/worldview-2-datasheet/"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/instruments/view/wv110"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/worldview_2"
+      },
+      {
+        "url": "https://vantor.com/company/constellation/"
+      },
+      {
+        "url": "https://www.indexdatabase.de/db/s-single.php?id=40"
+      }
+    ]
+  },
+  "WV110_WV3": {
+    "id": "WV110_WV3",
+    "summary": "WV110_WV3 (WorldView-110 Camera) is an operational multispectral instrument operated by Vantor on WorldView-3. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "WV110_WV3"
+      },
+      {
+        "label": "Name",
+        "value": "WorldView-110 Camera"
+      },
+      {
+        "label": "Acronym",
+        "value": "WV110"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "WorldView-3"
+      },
+      {
+        "label": "Operator",
+        "value": "Vantor"
+      },
+      {
+        "label": "Start date",
+        "value": "2014-08-13"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "WorldView-110 Camera",
+      "acronym": "WV110",
+      "type": "multispectral",
+      "status": "operational",
+      "start_date": "2014-08-13",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "29"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "412.5-2329 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "15-350 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "0.31-30 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "625",
+        "bandwidth": "350",
+        "common_name": "pan",
+        "gsd": "0.31",
+        "description": "Panchromatic",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 625 350 pan 0.31 panchromatic  "
+      },
+      {
+        "id": "COASTAL",
+        "center_wavelength": "425.5",
+        "bandwidth": "57",
+        "common_name": "coastal",
+        "gsd": "1.24",
+        "description": "Coastal",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "coastal 425.5 57 coastal 1.24 coastal  "
+      },
+      {
+        "id": "BLUE",
+        "center_wavelength": "481",
+        "bandwidth": "72",
+        "common_name": "blue",
+        "gsd": "1.24",
+        "description": "Blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "blue 481 72 blue 1.24 blue  "
+      },
+      {
+        "id": "GREEN",
+        "center_wavelength": "546.5",
+        "bandwidth": "79",
+        "common_name": "green",
+        "gsd": "1.24",
+        "description": "Green",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "green 546.5 79 green 1.24 green  "
+      },
+      {
+        "id": "YELLOW",
+        "center_wavelength": "604.5",
+        "bandwidth": "49",
+        "common_name": "yellow",
+        "gsd": "1.24",
+        "description": "Yellow",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "yellow 604.5 49 yellow 1.24 yellow  "
+      },
+      {
+        "id": "RED",
+        "center_wavelength": "661",
+        "bandwidth": "70",
+        "common_name": "red",
+        "gsd": "1.24",
+        "description": "Red",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red 661 70 red 1.24 red  "
+      },
+      {
+        "id": "RED_EDGE",
+        "center_wavelength": "723.5",
+        "bandwidth": "51",
+        "common_name": "rededge",
+        "gsd": "1.24",
+        "description": "Red edge",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red_edge 723.5 51 rededge 1.24 red edge  "
+      },
+      {
+        "id": "NIR_1",
+        "center_wavelength": "832",
+        "bandwidth": "134",
+        "common_name": "nir08",
+        "gsd": "1.24",
+        "description": "Near infrared 1",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "nir_1 832 134 nir08 1.24 near infrared 1  "
+      },
+      {
+        "id": "NIR_2",
+        "center_wavelength": "948",
+        "bandwidth": "182",
+        "common_name": "nir09",
+        "gsd": "1.24",
+        "description": "Near infrared 2",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "nir_2 948 182 nir09 1.24 near infrared 2  "
+      },
+      {
+        "id": "SWIR_1",
+        "center_wavelength": "1209.5",
+        "bandwidth": "51",
+        "common_name": "",
+        "gsd": "3.7",
+        "description": "Short-wave infrared 1",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "swir_1 1209.5 51  3.7 short-wave infrared 1  "
+      },
+      {
+        "id": "SWIR_2",
+        "center_wavelength": "1572",
+        "bandwidth": "52",
+        "common_name": "swir16",
+        "gsd": "3.7",
+        "description": "Short-wave infrared 2",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "swir_2 1572 52 swir16 3.7 short-wave infrared 2  "
+      },
+      {
+        "id": "SWIR_3",
+        "center_wavelength": "1661",
+        "bandwidth": "50",
+        "common_name": "",
+        "gsd": "3.7",
+        "description": "Short-wave infrared 3",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "swir_3 1661 50  3.7 short-wave infrared 3  "
+      },
+      {
+        "id": "SWIR_4",
+        "center_wavelength": "1730.5",
+        "bandwidth": "57",
+        "common_name": "",
+        "gsd": "3.7",
+        "description": "Short-wave infrared 4",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "swir_4 1730.5 57  3.7 short-wave infrared 4  "
+      },
+      {
+        "id": "SWIR_5",
+        "center_wavelength": "2164",
+        "bandwidth": "54",
+        "common_name": "",
+        "gsd": "3.7",
+        "description": "Short-wave infrared 5",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "swir_5 2164 54  3.7 short-wave infrared 5  "
+      },
+      {
+        "id": "SWIR_6",
+        "center_wavelength": "2203",
+        "bandwidth": "58",
+        "common_name": "swir22",
+        "gsd": "3.7",
+        "description": "Short-wave infrared 6",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "swir_6 2203 58 swir22 3.7 short-wave infrared 6  "
+      },
+      {
+        "id": "SWIR_7",
+        "center_wavelength": "2260",
+        "bandwidth": "64",
+        "common_name": "",
+        "gsd": "3.7",
+        "description": "Short-wave infrared 7",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "swir_7 2260 64  3.7 short-wave infrared 7  "
+      },
+      {
+        "id": "SWIR_8",
+        "center_wavelength": "2329",
+        "bandwidth": "88",
+        "common_name": "",
+        "gsd": "3.7",
+        "description": "Short-wave infrared 8",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "swir_8 2329 88  3.7 short-wave infrared 8  "
+      },
+      {
+        "id": "CAVIS_DESERT_CLOUDS",
+        "center_wavelength": "412.5",
+        "bandwidth": "15",
+        "common_name": "",
+        "gsd": "30",
+        "description": "CAVIS desert clouds",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "cavis_desert_clouds 412.5 15  30 cavis desert clouds  "
+      },
+      {
+        "id": "CAVIS_AEROSOL_1",
+        "center_wavelength": "484",
+        "bandwidth": "50",
+        "common_name": "",
+        "gsd": "30",
+        "description": "CAVIS aerosol 1",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "cavis_aerosol_1 484 50  30 cavis aerosol 1  "
+      },
+      {
+        "id": "CAVIS_GREEN",
+        "center_wavelength": "555",
+        "bandwidth": "60",
+        "common_name": "",
+        "gsd": "30",
+        "description": "CAVIS green",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "cavis_green 555 60  30 cavis green  "
+      },
+      {
+        "id": "CAVIS_AEROSOL_2",
+        "center_wavelength": "660",
+        "bandwidth": "50",
+        "common_name": "",
+        "gsd": "30",
+        "description": "CAVIS aerosol 2",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "cavis_aerosol_2 660 50  30 cavis aerosol 2  "
+      },
+      {
+        "id": "CAVIS_WATER_1",
+        "center_wavelength": "865",
+        "bandwidth": "40",
+        "common_name": "",
+        "gsd": "30",
+        "description": "CAVIS water 1",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "cavis_water_1 865 40  30 cavis water 1  "
+      },
+      {
+        "id": "CAVIS_WATER_2",
+        "center_wavelength": "912",
+        "bandwidth": "30",
+        "common_name": "",
+        "gsd": "30",
+        "description": "CAVIS water 2",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "cavis_water_2 912 30  30 cavis water 2  "
+      },
+      {
+        "id": "CAVIS_WATER_3",
+        "center_wavelength": "947.5",
+        "bandwidth": "35",
+        "common_name": "",
+        "gsd": "30",
+        "description": "CAVIS water 3",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "cavis_water_3 947.5 35  30 cavis water 3  "
+      },
+      {
+        "id": "CAVIS_NDVI_SWIR",
+        "center_wavelength": "1236",
+        "bandwidth": "32",
+        "common_name": "",
+        "gsd": "30",
+        "description": "CAVIS NDVI-SWIR",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "cavis_ndvi_swir 1236 32  30 cavis ndvi-swir  "
+      },
+      {
+        "id": "CAVIS_CIRRUS",
+        "center_wavelength": "1385",
+        "bandwidth": "40",
+        "common_name": "cirrus",
+        "gsd": "30",
+        "description": "CAVIS cirrus",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "cavis_cirrus 1385 40 cirrus 30 cavis cirrus  "
+      },
+      {
+        "id": "CAVIS_SNOW",
+        "center_wavelength": "1650",
+        "bandwidth": "60",
+        "common_name": "",
+        "gsd": "30",
+        "description": "CAVIS snow",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "cavis_snow 1650 60  30 cavis snow  "
+      },
+      {
+        "id": "CAVIS_AEROSOL_3",
+        "center_wavelength": "2175",
+        "bandwidth": "140",
+        "common_name": "",
+        "gsd": "30",
+        "description": "CAVIS aerosol 3",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "cavis_aerosol_3 2175 140  30 cavis aerosol 3  "
+      },
+      {
+        "id": "CAVIS_AEROSOL_3_P",
+        "center_wavelength": "2175",
+        "bandwidth": "140",
+        "common_name": "",
+        "gsd": "30",
+        "description": "CAVIS aerosol 3 P",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "cavis_aerosol_3_p 2175 140  30 cavis aerosol 3 p  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "13.1"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "IndexDataBase",
+        "url": "https://www.indexdatabase.de/db/s-single.php?id=46"
+      },
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1977"
+      }
+    ],
+    "related": [
+      {
+        "id": "WV110_WV2",
+        "name": "WorldView-110 Camera",
+        "platform": "WorldView-2",
+        "href": "/instruments/WV110_WV2",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://vantor.com/product/worldview/2d/"
+      },
+      {
+        "url": "https://discover.vantor.com/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://vantor.com/resources/worldview-3-datasheet/"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/instruments/view/wv110"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/worldview_3"
+      },
+      {
+        "url": "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-commercial-satellites-cdp-imagery-worldview-3"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1977"
+      },
+      {
+        "url": "https://www.indexdatabase.de/db/s-single.php?id=46"
+      },
+      {
+        "url": "https://vantor.com/company/constellation/"
+      }
+    ]
+  },
+  "WV60_WV1": {
+    "id": "WV60_WV1",
+    "summary": "WV60_WV1 (WorldView-60 Camera) is an operational other instrument operated by Vantor on WorldView-1. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "WV60_WV1"
+      },
+      {
+        "label": "Name",
+        "value": "WorldView-60 Camera"
+      },
+      {
+        "label": "Acronym",
+        "value": "WV60"
+      },
+      {
+        "label": "Type",
+        "value": "other"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "WorldView-1"
+      },
+      {
+        "label": "Operator",
+        "value": "Vantor"
+      },
+      {
+        "label": "Start date",
+        "value": "2007-09-18"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "WorldView-60 Camera",
+      "acronym": "WV60",
+      "type": "other",
+      "status": "operational",
+      "start_date": "2007-09-18",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "1"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "650 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "500 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "0.5 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "650",
+        "bandwidth": "500",
+        "common_name": "pan",
+        "gsd": "0.5",
+        "description": "Panchromatic",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 650 500 pan 0.5 panchromatic  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "17.7"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1969"
+      }
+    ],
+    "related": [],
+    "data_links": [
+      {
+        "url": "https://vantor.com/product/worldview/2d/"
+      },
+      {
+        "url": "https://discover.vantor.com/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://vantor.com/resources/worldview-1-datasheet/"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/instruments/view/wv60"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/worldview_1"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1969"
+      },
+      {
+        "url": "https://vantor.com/company/constellation/"
+      }
+    ]
+  },
+  "WVL1": {
+    "id": "WVL1",
+    "summary": "WVL1 (WorldView-Legion Camera) is an operational multispectral instrument operated by Vantor on WorldView Legion-1. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "WVL1"
+      },
+      {
+        "label": "Name",
+        "value": "WorldView-Legion Camera"
+      },
+      {
+        "label": "Acronym",
+        "value": "WVL"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "WorldView Legion-1"
+      },
+      {
+        "label": "Operator",
+        "value": "Vantor"
+      },
+      {
+        "label": "Start date",
+        "value": "2024-05-02"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "WorldView-Legion Camera",
+      "acronym": "WVL",
+      "type": "multispectral",
+      "status": "operational",
+      "start_date": "2024-05-02",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "9"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "425-832.5 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "20-350 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "0.34-1.36 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "625",
+        "bandwidth": "350",
+        "common_name": "pan",
+        "gsd": "0.34",
+        "description": "Panchromatic",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 625 350 pan 0.34 panchromatic  "
+      },
+      {
+        "id": "COASTAL_BLUE",
+        "center_wavelength": "425",
+        "bandwidth": "50",
+        "common_name": "coastal",
+        "gsd": "1.36",
+        "description": "Coastal blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "coastal_blue 425 50 coastal 1.36 coastal blue  "
+      },
+      {
+        "id": "BLUE",
+        "center_wavelength": "480",
+        "bandwidth": "60",
+        "common_name": "blue",
+        "gsd": "1.36",
+        "description": "Blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "blue 480 60 blue 1.36 blue  "
+      },
+      {
+        "id": "GREEN",
+        "center_wavelength": "545",
+        "bandwidth": "70",
+        "common_name": "green",
+        "gsd": "1.36",
+        "description": "Green",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "green 545 70 green 1.36 green  "
+      },
+      {
+        "id": "YELLOW",
+        "center_wavelength": "605",
+        "bandwidth": "40",
+        "common_name": "yellow",
+        "gsd": "1.36",
+        "description": "Yellow",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "yellow 605 40 yellow 1.36 yellow  "
+      },
+      {
+        "id": "RED",
+        "center_wavelength": "660",
+        "bandwidth": "60",
+        "common_name": "red",
+        "gsd": "1.36",
+        "description": "Red",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red 660 60 red 1.36 red  "
+      },
+      {
+        "id": "RED_EDGE_1",
+        "center_wavelength": "705",
+        "bandwidth": "20",
+        "common_name": "rededge071",
+        "gsd": "1.36",
+        "description": "Red edge 1",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red_edge_1 705 20 rededge071 1.36 red edge 1  "
+      },
+      {
+        "id": "RED_EDGE_2",
+        "center_wavelength": "740",
+        "bandwidth": "20",
+        "common_name": "rededge075",
+        "gsd": "1.36",
+        "description": "Red edge 2",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red_edge_2 740 20 rededge075 1.36 red edge 2  "
+      },
+      {
+        "id": "NIR",
+        "center_wavelength": "832.5",
+        "bandwidth": "125",
+        "common_name": "nir08",
+        "gsd": "1.36",
+        "description": "Near infrared",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "nir 832.5 125 nir08 1.36 near infrared  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "10"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
+      }
+    ],
+    "related": [
+      {
+        "id": "WVL2",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-2",
+        "href": "/instruments/WVL2",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL3",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-3",
+        "href": "/instruments/WVL3",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL4",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-4",
+        "href": "/instruments/WVL4",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL5",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-5",
+        "href": "/instruments/WVL5",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL6",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-6",
+        "href": "/instruments/WVL6",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://vantor.com/product/worldview/2d/"
+      },
+      {
+        "url": "https://discover.vantor.com/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://vantor.com/resources/worldview-legion-datasheet/"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/instruments/view/spaceview_ng"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/worldview_legion_1"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
+      },
+      {
+        "url": "https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/"
+      },
+      {
+        "url": "https://vantor.com/blog/first-two-worldview-legion-spacecraft-performing-well-after-launch/"
+      },
+      {
+        "url": "https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
+      }
+    ]
+  },
+  "WVL2": {
+    "id": "WVL2",
+    "summary": "WVL2 (WorldView-Legion Camera) is an operational multispectral instrument operated by Vantor on WorldView Legion-2. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "WVL2"
+      },
+      {
+        "label": "Name",
+        "value": "WorldView-Legion Camera"
+      },
+      {
+        "label": "Acronym",
+        "value": "WVL"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "WorldView Legion-2"
+      },
+      {
+        "label": "Operator",
+        "value": "Vantor"
+      },
+      {
+        "label": "Start date",
+        "value": "2024-05-02"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "WorldView-Legion Camera",
+      "acronym": "WVL",
+      "type": "multispectral",
+      "status": "operational",
+      "start_date": "2024-05-02",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "9"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "425-832.5 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "20-350 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "0.34-1.36 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "625",
+        "bandwidth": "350",
+        "common_name": "pan",
+        "gsd": "0.34",
+        "description": "Panchromatic",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 625 350 pan 0.34 panchromatic  "
+      },
+      {
+        "id": "COASTAL_BLUE",
+        "center_wavelength": "425",
+        "bandwidth": "50",
+        "common_name": "coastal",
+        "gsd": "1.36",
+        "description": "Coastal blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "coastal_blue 425 50 coastal 1.36 coastal blue  "
+      },
+      {
+        "id": "BLUE",
+        "center_wavelength": "480",
+        "bandwidth": "60",
+        "common_name": "blue",
+        "gsd": "1.36",
+        "description": "Blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "blue 480 60 blue 1.36 blue  "
+      },
+      {
+        "id": "GREEN",
+        "center_wavelength": "545",
+        "bandwidth": "70",
+        "common_name": "green",
+        "gsd": "1.36",
+        "description": "Green",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "green 545 70 green 1.36 green  "
+      },
+      {
+        "id": "YELLOW",
+        "center_wavelength": "605",
+        "bandwidth": "40",
+        "common_name": "yellow",
+        "gsd": "1.36",
+        "description": "Yellow",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "yellow 605 40 yellow 1.36 yellow  "
+      },
+      {
+        "id": "RED",
+        "center_wavelength": "660",
+        "bandwidth": "60",
+        "common_name": "red",
+        "gsd": "1.36",
+        "description": "Red",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red 660 60 red 1.36 red  "
+      },
+      {
+        "id": "RED_EDGE_1",
+        "center_wavelength": "705",
+        "bandwidth": "20",
+        "common_name": "rededge071",
+        "gsd": "1.36",
+        "description": "Red edge 1",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red_edge_1 705 20 rededge071 1.36 red edge 1  "
+      },
+      {
+        "id": "RED_EDGE_2",
+        "center_wavelength": "740",
+        "bandwidth": "20",
+        "common_name": "rededge075",
+        "gsd": "1.36",
+        "description": "Red edge 2",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red_edge_2 740 20 rededge075 1.36 red edge 2  "
+      },
+      {
+        "id": "NIR",
+        "center_wavelength": "832.5",
+        "bandwidth": "125",
+        "common_name": "nir08",
+        "gsd": "1.36",
+        "description": "Near infrared",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "nir 832.5 125 nir08 1.36 near infrared  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "10"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
+      }
+    ],
+    "related": [
+      {
+        "id": "WVL1",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-1",
+        "href": "/instruments/WVL1",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL3",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-3",
+        "href": "/instruments/WVL3",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL4",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-4",
+        "href": "/instruments/WVL4",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL5",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-5",
+        "href": "/instruments/WVL5",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL6",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-6",
+        "href": "/instruments/WVL6",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://vantor.com/product/worldview/2d/"
+      },
+      {
+        "url": "https://discover.vantor.com/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://vantor.com/resources/worldview-legion-datasheet/"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/instruments/view/spaceview_ng"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/worldview_legion_2"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
+      },
+      {
+        "url": "https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/"
+      },
+      {
+        "url": "https://vantor.com/blog/first-two-worldview-legion-spacecraft-performing-well-after-launch/"
+      },
+      {
+        "url": "https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
+      }
+    ]
+  },
+  "WVL3": {
+    "id": "WVL3",
+    "summary": "WVL3 (WorldView-Legion Camera) is an operational multispectral instrument operated by Vantor on WorldView Legion-3. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "WVL3"
+      },
+      {
+        "label": "Name",
+        "value": "WorldView-Legion Camera"
+      },
+      {
+        "label": "Acronym",
+        "value": "WVL"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "WorldView Legion-3"
+      },
+      {
+        "label": "Operator",
+        "value": "Vantor"
+      },
+      {
+        "label": "Start date",
+        "value": "2024-08-15"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "WorldView-Legion Camera",
+      "acronym": "WVL",
+      "type": "multispectral",
+      "status": "operational",
+      "start_date": "2024-08-15",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "9"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "425-832.5 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "20-350 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "0.34-1.36 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "625",
+        "bandwidth": "350",
+        "common_name": "pan",
+        "gsd": "0.34",
+        "description": "Panchromatic",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 625 350 pan 0.34 panchromatic  "
+      },
+      {
+        "id": "COASTAL_BLUE",
+        "center_wavelength": "425",
+        "bandwidth": "50",
+        "common_name": "coastal",
+        "gsd": "1.36",
+        "description": "Coastal blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "coastal_blue 425 50 coastal 1.36 coastal blue  "
+      },
+      {
+        "id": "BLUE",
+        "center_wavelength": "480",
+        "bandwidth": "60",
+        "common_name": "blue",
+        "gsd": "1.36",
+        "description": "Blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "blue 480 60 blue 1.36 blue  "
+      },
+      {
+        "id": "GREEN",
+        "center_wavelength": "545",
+        "bandwidth": "70",
+        "common_name": "green",
+        "gsd": "1.36",
+        "description": "Green",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "green 545 70 green 1.36 green  "
+      },
+      {
+        "id": "YELLOW",
+        "center_wavelength": "605",
+        "bandwidth": "40",
+        "common_name": "yellow",
+        "gsd": "1.36",
+        "description": "Yellow",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "yellow 605 40 yellow 1.36 yellow  "
+      },
+      {
+        "id": "RED",
+        "center_wavelength": "660",
+        "bandwidth": "60",
+        "common_name": "red",
+        "gsd": "1.36",
+        "description": "Red",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red 660 60 red 1.36 red  "
+      },
+      {
+        "id": "RED_EDGE_1",
+        "center_wavelength": "705",
+        "bandwidth": "20",
+        "common_name": "rededge071",
+        "gsd": "1.36",
+        "description": "Red edge 1",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red_edge_1 705 20 rededge071 1.36 red edge 1  "
+      },
+      {
+        "id": "RED_EDGE_2",
+        "center_wavelength": "740",
+        "bandwidth": "20",
+        "common_name": "rededge075",
+        "gsd": "1.36",
+        "description": "Red edge 2",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red_edge_2 740 20 rededge075 1.36 red edge 2  "
+      },
+      {
+        "id": "NIR",
+        "center_wavelength": "832.5",
+        "bandwidth": "125",
+        "common_name": "nir08",
+        "gsd": "1.36",
+        "description": "Near infrared",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "nir 832.5 125 nir08 1.36 near infrared  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "10"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
+      }
+    ],
+    "related": [
+      {
+        "id": "WVL1",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-1",
+        "href": "/instruments/WVL1",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL2",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-2",
+        "href": "/instruments/WVL2",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL4",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-4",
+        "href": "/instruments/WVL4",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL5",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-5",
+        "href": "/instruments/WVL5",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL6",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-6",
+        "href": "/instruments/WVL6",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://vantor.com/product/worldview/2d/"
+      },
+      {
+        "url": "https://discover.vantor.com/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://vantor.com/resources/worldview-legion-datasheet/"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/instruments/view/spaceview_ng"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/worldview_legion_3"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
+      },
+      {
+        "url": "https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/"
+      },
+      {
+        "url": "https://vantor.com/blog/maxars-third-and-fourth-worldview-legion-satellites-performing-well-after-launch/"
+      },
+      {
+        "url": "https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
+      }
+    ]
+  },
+  "WVL4": {
+    "id": "WVL4",
+    "summary": "WVL4 (WorldView-Legion Camera) is an operational multispectral instrument operated by Vantor on WorldView Legion-4. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "WVL4"
+      },
+      {
+        "label": "Name",
+        "value": "WorldView-Legion Camera"
+      },
+      {
+        "label": "Acronym",
+        "value": "WVL"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "WorldView Legion-4"
+      },
+      {
+        "label": "Operator",
+        "value": "Vantor"
+      },
+      {
+        "label": "Start date",
+        "value": "2024-08-15"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "WorldView-Legion Camera",
+      "acronym": "WVL",
+      "type": "multispectral",
+      "status": "operational",
+      "start_date": "2024-08-15",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "9"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "425-832.5 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "20-350 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "0.34-1.36 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "625",
+        "bandwidth": "350",
+        "common_name": "pan",
+        "gsd": "0.34",
+        "description": "Panchromatic",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 625 350 pan 0.34 panchromatic  "
+      },
+      {
+        "id": "COASTAL_BLUE",
+        "center_wavelength": "425",
+        "bandwidth": "50",
+        "common_name": "coastal",
+        "gsd": "1.36",
+        "description": "Coastal blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "coastal_blue 425 50 coastal 1.36 coastal blue  "
+      },
+      {
+        "id": "BLUE",
+        "center_wavelength": "480",
+        "bandwidth": "60",
+        "common_name": "blue",
+        "gsd": "1.36",
+        "description": "Blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "blue 480 60 blue 1.36 blue  "
+      },
+      {
+        "id": "GREEN",
+        "center_wavelength": "545",
+        "bandwidth": "70",
+        "common_name": "green",
+        "gsd": "1.36",
+        "description": "Green",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "green 545 70 green 1.36 green  "
+      },
+      {
+        "id": "YELLOW",
+        "center_wavelength": "605",
+        "bandwidth": "40",
+        "common_name": "yellow",
+        "gsd": "1.36",
+        "description": "Yellow",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "yellow 605 40 yellow 1.36 yellow  "
+      },
+      {
+        "id": "RED",
+        "center_wavelength": "660",
+        "bandwidth": "60",
+        "common_name": "red",
+        "gsd": "1.36",
+        "description": "Red",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red 660 60 red 1.36 red  "
+      },
+      {
+        "id": "RED_EDGE_1",
+        "center_wavelength": "705",
+        "bandwidth": "20",
+        "common_name": "rededge071",
+        "gsd": "1.36",
+        "description": "Red edge 1",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red_edge_1 705 20 rededge071 1.36 red edge 1  "
+      },
+      {
+        "id": "RED_EDGE_2",
+        "center_wavelength": "740",
+        "bandwidth": "20",
+        "common_name": "rededge075",
+        "gsd": "1.36",
+        "description": "Red edge 2",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red_edge_2 740 20 rededge075 1.36 red edge 2  "
+      },
+      {
+        "id": "NIR",
+        "center_wavelength": "832.5",
+        "bandwidth": "125",
+        "common_name": "nir08",
+        "gsd": "1.36",
+        "description": "Near infrared",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "nir 832.5 125 nir08 1.36 near infrared  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "10"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
+      }
+    ],
+    "related": [
+      {
+        "id": "WVL1",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-1",
+        "href": "/instruments/WVL1",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL2",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-2",
+        "href": "/instruments/WVL2",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL3",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-3",
+        "href": "/instruments/WVL3",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL5",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-5",
+        "href": "/instruments/WVL5",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL6",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-6",
+        "href": "/instruments/WVL6",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://vantor.com/product/worldview/2d/"
+      },
+      {
+        "url": "https://discover.vantor.com/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://vantor.com/resources/worldview-legion-datasheet/"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/instruments/view/spaceview_ng"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/worldview_legion_4"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
+      },
+      {
+        "url": "https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/"
+      },
+      {
+        "url": "https://vantor.com/blog/maxars-third-and-fourth-worldview-legion-satellites-performing-well-after-launch/"
+      },
+      {
+        "url": "https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
+      }
+    ]
+  },
+  "WVL5": {
+    "id": "WVL5",
+    "summary": "WVL5 (WorldView-Legion Camera) is an operational multispectral instrument operated by Vantor on WorldView Legion-5. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "WVL5"
+      },
+      {
+        "label": "Name",
+        "value": "WorldView-Legion Camera"
+      },
+      {
+        "label": "Acronym",
+        "value": "WVL"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "WorldView Legion-5"
+      },
+      {
+        "label": "Operator",
+        "value": "Vantor"
+      },
+      {
+        "label": "Start date",
+        "value": "2025-02-04"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "WorldView-Legion Camera",
+      "acronym": "WVL",
+      "type": "multispectral",
+      "status": "operational",
+      "start_date": "2025-02-04",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "9"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "425-832.5 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "20-350 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "0.34-1.36 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "625",
+        "bandwidth": "350",
+        "common_name": "pan",
+        "gsd": "0.34",
+        "description": "Panchromatic",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 625 350 pan 0.34 panchromatic  "
+      },
+      {
+        "id": "COASTAL_BLUE",
+        "center_wavelength": "425",
+        "bandwidth": "50",
+        "common_name": "coastal",
+        "gsd": "1.36",
+        "description": "Coastal blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "coastal_blue 425 50 coastal 1.36 coastal blue  "
+      },
+      {
+        "id": "BLUE",
+        "center_wavelength": "480",
+        "bandwidth": "60",
+        "common_name": "blue",
+        "gsd": "1.36",
+        "description": "Blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "blue 480 60 blue 1.36 blue  "
+      },
+      {
+        "id": "GREEN",
+        "center_wavelength": "545",
+        "bandwidth": "70",
+        "common_name": "green",
+        "gsd": "1.36",
+        "description": "Green",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "green 545 70 green 1.36 green  "
+      },
+      {
+        "id": "YELLOW",
+        "center_wavelength": "605",
+        "bandwidth": "40",
+        "common_name": "yellow",
+        "gsd": "1.36",
+        "description": "Yellow",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "yellow 605 40 yellow 1.36 yellow  "
+      },
+      {
+        "id": "RED",
+        "center_wavelength": "660",
+        "bandwidth": "60",
+        "common_name": "red",
+        "gsd": "1.36",
+        "description": "Red",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red 660 60 red 1.36 red  "
+      },
+      {
+        "id": "RED_EDGE_1",
+        "center_wavelength": "705",
+        "bandwidth": "20",
+        "common_name": "rededge071",
+        "gsd": "1.36",
+        "description": "Red edge 1",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red_edge_1 705 20 rededge071 1.36 red edge 1  "
+      },
+      {
+        "id": "RED_EDGE_2",
+        "center_wavelength": "740",
+        "bandwidth": "20",
+        "common_name": "rededge075",
+        "gsd": "1.36",
+        "description": "Red edge 2",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red_edge_2 740 20 rededge075 1.36 red edge 2  "
+      },
+      {
+        "id": "NIR",
+        "center_wavelength": "832.5",
+        "bandwidth": "125",
+        "common_name": "nir08",
+        "gsd": "1.36",
+        "description": "Near infrared",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "nir 832.5 125 nir08 1.36 near infrared  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "10"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
+      }
+    ],
+    "related": [
+      {
+        "id": "WVL1",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-1",
+        "href": "/instruments/WVL1",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL2",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-2",
+        "href": "/instruments/WVL2",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL3",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-3",
+        "href": "/instruments/WVL3",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL4",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-4",
+        "href": "/instruments/WVL4",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL6",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-6",
+        "href": "/instruments/WVL6",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://vantor.com/product/worldview/2d/"
+      },
+      {
+        "url": "https://discover.vantor.com/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://vantor.com/resources/worldview-legion-datasheet/"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/instruments/view/spaceview_ng"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/worldview_legion_5"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
+      },
+      {
+        "url": "https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/"
+      },
+      {
+        "url": "https://vantor.com/blog/2025-year-in-review/"
+      },
+      {
+        "url": "https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
+      }
+    ]
+  },
+  "WVL6": {
+    "id": "WVL6",
+    "summary": "WVL6 (WorldView-Legion Camera) is an operational multispectral instrument operated by Vantor on WorldView Legion-6. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "WVL6"
+      },
+      {
+        "label": "Name",
+        "value": "WorldView-Legion Camera"
+      },
+      {
+        "label": "Acronym",
+        "value": "WVL"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "WorldView Legion-6"
+      },
+      {
+        "label": "Operator",
+        "value": "Vantor"
+      },
+      {
+        "label": "Start date",
+        "value": "2025-02-04"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "WorldView-Legion Camera",
+      "acronym": "WVL",
+      "type": "multispectral",
+      "status": "operational",
+      "start_date": "2025-02-04",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "9"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "425-832.5 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "20-350 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "0.34-1.36 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "625",
+        "bandwidth": "350",
+        "common_name": "pan",
+        "gsd": "0.34",
+        "description": "Panchromatic",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 625 350 pan 0.34 panchromatic  "
+      },
+      {
+        "id": "COASTAL_BLUE",
+        "center_wavelength": "425",
+        "bandwidth": "50",
+        "common_name": "coastal",
+        "gsd": "1.36",
+        "description": "Coastal blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "coastal_blue 425 50 coastal 1.36 coastal blue  "
+      },
+      {
+        "id": "BLUE",
+        "center_wavelength": "480",
+        "bandwidth": "60",
+        "common_name": "blue",
+        "gsd": "1.36",
+        "description": "Blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "blue 480 60 blue 1.36 blue  "
+      },
+      {
+        "id": "GREEN",
+        "center_wavelength": "545",
+        "bandwidth": "70",
+        "common_name": "green",
+        "gsd": "1.36",
+        "description": "Green",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "green 545 70 green 1.36 green  "
+      },
+      {
+        "id": "YELLOW",
+        "center_wavelength": "605",
+        "bandwidth": "40",
+        "common_name": "yellow",
+        "gsd": "1.36",
+        "description": "Yellow",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "yellow 605 40 yellow 1.36 yellow  "
+      },
+      {
+        "id": "RED",
+        "center_wavelength": "660",
+        "bandwidth": "60",
+        "common_name": "red",
+        "gsd": "1.36",
+        "description": "Red",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red 660 60 red 1.36 red  "
+      },
+      {
+        "id": "RED_EDGE_1",
+        "center_wavelength": "705",
+        "bandwidth": "20",
+        "common_name": "rededge071",
+        "gsd": "1.36",
+        "description": "Red edge 1",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red_edge_1 705 20 rededge071 1.36 red edge 1  "
+      },
+      {
+        "id": "RED_EDGE_2",
+        "center_wavelength": "740",
+        "bandwidth": "20",
+        "common_name": "rededge075",
+        "gsd": "1.36",
+        "description": "Red edge 2",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red_edge_2 740 20 rededge075 1.36 red edge 2  "
+      },
+      {
+        "id": "NIR",
+        "center_wavelength": "832.5",
+        "bandwidth": "125",
+        "common_name": "nir08",
+        "gsd": "1.36",
+        "description": "Near infrared",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "nir 832.5 125 nir08 1.36 near infrared  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "10"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
+      }
+    ],
+    "related": [
+      {
+        "id": "WVL1",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-1",
+        "href": "/instruments/WVL1",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL2",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-2",
+        "href": "/instruments/WVL2",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL3",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-3",
+        "href": "/instruments/WVL3",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL4",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-4",
+        "href": "/instruments/WVL4",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WVL5",
+        "name": "WorldView-Legion Camera",
+        "platform": "WorldView Legion-5",
+        "href": "/instruments/WVL5",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://vantor.com/product/worldview/2d/"
+      },
+      {
+        "url": "https://discover.vantor.com/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://vantor.com/resources/worldview-legion-datasheet/"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/instruments/view/spaceview_ng"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/worldview_legion_6"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
+      },
+      {
+        "url": "https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/"
+      },
+      {
+        "url": "https://vantor.com/blog/2025-year-in-review/"
+      },
+      {
+        "url": "https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
       }
     ]
   }

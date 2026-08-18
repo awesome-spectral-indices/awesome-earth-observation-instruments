@@ -4,6 +4,18 @@ All notable changes to Awesome Earth Observation Instruments are summarized here
 
 ## 0.4.0 (Upcoming)
 
+### Instruments And Metadata
+
+- Added the WorldView-60 camera on WorldView-1, WorldView-110 cameras on
+  WorldView-2 and WorldView-3, and SpaceView-110 imaging system on WorldView-4.
+- Added the WorldView-Legion Camera records for all six WorldView Legion
+  spacecraft.
+- Added five vendor-sourced spectral band tables covering the four legacy
+  WorldView configurations and the shared WorldView Legion configuration.
+- Added first-party Vantor datasheet references, reconciled WorldView
+  specifications with the current documents, and normalized semantic
+  multispectral, SWIR, and CAVIS band identifiers from the datasheet labels.
+
 ### Documentation
 
 - Added funding acknowledgements and funder logos to the repository README and

@@ -1,0 +1,42 @@
+id: SPACEVIEW110_WV4
+name: SpaceView-110 Imaging System
+acronym: SpaceView-110
+type: multispectral
+platform_type: satellite
+platform:
+  - WorldView-4
+operator:
+  - Maxar
+start_date: 2016-11-11
+end_date: 2019-01-07
+status: retired
+availability: private
+contributors:
+  - "https://github.com/davemlz"
+references:
+  - "https://vantor.com/resources/worldview-4-datasheet/"
+  - "https://space.oscar.wmo.int/instruments/view/spaceview_110"
+  - "https://space.oscar.wmo.int/satellites/view/worldview_4"
+  - "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1976"
+notes: >-
+  WorldView-4 was lost after a control moment gyroscope failure on 2019-01-07.
+  Nominal band intervals and nadir ground sample distances follow the
+  current Vantor WorldView-4 datasheet. Band identifiers use the channel names
+  published in the datasheet, with separators normalized to underscores.
+  Published Vantor specifications do not provide a tabular spectral response
+  function.
+
+data_links:
+  - "https://vantor.com/product/worldview/2d/"
+  - "https://discover.vantor.com/"
+
+extensions:
+
+  spectral:
+    bands: SPACEVIEW110_WV4_BANDS.csv
+
+  imaging:
+    swath_width: 13.2
+
+  cross_links:
+    ceos: "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1976"

@@ -1,0 +1,42 @@
+id: WV110_WV2
+name: WorldView-110 Camera
+acronym: WV110
+type: multispectral
+platform_type: satellite
+platform:
+  - WorldView-2
+operator:
+  - Vantor
+start_date: 2009-10-08
+status: operational
+availability: private
+contributors:
+  - "https://github.com/davemlz"
+references:
+  - "https://vantor.com/resources/worldview-2-datasheet/"
+  - "https://space.oscar.wmo.int/instruments/view/wv110"
+  - "https://space.oscar.wmo.int/satellites/view/worldview_2"
+  - "https://vantor.com/company/constellation/"
+  - "https://www.indexdatabase.de/db/s-single.php?id=40"
+notes: >-
+  Nominal band intervals and nadir ground sample distances follow the
+  current Vantor WorldView-2 datasheet. Band identifiers use the channel names
+  published in the datasheet, with separators normalized to underscores.
+  Published Vantor specifications do not provide a tabular spectral response
+  function.
+
+data_links:
+  - "https://vantor.com/product/worldview/2d/"
+  - "https://discover.vantor.com/"
+
+extensions:
+
+  spectral:
+    bands: WV110_WV2_BANDS.csv
+
+  imaging:
+    swath_width: 16.4
+
+  cross_links:
+    idb: "https://www.indexdatabase.de/db/s-single.php?id=40"
+    ceos: "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1766"

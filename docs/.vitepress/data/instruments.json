@@ -1018,6 +1018,38 @@
     "search_text": "slstr_s3b sea and land surface temperature radiometer slstr sentinel-3b satellite multispectral esa eumetsat copernicus 2018-04-25 operational public https://github.com/davemlz https://sentiwiki.copernicus.eu/web/s3-slstr-instrument https://sentiwiki.copernicus.eu/web/slstr-products https://www.esa.int/applications/observing_the_earth/copernicus/sentinel-3/about_the_launch https://www.earthdata.nasa.gov/data/instruments/slstr https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=902 https://sentiwiki.copernicus.eu/__attachments/a_e4699d3a086eeaaba636b279ec6e96e0721ecda34a04018b9a7ebb14e114244e/slstr_b_pfm_spectral_responses_netcdf.zip?cb=d22d2a91201c02d330547dc3caddb3eb"
   },
   {
+    "id": "SPACEVIEW110_WV4",
+    "name": "SpaceView-110 Imaging System",
+    "acronym": "SpaceView-110",
+    "platform": "WorldView-4",
+    "platforms": [
+      "WorldView-4"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "Maxar",
+    "operators": [
+      "Maxar"
+    ],
+    "start_date": "2016-11-11",
+    "status": "retired",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://vantor.com/resources/worldview-4-datasheet/",
+      "https://space.oscar.wmo.int/instruments/view/spaceview_110",
+      "https://space.oscar.wmo.int/satellites/view/worldview_4",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1976"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "href": "/instruments/SPACEVIEW110_WV4",
+    "search_text": "spaceview110_wv4 spaceview-110 imaging system spaceview-110 worldview-4 satellite multispectral maxar 2016-11-11 retired private https://github.com/davemlz https://vantor.com/resources/worldview-4-datasheet/ https://space.oscar.wmo.int/instruments/view/spaceview_110 https://space.oscar.wmo.int/satellites/view/worldview_4 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1976"
+  },
+  {
     "id": "TIRS2_L9",
     "name": "Thermal Infrared Sensor 2",
     "acronym": "TIRS2",
@@ -1154,5 +1186,316 @@
     ],
     "href": "/instruments/TM_L5",
     "search_text": "tm_l5 thematic mapper tm landsat 5 satellite multispectral nasa usgs 1984-03-01 retired public https://github.com/davemlz https://science.nasa.gov/mission/landsat/tm/ https://ntrs.nasa.gov/api/citations/19830013201/downloads/19830013201.pdf"
+  },
+  {
+    "id": "WV110_WV2",
+    "name": "WorldView-110 Camera",
+    "acronym": "WV110",
+    "platform": "WorldView-2",
+    "platforms": [
+      "WorldView-2"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "Vantor",
+    "operators": [
+      "Vantor"
+    ],
+    "start_date": "2009-10-08",
+    "status": "operational",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://vantor.com/resources/worldview-2-datasheet/",
+      "https://space.oscar.wmo.int/instruments/view/wv110",
+      "https://space.oscar.wmo.int/satellites/view/worldview_2",
+      "https://vantor.com/company/constellation/",
+      "https://www.indexdatabase.de/db/s-single.php?id=40"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "href": "/instruments/WV110_WV2",
+    "search_text": "wv110_wv2 worldview-110 camera wv110 worldview-2 satellite multispectral vantor 2009-10-08 operational private https://github.com/davemlz https://vantor.com/resources/worldview-2-datasheet/ https://space.oscar.wmo.int/instruments/view/wv110 https://space.oscar.wmo.int/satellites/view/worldview_2 https://vantor.com/company/constellation/ https://www.indexdatabase.de/db/s-single.php?id=40"
+  },
+  {
+    "id": "WV110_WV3",
+    "name": "WorldView-110 Camera",
+    "acronym": "WV110",
+    "platform": "WorldView-3",
+    "platforms": [
+      "WorldView-3"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "Vantor",
+    "operators": [
+      "Vantor"
+    ],
+    "start_date": "2014-08-13",
+    "status": "operational",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://vantor.com/resources/worldview-3-datasheet/",
+      "https://space.oscar.wmo.int/instruments/view/wv110",
+      "https://space.oscar.wmo.int/satellites/view/worldview_3",
+      "https://www.usgs.gov/centers/eros/science/usgs-eros-archive-commercial-satellites-cdp-imagery-worldview-3",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1977",
+      "https://www.indexdatabase.de/db/s-single.php?id=46",
+      "https://vantor.com/company/constellation/"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "href": "/instruments/WV110_WV3",
+    "search_text": "wv110_wv3 worldview-110 camera wv110 worldview-3 satellite multispectral vantor 2014-08-13 operational private https://github.com/davemlz https://vantor.com/resources/worldview-3-datasheet/ https://space.oscar.wmo.int/instruments/view/wv110 https://space.oscar.wmo.int/satellites/view/worldview_3 https://www.usgs.gov/centers/eros/science/usgs-eros-archive-commercial-satellites-cdp-imagery-worldview-3 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1977 https://www.indexdatabase.de/db/s-single.php?id=46 https://vantor.com/company/constellation/"
+  },
+  {
+    "id": "WV60_WV1",
+    "name": "WorldView-60 Camera",
+    "acronym": "WV60",
+    "platform": "WorldView-1",
+    "platforms": [
+      "WorldView-1"
+    ],
+    "platform_type": "satellite",
+    "type": "other",
+    "operator": "Vantor",
+    "operators": [
+      "Vantor"
+    ],
+    "start_date": "2007-09-18",
+    "status": "operational",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://vantor.com/resources/worldview-1-datasheet/",
+      "https://space.oscar.wmo.int/instruments/view/wv60",
+      "https://space.oscar.wmo.int/satellites/view/worldview_1",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1969",
+      "https://vantor.com/company/constellation/"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "href": "/instruments/WV60_WV1",
+    "search_text": "wv60_wv1 worldview-60 camera wv60 worldview-1 satellite other vantor 2007-09-18 operational private https://github.com/davemlz https://vantor.com/resources/worldview-1-datasheet/ https://space.oscar.wmo.int/instruments/view/wv60 https://space.oscar.wmo.int/satellites/view/worldview_1 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1969 https://vantor.com/company/constellation/"
+  },
+  {
+    "id": "WVL1",
+    "name": "WorldView-Legion Camera",
+    "acronym": "WVL",
+    "platform": "WorldView Legion-1",
+    "platforms": [
+      "WorldView Legion-1"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "Vantor",
+    "operators": [
+      "Vantor"
+    ],
+    "start_date": "2024-05-02",
+    "status": "operational",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://vantor.com/resources/worldview-legion-datasheet/",
+      "https://space.oscar.wmo.int/instruments/view/spaceview_ng",
+      "https://space.oscar.wmo.int/satellites/view/worldview_legion_1",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984",
+      "https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/",
+      "https://vantor.com/blog/first-two-worldview-legion-spacecraft-performing-well-after-launch/",
+      "https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "href": "/instruments/WVL1",
+    "search_text": "wvl1 worldview-legion camera wvl worldview legion-1 satellite multispectral vantor 2024-05-02 operational private https://github.com/davemlz https://vantor.com/resources/worldview-legion-datasheet/ https://space.oscar.wmo.int/instruments/view/spaceview_ng https://space.oscar.wmo.int/satellites/view/worldview_legion_1 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1984 https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/ https://vantor.com/blog/first-two-worldview-legion-spacecraft-performing-well-after-launch/ https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
+  },
+  {
+    "id": "WVL2",
+    "name": "WorldView-Legion Camera",
+    "acronym": "WVL",
+    "platform": "WorldView Legion-2",
+    "platforms": [
+      "WorldView Legion-2"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "Vantor",
+    "operators": [
+      "Vantor"
+    ],
+    "start_date": "2024-05-02",
+    "status": "operational",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://vantor.com/resources/worldview-legion-datasheet/",
+      "https://space.oscar.wmo.int/instruments/view/spaceview_ng",
+      "https://space.oscar.wmo.int/satellites/view/worldview_legion_2",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984",
+      "https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/",
+      "https://vantor.com/blog/first-two-worldview-legion-spacecraft-performing-well-after-launch/",
+      "https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "href": "/instruments/WVL2",
+    "search_text": "wvl2 worldview-legion camera wvl worldview legion-2 satellite multispectral vantor 2024-05-02 operational private https://github.com/davemlz https://vantor.com/resources/worldview-legion-datasheet/ https://space.oscar.wmo.int/instruments/view/spaceview_ng https://space.oscar.wmo.int/satellites/view/worldview_legion_2 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1984 https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/ https://vantor.com/blog/first-two-worldview-legion-spacecraft-performing-well-after-launch/ https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
+  },
+  {
+    "id": "WVL3",
+    "name": "WorldView-Legion Camera",
+    "acronym": "WVL",
+    "platform": "WorldView Legion-3",
+    "platforms": [
+      "WorldView Legion-3"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "Vantor",
+    "operators": [
+      "Vantor"
+    ],
+    "start_date": "2024-08-15",
+    "status": "operational",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://vantor.com/resources/worldview-legion-datasheet/",
+      "https://space.oscar.wmo.int/instruments/view/spaceview_ng",
+      "https://space.oscar.wmo.int/satellites/view/worldview_legion_3",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984",
+      "https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/",
+      "https://vantor.com/blog/maxars-third-and-fourth-worldview-legion-satellites-performing-well-after-launch/",
+      "https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "href": "/instruments/WVL3",
+    "search_text": "wvl3 worldview-legion camera wvl worldview legion-3 satellite multispectral vantor 2024-08-15 operational private https://github.com/davemlz https://vantor.com/resources/worldview-legion-datasheet/ https://space.oscar.wmo.int/instruments/view/spaceview_ng https://space.oscar.wmo.int/satellites/view/worldview_legion_3 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1984 https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/ https://vantor.com/blog/maxars-third-and-fourth-worldview-legion-satellites-performing-well-after-launch/ https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
+  },
+  {
+    "id": "WVL4",
+    "name": "WorldView-Legion Camera",
+    "acronym": "WVL",
+    "platform": "WorldView Legion-4",
+    "platforms": [
+      "WorldView Legion-4"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "Vantor",
+    "operators": [
+      "Vantor"
+    ],
+    "start_date": "2024-08-15",
+    "status": "operational",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://vantor.com/resources/worldview-legion-datasheet/",
+      "https://space.oscar.wmo.int/instruments/view/spaceview_ng",
+      "https://space.oscar.wmo.int/satellites/view/worldview_legion_4",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984",
+      "https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/",
+      "https://vantor.com/blog/maxars-third-and-fourth-worldview-legion-satellites-performing-well-after-launch/",
+      "https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "href": "/instruments/WVL4",
+    "search_text": "wvl4 worldview-legion camera wvl worldview legion-4 satellite multispectral vantor 2024-08-15 operational private https://github.com/davemlz https://vantor.com/resources/worldview-legion-datasheet/ https://space.oscar.wmo.int/instruments/view/spaceview_ng https://space.oscar.wmo.int/satellites/view/worldview_legion_4 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1984 https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/ https://vantor.com/blog/maxars-third-and-fourth-worldview-legion-satellites-performing-well-after-launch/ https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
+  },
+  {
+    "id": "WVL5",
+    "name": "WorldView-Legion Camera",
+    "acronym": "WVL",
+    "platform": "WorldView Legion-5",
+    "platforms": [
+      "WorldView Legion-5"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "Vantor",
+    "operators": [
+      "Vantor"
+    ],
+    "start_date": "2025-02-04",
+    "status": "operational",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://vantor.com/resources/worldview-legion-datasheet/",
+      "https://space.oscar.wmo.int/instruments/view/spaceview_ng",
+      "https://space.oscar.wmo.int/satellites/view/worldview_legion_5",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984",
+      "https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/",
+      "https://vantor.com/blog/2025-year-in-review/",
+      "https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "href": "/instruments/WVL5",
+    "search_text": "wvl5 worldview-legion camera wvl worldview legion-5 satellite multispectral vantor 2025-02-04 operational private https://github.com/davemlz https://vantor.com/resources/worldview-legion-datasheet/ https://space.oscar.wmo.int/instruments/view/spaceview_ng https://space.oscar.wmo.int/satellites/view/worldview_legion_5 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1984 https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/ https://vantor.com/blog/2025-year-in-review/ https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
+  },
+  {
+    "id": "WVL6",
+    "name": "WorldView-Legion Camera",
+    "acronym": "WVL",
+    "platform": "WorldView Legion-6",
+    "platforms": [
+      "WorldView Legion-6"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "Vantor",
+    "operators": [
+      "Vantor"
+    ],
+    "start_date": "2025-02-04",
+    "status": "operational",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://vantor.com/resources/worldview-legion-datasheet/",
+      "https://space.oscar.wmo.int/instruments/view/spaceview_ng",
+      "https://space.oscar.wmo.int/satellites/view/worldview_legion_6",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984",
+      "https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/",
+      "https://vantor.com/blog/2025-year-in-review/",
+      "https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "href": "/instruments/WVL6",
+    "search_text": "wvl6 worldview-legion camera wvl worldview legion-6 satellite multispectral vantor 2025-02-04 operational private https://github.com/davemlz https://vantor.com/resources/worldview-legion-datasheet/ https://space.oscar.wmo.int/instruments/view/spaceview_ng https://space.oscar.wmo.int/satellites/view/worldview_legion_6 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1984 https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/ https://vantor.com/blog/2025-year-in-review/ https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
   }
 ]

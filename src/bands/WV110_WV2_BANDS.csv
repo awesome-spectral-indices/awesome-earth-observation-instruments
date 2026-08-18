@@ -1,0 +1,10 @@
+band,center_wavelength,bandwidth,band_description,common_name,gsd
+PAN,625,350,Panchromatic,pan,0.46
+COASTAL,425,50,Coastal,coastal,1.85
+BLUE,480,60,Blue,blue,1.85
+GREEN,545,70,Green,green,1.85
+YELLOW,605,40,Yellow,yellow,1.85
+RED,660,60,Red,red,1.85
+RED_EDGE,725,40,Red edge,rededge,1.85
+NIR_1,832.5,125,Near infrared 1,nir08,1.85
+NIR_2,950,180,Near infrared 2,nir09,1.85
