@@ -11,6 +11,7 @@ export default defineConfig({
       { text: 'Home', link: '/' },
       { text: 'Instrument Index', link: '/instruments/' },
       { text: 'Schema', link: '/schema' },
+      { text: 'Python API', link: 'https://awesome-spectral-indices.github.io/xeo/' },
       {
         text: 'More',
         items: [
@@ -20,8 +21,7 @@ export default defineConfig({
           { text: 'How to cite', link: '/publications' },
           { text: 'Funding', link: '/funding' },
         ],
-      },
-      { text: 'Python API', link: 'https://awesome-spectral-indices.github.io/xeo/' },
+      },      
     ],
 
     socialLinks: [
