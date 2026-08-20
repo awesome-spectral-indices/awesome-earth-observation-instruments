@@ -15,6 +15,7 @@ export default defineConfig({
       {
         text: 'More',
         items: [
+          { text: 'Dashboard', link: '/dashboard' },
           { text: 'Events', link: '/events' },
           { text: 'Contributing', link: '/contributing' },
           { text: 'Changelog', link: '/changelog' },

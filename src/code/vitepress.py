@@ -429,6 +429,8 @@ def render_index_data(instruments: dict[str, dict[str, Any]]) -> str:
         spectral = spectral if isinstance(spectral, dict) else {}
         data_access = extensions.get("data_access", {})
         data_access = data_access if isinstance(data_access, dict) else {}
+        cross_links = extensions.get("cross_links", {})
+        cross_links = cross_links if isinstance(cross_links, dict) else {}
         platform = platforms_text(instrument)
         record = {
             "id": instrument_id,
@@ -448,6 +450,7 @@ def render_index_data(instruments: dict[str, dict[str, Any]]) -> str:
             "has_bands": bool(spectral.get("bands")),
             "has_srf": bool(spectral.get("spectral_response_function")),
             "data_access_points": sorted(data_access),
+            "cross_links": sorted(cross_links),
             "href": f"/instruments/{instrument_id}",
         }
         record["search_text"] = " ".join(

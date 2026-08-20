@@ -168,3 +168,9 @@
   height: 72px;
   object-fit: contain;
 }
+
+.dashboard-page .VPDoc .container,
+.dashboard-page .VPDoc .content,
+.dashboard-page .VPDoc .content-container {
+  max-width: 1280px;
+}

@@ -27,6 +27,7 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [],
     "href": "/instruments/ALTUMAL04_lte_MICASENSE",
     "search_text": "altumal04_lte_micasense altum al04 (or lower) series altum uav uav multispectral micasense 2018-10-02 legacy private https://github.com/davemlz https://support.micasense.com/hc/en-us/articles/360010025413-altum-integration-guide https://www.prweb.com/releases/micasense-releases-revolutionary-new-sensor-altum-introduces-sensors-powered-by-dji-skyport-835785835.html https://support.micasense.com/hc/en-us/articles/1500007828482-comparison-of-micasense-cameras"
   },
@@ -58,6 +59,7 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [],
     "href": "/instruments/ALTUMAL05_MICASENSE",
     "search_text": "altumal05_micasense altum al05 series altum uav uav multispectral micasense 2020-06-02 legacy private https://github.com/davemlz https://support.micasense.com/hc/en-us/articles/360010025413-altum-integration-guide https://www.prweb.com/releases/micasense-releases-revolutionary-new-sensor-altum-introduces-sensors-powered-by-dji-skyport-835785835.html https://support.micasense.com/hc/en-us/articles/1500007828482-comparison-of-micasense-cameras"
   },
@@ -89,6 +91,7 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [],
     "href": "/instruments/ALTUMAL06_gte_MICASENSE",
     "search_text": "altumal06_gte_micasense altum al06 (or greater) series altum uav uav multispectral micasense 2021-06-12 legacy private https://github.com/davemlz https://support.micasense.com/hc/en-us/articles/360010025413-altum-integration-guide https://www.prweb.com/releases/micasense-releases-revolutionary-new-sensor-altum-introduces-sensors-powered-by-dji-skyport-835785835.html https://support.micasense.com/hc/en-us/articles/1500007828482-comparison-of-micasense-cameras"
   },
@@ -119,6 +122,7 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [],
     "href": "/instruments/ALTUMPT_MICASENSE",
     "search_text": "altumpt_micasense altum-pt altum-pt uav uav multispectral micasense 2021-11-08 active private https://github.com/davemlz https://support.micasense.com/hc/en-us/articles/4419868608407-altum-pt-integration-guide https://www.globenewswire.com/news-release/2021/11/08/2329305/0/en/ageagle-announces-launch-of-micasense-s-altum-pt.html"
   },
@@ -159,6 +163,11 @@
       "ee",
       "planetary_computer"
     ],
+    "cross_links": [
+      "ceos",
+      "earthdata",
+      "idb"
+    ],
     "href": "/instruments/ASTER",
     "search_text": "aster advanced spaceborne thermal emission and reflection radiometer aster terra satellite multispectral nasa meti japan space systems 1999-12-18 operational public https://github.com/davemlz https://asterweb.jpl.nasa.gov/index.asp https://asterweb.jpl.nasa.gov/characteristics.asp https://asterweb.jpl.nasa.gov/content/01_mission/03_instrument/archive/vnir.txt https://asterweb.jpl.nasa.gov/content/01_mission/03_instrument/archive/swir.txt https://asterweb.jpl.nasa.gov/content/01_mission/03_instrument/archive/tir.txt https://asterweb.jpl.nasa.gov/content/01_mission/03_instrument/04_tir/tir-des.htm https://science.nasa.gov/blogs/science-news/2026/02/12/terra-adjusts-instrument-operations-to-extend-mission-life/"
   },
@@ -191,6 +200,10 @@
     "has_srf": false,
     "data_access_points": [
       "ee"
+    ],
+    "cross_links": [
+      "ceos",
+      "earthdata"
     ],
     "href": "/instruments/EMIT",
     "search_text": "emit earth surface mineral dust source investigation emit iss satellite hyperspectral nasa 2022-08-09 operational public https://github.com/davemlz https://earth.jpl.nasa.gov/emit/ https://earth.jpl.nasa.gov/emit/instrument/overview/ https://www.earthdata.nasa.gov/data/instruments/emit-imaging-spectrometer/spectral-bands"
@@ -225,6 +238,11 @@
     "data_access_points": [
       "ee",
       "planetary_computer"
+    ],
+    "cross_links": [
+      "ceos",
+      "earthdata",
+      "idb"
     ],
     "href": "/instruments/ETM_L7",
     "search_text": "etm_l7 enhanced thematic mapper plus etm+ landsat 7 satellite multispectral nasa usgs 1999-04-15 operational public https://github.com/davemlz https://science.nasa.gov/mission/landsat/etm-plus/ https://ntrs.nasa.gov/api/citations/20090027884/downloads/20090027884.pdf"
@@ -262,6 +280,11 @@
       "ee",
       "planetary_computer"
     ],
+    "cross_links": [
+      "ceos",
+      "earthdata",
+      "idb"
+    ],
     "href": "/instruments/MODIS_AQUA",
     "search_text": "modis_aqua moderate resolution imaging spectroradiometer modis aqua satellite multispectral nasa 2002-05-04 operational public https://github.com/davemlz https://modis.gsfc.nasa.gov/about/ https://modis.gsfc.nasa.gov/about/specifications.php https://mcst.gsfc.nasa.gov/calibration/information https://www.earthdata.nasa.gov/data/instruments/modis https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=395"
   },
@@ -297,6 +320,11 @@
     "data_access_points": [
       "ee",
       "planetary_computer"
+    ],
+    "cross_links": [
+      "ceos",
+      "earthdata",
+      "idb"
     ],
     "href": "/instruments/MODIS_TERRA",
     "search_text": "modis_terra moderate resolution imaging spectroradiometer modis terra satellite multispectral nasa 1999-12-18 operational public https://github.com/davemlz https://modis.gsfc.nasa.gov/about/ https://modis.gsfc.nasa.gov/about/specifications.php https://mcst.gsfc.nasa.gov/calibration/information https://www.earthdata.nasa.gov/data/instruments/modis https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=395"
@@ -335,6 +363,11 @@
       "eopf",
       "planetary_computer"
     ],
+    "cross_links": [
+      "ceos",
+      "earthdata",
+      "idb"
+    ],
     "href": "/instruments/MSI_S2A",
     "search_text": "msi_s2a multispectral instrument msi sentinel-2a satellite multispectral esa copernicus 2015-06-23 operational public https://github.com/davemlz https://sentiwiki.copernicus.eu/web/s2-mission#s2-mission-msi-instrument https://doi.org/10.1016/j.rse.2011.11.026 https://doi.org/10.5194/isprs-annals-v-1-2022-57-2022"
   },
@@ -371,6 +404,10 @@
       "ee",
       "eopf",
       "planetary_computer"
+    ],
+    "cross_links": [
+      "ceos",
+      "earthdata"
     ],
     "href": "/instruments/MSI_S2B",
     "search_text": "msi_s2b multispectral instrument msi sentinel-2b satellite multispectral esa copernicus 2017-03-07 operational public https://github.com/davemlz https://sentiwiki.copernicus.eu/web/s2-mission#s2-mission-msi-instrument https://doi.org/10.1016/j.rse.2011.11.026 https://doi.org/10.5194/isprs-annals-v-1-2022-57-2022"
@@ -409,6 +446,10 @@
       "eopf",
       "planetary_computer"
     ],
+    "cross_links": [
+      "ceos",
+      "earthdata"
+    ],
     "href": "/instruments/MSI_S2C",
     "search_text": "msi_s2c multispectral instrument msi sentinel-2c satellite multispectral esa copernicus 2024-09-05 operational public https://github.com/davemlz https://sentiwiki.copernicus.eu/web/s2-mission#s2-mission-msi-instrument https://doi.org/10.1016/j.rse.2011.11.026 https://doi.org/10.5194/isprs-annals-v-1-2022-57-2022"
   },
@@ -440,6 +481,10 @@
     "data_access_points": [
       "ee",
       "planetary_computer"
+    ],
+    "cross_links": [
+      "earthdata",
+      "idb"
     ],
     "href": "/instruments/MSS_L1",
     "search_text": "mss_l1 multispectral scanner system mss landsat 1 satellite multispectral nasa 1972-07-23 retired public https://github.com/davemlz https://science.nasa.gov/mission/landsat/mss/"
@@ -474,6 +519,10 @@
       "ee",
       "planetary_computer"
     ],
+    "cross_links": [
+      "earthdata",
+      "idb"
+    ],
     "href": "/instruments/MSS_L2",
     "search_text": "mss_l2 multispectral scanner system mss landsat 2 satellite multispectral nasa noaa 1975-01-22 retired public https://github.com/davemlz https://science.nasa.gov/mission/landsat/mss/"
   },
@@ -505,6 +554,10 @@
     "data_access_points": [
       "ee",
       "planetary_computer"
+    ],
+    "cross_links": [
+      "earthdata",
+      "idb"
     ],
     "href": "/instruments/MSS_L3",
     "search_text": "mss_l3 multispectral scanner system mss landsat 3 satellite multispectral nasa 1978-03-05 retired public https://github.com/davemlz https://science.nasa.gov/mission/landsat/mss/"
@@ -539,6 +592,10 @@
       "ee",
       "planetary_computer"
     ],
+    "cross_links": [
+      "ceos",
+      "earthdata"
+    ],
     "href": "/instruments/MSS_L4",
     "search_text": "mss_l4 multispectral scanner system mss landsat 4 satellite multispectral nasa usgs 1982-07-16 retired public https://github.com/davemlz https://science.nasa.gov/mission/landsat/mss/"
   },
@@ -571,6 +628,10 @@
     "data_access_points": [
       "ee",
       "planetary_computer"
+    ],
+    "cross_links": [
+      "ceos",
+      "earthdata"
     ],
     "href": "/instruments/MSS_L5",
     "search_text": "mss_l5 multispectral scanner system mss landsat 5 satellite multispectral nasa usgs 1984-03-01 retired public https://github.com/davemlz https://science.nasa.gov/mission/landsat/mss/"
@@ -611,6 +672,10 @@
       "eopf",
       "planetary_computer"
     ],
+    "cross_links": [
+      "ceos",
+      "earthdata"
+    ],
     "href": "/instruments/OLCI_S3A",
     "search_text": "olci_s3a ocean and land colour instrument olci sentinel-3a satellite multispectral esa eumetsat copernicus 2016-02-16 operational public https://github.com/davemlz https://sentiwiki.copernicus.eu/web/s3-olci-instrument https://www.esa.int/applications/observing_the_earth/copernicus/sentinel-3/facts_and_figures https://www.earthdata.nasa.gov/data/instruments/olci https://doi.org/10.1016/j.rse.2011.07.024"
   },
@@ -650,6 +715,10 @@
       "eopf",
       "planetary_computer"
     ],
+    "cross_links": [
+      "ceos",
+      "earthdata"
+    ],
     "href": "/instruments/OLCI_S3B",
     "search_text": "olci_s3b ocean and land colour instrument olci sentinel-3b satellite multispectral esa eumetsat copernicus 2018-04-25 operational public https://github.com/davemlz https://sentiwiki.copernicus.eu/web/s3-olci-instrument https://www.esa.int/applications/observing_the_earth/copernicus/sentinel-3/facts_and_figures https://www.earthdata.nasa.gov/data/instruments/olci https://doi.org/10.1016/j.rse.2011.07.024"
   },
@@ -683,6 +752,10 @@
       "cdse",
       "ee",
       "planetary_computer"
+    ],
+    "cross_links": [
+      "ceos",
+      "earthdata"
     ],
     "href": "/instruments/OLI2_L9",
     "search_text": "oli2_l9 operational land imager 2 oli2 landsat 9 satellite multispectral nasa usgs 2021-09-27 operational public https://github.com/davemlz https://science.nasa.gov/mission/landsat/oli/"
@@ -718,6 +791,11 @@
       "ee",
       "planetary_computer"
     ],
+    "cross_links": [
+      "ceos",
+      "earthdata",
+      "idb"
+    ],
     "href": "/instruments/OLI_L8",
     "search_text": "oli_l8 operational land imager oli landsat 8 satellite multispectral nasa usgs 2013-02-11 operational public https://github.com/davemlz https://science.nasa.gov/mission/landsat/oli/"
   },
@@ -749,6 +827,7 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [],
     "href": "/instruments/REDEDGE3_MICASENSE",
     "search_text": "rededge3_micasense rededge-3 rededge-3 uav uav multispectral micasense 2015-03-16 legacy private https://github.com/davemlz https://support.micasense.com/hc/en-us/article_attachments/204648307 https://www.prweb.com/releases/2015/03/prweb12584473.htm https://support.micasense.com/hc/en-us/articles/1500007828482-comparison-of-micasense-cameras"
   },
@@ -780,6 +859,7 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [],
     "href": "/instruments/REDEDGEMX_RX01_MICASENSE",
     "search_text": "rededgemx_rx01_micasense rededge-mx rx01 series rededge-mx uav uav multispectral micasense 2018-10-02 legacy private https://github.com/davemlz https://support.micasense.com/hc/en-us/articles/360011389334-rededge-mx-integration-guide https://www.prweb.com/releases/micasense-releases-revolutionary-new-sensor-altum-introduces-sensors-powered-by-dji-skyport-835785835.html https://support.micasense.com/hc/en-us/articles/1500007828482-comparison-of-micasense-cameras"
   },
@@ -811,6 +891,7 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [],
     "href": "/instruments/REDEDGEMX_RX02_gte_MICASENSE",
     "search_text": "rededgemx_rx02_gte_micasense rededge-mx rx02 (or greater) series rededge-mx uav uav multispectral micasense 2020-11-01 legacy private https://github.com/davemlz https://support.micasense.com/hc/en-us/articles/360011389334-rededge-mx-integration-guide https://www.prweb.com/releases/micasense-releases-revolutionary-new-sensor-altum-introduces-sensors-powered-by-dji-skyport-835785835.html https://support.micasense.com/hc/en-us/articles/1500007828482-comparison-of-micasense-cameras"
   },
@@ -842,6 +923,7 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [],
     "href": "/instruments/REDEDGEM_MICASENSE",
     "search_text": "rededgem_micasense rededge-m rededge-m uav uav multispectral micasense 2017-11-13 legacy private https://github.com/davemlz https://support.micasense.com/hc/en-us/article_attachments/115004168274 https://www.prweb.com/releases/micasense_unveils_the_next_sensor_in_the_rededge_product_line/prweb14910472.htm https://support.micasense.com/hc/en-us/articles/1500007828482-comparison-of-micasense-cameras"
   },
@@ -872,6 +954,7 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [],
     "href": "/instruments/REDEDGEP_MICASENSE",
     "search_text": "rededgep_micasense rededge-p rededge-p uav uav multispectral micasense 2021-10-26 active private https://github.com/davemlz https://support.micasense.com/hc/en-us/articles/4410824602903-rededge-p-integration-guide https://www.globenewswire.com/news-release/2021/10/26/2320660/0/en/ageagle-unveils-the-micasense-rededge-p-drone-sensor.html"
   },
@@ -903,6 +986,7 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [],
     "href": "/instruments/SEQUOIA_MULTISPECTRAL_PARROT",
     "search_text": "sequoia_multispectral_parrot sequoia multispectral sensor sequoia uav uav multispectral parrot 2016-02-09 active private https://github.com/davemlz https://www.parrot.com/en/support/documentation/sequoia https://www.parrot.com/assets/s3fs-public/2021-09/sequoia-userguide-en-fr-es-de-it-pt-ar-zn-zh-jp-ko_0.pdf https://www.parrot.com/assets/s3fs-public/2021-09/sequoia_integration_manual_en.pdf"
   },
@@ -934,6 +1018,7 @@
     "has_bands": false,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [],
     "href": "/instruments/SEQUOIA_RGB_PARROT",
     "search_text": "sequoia_rgb_parrot sequoia rgb camera sequoia uav uav rgb parrot 2016-02-09 active private https://github.com/davemlz https://www.parrot.com/en/support/documentation/sequoia https://www.parrot.com/assets/s3fs-public/2021-09/sequoia-userguide-en-fr-es-de-it-pt-ar-zn-zh-jp-ko_0.pdf https://www.parrot.com/assets/s3fs-public/2021-09/sequoia_integration_manual_en.pdf"
   },
@@ -973,6 +1058,10 @@
       "cdse",
       "eopf",
       "planetary_computer"
+    ],
+    "cross_links": [
+      "ceos",
+      "earthdata"
     ],
     "href": "/instruments/SLSTR_S3A",
     "search_text": "slstr_s3a sea and land surface temperature radiometer slstr sentinel-3a satellite multispectral esa eumetsat copernicus 2016-02-16 operational public https://github.com/davemlz https://sentiwiki.copernicus.eu/web/s3-slstr-instrument https://sentiwiki.copernicus.eu/web/slstr-products https://www.esa.int/applications/observing_the_earth/copernicus/sentinel-3/about_the_launch https://www.earthdata.nasa.gov/data/instruments/slstr https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=902 https://sentiwiki.copernicus.eu/__attachments/a_aacdd1ba3831d1eefcea7c4d52b0cf9b26e65378d1a6f307f13e433ef353e10b/slstr_fm02_spectral_responses_necdf_zip.zip"
@@ -1014,6 +1103,10 @@
       "eopf",
       "planetary_computer"
     ],
+    "cross_links": [
+      "ceos",
+      "earthdata"
+    ],
     "href": "/instruments/SLSTR_S3B",
     "search_text": "slstr_s3b sea and land surface temperature radiometer slstr sentinel-3b satellite multispectral esa eumetsat copernicus 2018-04-25 operational public https://github.com/davemlz https://sentiwiki.copernicus.eu/web/s3-slstr-instrument https://sentiwiki.copernicus.eu/web/slstr-products https://www.esa.int/applications/observing_the_earth/copernicus/sentinel-3/about_the_launch https://www.earthdata.nasa.gov/data/instruments/slstr https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=902 https://sentiwiki.copernicus.eu/__attachments/a_e4699d3a086eeaaba636b279ec6e96e0721ecda34a04018b9a7ebb14e114244e/slstr_b_pfm_spectral_responses_netcdf.zip?cb=d22d2a91201c02d330547dc3caddb3eb"
   },
@@ -1046,6 +1139,9 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [
+      "ceos"
+    ],
     "href": "/instruments/SPACEVIEW110_WV4",
     "search_text": "spaceview110_wv4 spaceview-110 imaging system spaceview-110 worldview-4 satellite multispectral maxar 2016-11-11 retired private https://github.com/davemlz https://vantor.com/resources/worldview-4-datasheet/ https://space.oscar.wmo.int/instruments/view/spaceview_110 https://space.oscar.wmo.int/satellites/view/worldview_4 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1976"
   },
@@ -1080,6 +1176,10 @@
       "cdse",
       "ee",
       "planetary_computer"
+    ],
+    "cross_links": [
+      "ceos",
+      "earthdata"
     ],
     "href": "/instruments/TIRS2_L9",
     "search_text": "tirs2_l9 thermal infrared sensor 2 tirs2 landsat 9 satellite multispectral nasa usgs 2021-09-27 operational public https://github.com/davemlz https://science.nasa.gov/mission/landsat/tirs/ https://pubs.usgs.gov/publication/ofr20261014"
@@ -1116,6 +1216,11 @@
       "ee",
       "planetary_computer"
     ],
+    "cross_links": [
+      "ceos",
+      "earthdata",
+      "idb"
+    ],
     "href": "/instruments/TIRS_L8",
     "search_text": "tirs_l8 thermal infrared sensor tirs landsat 8 satellite multispectral nasa usgs 2013-02-11 operational public https://github.com/davemlz https://science.nasa.gov/mission/landsat/tirs/ https://pubs.usgs.gov/publication/ofr20231050"
   },
@@ -1149,6 +1254,11 @@
     "data_access_points": [
       "ee",
       "planetary_computer"
+    ],
+    "cross_links": [
+      "ceos",
+      "earthdata",
+      "idb"
     ],
     "href": "/instruments/TM_L4",
     "search_text": "tm_l4 thematic mapper tm landsat 4 satellite multispectral nasa usgs 1982-07-16 retired public https://github.com/davemlz https://science.nasa.gov/mission/landsat/tm/ https://ntrs.nasa.gov/api/citations/19830013201/downloads/19830013201.pdf"
@@ -1184,6 +1294,11 @@
       "ee",
       "planetary_computer"
     ],
+    "cross_links": [
+      "ceos",
+      "earthdata",
+      "idb"
+    ],
     "href": "/instruments/TM_L5",
     "search_text": "tm_l5 thematic mapper tm landsat 5 satellite multispectral nasa usgs 1984-03-01 retired public https://github.com/davemlz https://science.nasa.gov/mission/landsat/tm/ https://ntrs.nasa.gov/api/citations/19830013201/downloads/19830013201.pdf"
   },
@@ -1217,6 +1332,10 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [
+      "ceos",
+      "idb"
+    ],
     "href": "/instruments/WV110_WV2",
     "search_text": "wv110_wv2 worldview-110 camera wv110 worldview-2 satellite multispectral vantor 2009-10-08 operational private https://github.com/davemlz https://vantor.com/resources/worldview-2-datasheet/ https://space.oscar.wmo.int/instruments/view/wv110 https://space.oscar.wmo.int/satellites/view/worldview_2 https://vantor.com/company/constellation/ https://www.indexdatabase.de/db/s-single.php?id=40"
   },
@@ -1252,6 +1371,10 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [
+      "ceos",
+      "idb"
+    ],
     "href": "/instruments/WV110_WV3",
     "search_text": "wv110_wv3 worldview-110 camera wv110 worldview-3 satellite multispectral vantor 2014-08-13 operational private https://github.com/davemlz https://vantor.com/resources/worldview-3-datasheet/ https://space.oscar.wmo.int/instruments/view/wv110 https://space.oscar.wmo.int/satellites/view/worldview_3 https://www.usgs.gov/centers/eros/science/usgs-eros-archive-commercial-satellites-cdp-imagery-worldview-3 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1977 https://www.indexdatabase.de/db/s-single.php?id=46 https://vantor.com/company/constellation/"
   },
@@ -1285,6 +1408,9 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [
+      "ceos"
+    ],
     "href": "/instruments/WV60_WV1",
     "search_text": "wv60_wv1 worldview-60 camera wv60 worldview-1 satellite other vantor 2007-09-18 operational private https://github.com/davemlz https://vantor.com/resources/worldview-1-datasheet/ https://space.oscar.wmo.int/instruments/view/wv60 https://space.oscar.wmo.int/satellites/view/worldview_1 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1969 https://vantor.com/company/constellation/"
   },
@@ -1320,6 +1446,9 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [
+      "ceos"
+    ],
     "href": "/instruments/WVL1",
     "search_text": "wvl1 worldview-legion camera wvl worldview legion-1 satellite multispectral vantor 2024-05-02 operational private https://github.com/davemlz https://vantor.com/resources/worldview-legion-datasheet/ https://space.oscar.wmo.int/instruments/view/spaceview_ng https://space.oscar.wmo.int/satellites/view/worldview_legion_1 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1984 https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/ https://vantor.com/blog/first-two-worldview-legion-spacecraft-performing-well-after-launch/ https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
   },
@@ -1355,6 +1484,9 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [
+      "ceos"
+    ],
     "href": "/instruments/WVL2",
     "search_text": "wvl2 worldview-legion camera wvl worldview legion-2 satellite multispectral vantor 2024-05-02 operational private https://github.com/davemlz https://vantor.com/resources/worldview-legion-datasheet/ https://space.oscar.wmo.int/instruments/view/spaceview_ng https://space.oscar.wmo.int/satellites/view/worldview_legion_2 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1984 https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/ https://vantor.com/blog/first-two-worldview-legion-spacecraft-performing-well-after-launch/ https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
   },
@@ -1390,6 +1522,9 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [
+      "ceos"
+    ],
     "href": "/instruments/WVL3",
     "search_text": "wvl3 worldview-legion camera wvl worldview legion-3 satellite multispectral vantor 2024-08-15 operational private https://github.com/davemlz https://vantor.com/resources/worldview-legion-datasheet/ https://space.oscar.wmo.int/instruments/view/spaceview_ng https://space.oscar.wmo.int/satellites/view/worldview_legion_3 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1984 https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/ https://vantor.com/blog/maxars-third-and-fourth-worldview-legion-satellites-performing-well-after-launch/ https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
   },
@@ -1425,6 +1560,9 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [
+      "ceos"
+    ],
     "href": "/instruments/WVL4",
     "search_text": "wvl4 worldview-legion camera wvl worldview legion-4 satellite multispectral vantor 2024-08-15 operational private https://github.com/davemlz https://vantor.com/resources/worldview-legion-datasheet/ https://space.oscar.wmo.int/instruments/view/spaceview_ng https://space.oscar.wmo.int/satellites/view/worldview_legion_4 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1984 https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/ https://vantor.com/blog/maxars-third-and-fourth-worldview-legion-satellites-performing-well-after-launch/ https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
   },
@@ -1460,6 +1598,9 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [
+      "ceos"
+    ],
     "href": "/instruments/WVL5",
     "search_text": "wvl5 worldview-legion camera wvl worldview legion-5 satellite multispectral vantor 2025-02-04 operational private https://github.com/davemlz https://vantor.com/resources/worldview-legion-datasheet/ https://space.oscar.wmo.int/instruments/view/spaceview_ng https://space.oscar.wmo.int/satellites/view/worldview_legion_5 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1984 https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/ https://vantor.com/blog/2025-year-in-review/ https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
   },
@@ -1495,6 +1636,9 @@
     "has_bands": true,
     "has_srf": false,
     "data_access_points": [],
+    "cross_links": [
+      "ceos"
+    ],
     "href": "/instruments/WVL6",
     "search_text": "wvl6 worldview-legion camera wvl worldview legion-6 satellite multispectral vantor 2025-02-04 operational private https://github.com/davemlz https://vantor.com/resources/worldview-legion-datasheet/ https://space.oscar.wmo.int/instruments/view/spaceview_ng https://space.oscar.wmo.int/satellites/view/worldview_legion_6 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1984 https://vantor.com/blog/worldview-legion-the-new-telescope-packs-more-punch/ https://vantor.com/blog/2025-year-in-review/ https://vantor.com/blog/next-generation-tasking-guaranteed-collection-unmatched-satellite-imaging-capacity/"
   }

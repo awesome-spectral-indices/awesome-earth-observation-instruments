@@ -24,6 +24,7 @@ type InstrumentRecord = {
   has_bands: boolean
   has_srf: boolean
   data_access_points: string[]
+  cross_links: string[]
   href: string
   search_text: string
 }

@@ -1,6 +1,7 @@
 import { defineComponent, h } from 'vue'
 import DefaultTheme from 'vitepress/theme'
 import { useData, type Theme } from 'vitepress'
+import CatalogueDashboard from './components/CatalogueDashboard.vue'
 import InstrumentHeroIdentity from './components/InstrumentHeroIdentity.vue'
 import InstrumentIndex from './components/InstrumentIndex.vue'
 import InstrumentSection from './components/InstrumentSection.vue'
@@ -32,6 +33,7 @@ export default {
   extends: DefaultTheme,
   Layout,
   enhanceApp({ app }) {
+    app.component('CatalogueDashboard', CatalogueDashboard)
     app.component('InstrumentIndex', InstrumentIndex)
     app.component('InstrumentSection', InstrumentSection)
     app.component('InstrumentTabs', InstrumentTabs)

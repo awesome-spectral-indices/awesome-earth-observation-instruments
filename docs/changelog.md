@@ -20,6 +20,8 @@ All notable changes to Awesome Earth Observation Instruments are summarized here
 
 - Added funding acknowledgements and funder logos to the repository README and
   VitePress website.
+- Added an interactive catalogue dashboard covering instrument composition,
+  operations, spectral resources, data access, and external catalogue links.
 - Grouped secondary website links under a `More` navigation menu.
 
 ## 0.3.0
