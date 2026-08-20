@@ -1,0 +1,45 @@
+id: HRVIR_SPOT4
+name: High Resolution Visible and Infrared
+acronym: HRVIR
+type: multispectral
+platform_type: satellite
+platform:
+  - SPOT-4
+operator:
+  - CNES
+start_date: 1998-03-24
+end_date: 2013-06-29
+status: retired
+availability: public
+contributors:
+  - "https://github.com/davemlz"
+references:
+  - "https://earth.esa.int/eogateway/missions/spot-4"
+  - "https://cnes.fr/en/projects/spot"
+  - "https://cnes.fr/projets/spot/instruments"
+  - "https://regards.cnes.fr/html/swh/Satellites_en.html"
+  - "https://www.intelligence-airbusds.com/files/pmedia/public/r1982_9_spot_resolutions_modes_spectraux_fr_sept2010.pdf"
+  - "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=26"
+  - "https://space.oscar.wmo.int/satellites/view/spot_4"
+notes: >-
+  SPOT-4 carried two independently programmable HRVIR instruments. Each unit
+  covered 60 km, while both units together covered 117 km. The 10 m
+  monospectral mode used the red spectral interval and was alternative to the
+  20 m four-band multispectral mode. SPOT-4 acquired its final Take5 images on
+  2013-06-19 and was switched off during de-orbiting on 2013-06-29.
+
+data_links:
+  - "https://geodes.cnes.fr/typologies/spot/"
+  - "https://geodes-portal.cnes.fr/"
+
+extensions:
+
+  spectral:
+    bands: HRVIR_SPOT4_BANDS.csv
+
+  imaging:
+    swath_width: 60
+
+  cross_links:
+    idb: "https://www.indexdatabase.de/db/s-single.php?id=37"
+    ceos: "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=26"

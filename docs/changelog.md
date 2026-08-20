@@ -6,6 +6,16 @@ All notable changes to Awesome Earth Observation Instruments are summarized here
 
 ### Instruments And Metadata
 
+- Added VGT-1 on SPOT-4, VGT-2 on SPOT-5, and VGT-3 on PROBA-V with
+  platform-specific operation periods, native sampling metadata, spectral band
+  definitions, and public data-access links.
+- Added official central-camera spectral response functions and Google Earth
+  Engine access metadata for VGT-3.
+- Added HRV records for SPOT-1, SPOT-2, and SPOT-3; HRVIR for SPOT-4; HRG
+  and HRS for SPOT-5; and NAOMI for SPOT-6 and SPOT-7 (Azersky).
+- Added five shared SPOT spectral band tables with native GSD values, spectral
+  mode notes, public CNES archive links, and platform-specific external
+  catalogue links.
 - Added the WorldView-60 camera on WorldView-1, WorldView-110 cameras on
   WorldView-2 and WorldView-3, and SpaceView-110 imaging system on WorldView-4.
 - Added the WorldView-Legion Camera records for all six WorldView Legion

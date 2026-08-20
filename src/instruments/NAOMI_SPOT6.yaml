@@ -1,0 +1,45 @@
+id: NAOMI_SPOT6
+name: New AstroSat Optical Modular Instrument
+acronym: NAOMI
+type: multispectral
+platform_type: satellite
+platform:
+  - SPOT-6
+operator:
+  - Airbus Defence and Space
+start_date: 2012-09-09
+status: operational
+availability: private
+contributors:
+  - "https://github.com/davemlz"
+references:
+  - "https://earth.esa.int/eogateway/missions/spot-6"
+  - "https://cnes.fr/en/projects/spot"
+  - "https://space-solutions.airbus.com/imagery/our-optical-and-radar-satellite-imagery/spot/"
+  - "https://www.intelligence-airbusds.com/files/pmedia/public/r2767_9_int_012_spot6-7_en_low-2.pdf"
+  - "https://www.engesat.com.br/wp-content/uploads/SPOT6-7_UserGuide_201906.pdf"
+  - "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1765"
+  - "https://space.oscar.wmo.int/satellites/view/spot_6"
+notes: >-
+  The five bands are acquired simultaneously and co-registered. Published
+  native nadir GSD is 2 m for panchromatic and 8 m for multispectral data;
+  standard products are delivered at 1.5 m and 6 m, respectively. The band
+  limits are the SPOT 6 measured intervals at the 1% rejection level. The user
+  guide plots normalized spectral sensitivities but states that numeric
+  profiles must be requested from Airbus, so no SRF CSV is included.
+
+data_links:
+  - "https://space-solutions.airbus.com/imagery/how-to-order-imagery-and-data/"
+  - "https://space-solutions.airbus.com/imagery/how-to-order-imagery-and-data/archive-preview-tool/"
+
+extensions:
+
+  spectral:
+    bands: NAOMI_SPOT67_BANDS.csv
+
+  imaging:
+    swath_width: 60
+
+  cross_links:
+    idb: "https://www.indexdatabase.de/db/s-single.php?id=173"
+    ceos: "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1765"

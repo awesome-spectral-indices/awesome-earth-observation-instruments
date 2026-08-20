@@ -1,0 +1,6 @@
+band,center_wavelength,bandwidth,band_description,common_name,gsd
+PAN,599.5,289,Panchromatic band,pan,2
+B0,486.5,65,Blue band,blue,8
+B1,557,60,Green band,green,8
+B2,659,70,Red band,red,8
+B3,818,124,Near-infrared band,nir08,8

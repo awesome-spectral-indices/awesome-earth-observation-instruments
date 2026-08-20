@@ -1,0 +1,48 @@
+id: NAOMI_SPOT7
+name: New AstroSat Optical Modular Instrument
+acronym: NAOMI
+type: multispectral
+platform_type: satellite
+platform:
+  - SPOT-7 (Azersky)
+operator:
+  - Azercosmos
+start_date: 2014-06-30
+end_date: 2023-03-17
+status: retired
+availability: private
+contributors:
+  - "https://github.com/davemlz"
+references:
+  - "https://earth.esa.int/eogateway/missions/spot-6"
+  - "https://cnes.fr/en/projects/spot"
+  - "https://space-solutions.airbus.com/imagery/our-optical-and-radar-satellite-imagery/spot/"
+  - "https://www.intelligence-airbusds.com/files/pmedia/public/r2767_9_int_012_spot6-7_en_low-2.pdf"
+  - "https://www.engesat.com.br/wp-content/uploads/SPOT6-7_UserGuide_201906.pdf"
+  - "https://azercosmos.az/az/media-center/news/azersky-peyki-missiyasini-sona-catdirmisdir"
+  - "https://api.azercosmos.az/files/annual_report_2023.pdf"
+  - "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1765"
+  - "https://www.restec.or.jp/satellite/spot-6-7"
+notes: >-
+  SPOT-7 was transferred to Azercosmos in December 2014 and operated as
+  Azersky. Communication ceased on 2023-03-17 and could not be restored. The
+  five bands were acquired simultaneously and co-registered. Native nadir GSD
+  was 2 m for panchromatic and 8 m for multispectral data, while standard
+  products were delivered at 1.5 m and 6 m. No tabular authoritative SRF
+  samples were publicly available.
+
+data_links:
+  - "https://space-solutions.airbus.com/imagery/how-to-order-imagery-and-data/"
+  - "https://space-solutions.airbus.com/imagery/how-to-order-imagery-and-data/archive-preview-tool/"
+
+extensions:
+
+  spectral:
+    bands: NAOMI_SPOT67_BANDS.csv
+
+  imaging:
+    swath_width: 60
+
+  cross_links:
+    idb: "https://www.indexdatabase.de/db/s-single.php?id=174"
+    ceos: "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1765"

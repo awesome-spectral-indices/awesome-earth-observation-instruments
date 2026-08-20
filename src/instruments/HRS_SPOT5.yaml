@@ -1,0 +1,44 @@
+id: HRS_SPOT5
+name: High Resolution Stereoscopic
+acronym: HRS
+type: other
+platform_type: satellite
+platform:
+  - SPOT-5
+operator:
+  - CNES
+start_date: 2002-05-04
+end_date: 2015-03-27
+status: retired
+availability: public
+contributors:
+  - "https://github.com/davemlz"
+references:
+  - "https://earth.esa.int/eogateway/missions/spot-5"
+  - "https://cnes.fr/en/projects/spot"
+  - "https://cnes.fr/projets/spot/instruments"
+  - "https://regards.cnes.fr/html/swh/Satellites_en.html"
+  - "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=759"
+  - "https://geodes.cnes.fr/projects/swh-spot5-l1a/"
+  - "https://space.oscar.wmo.int/satellites/view/spot_5"
+notes: >-
+  HRS was a panchromatic along-track stereo instrument with forward- and
+  backward-looking telescopes for digital elevation model production. Its
+  imagery sampled approximately 10 m across-track and 5 m along-track; the
+  scalar band GSD records the coarser 10 m dimension. The stereo acquisition
+  swath was 120 km.
+
+data_links:
+  - "https://geodes.cnes.fr/projects/swh-spot5-l1a/"
+  - "https://geodes-portal.cnes.fr/"
+
+extensions:
+
+  spectral:
+    bands: HRS_SPOT5_BANDS.csv
+
+  imaging:
+    swath_width: 120
+
+  cross_links:
+    ceos: "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=759"

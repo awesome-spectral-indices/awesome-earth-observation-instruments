@@ -248,6 +248,240 @@
     "search_text": "etm_l7 enhanced thematic mapper plus etm+ landsat 7 satellite multispectral nasa usgs 1999-04-15 operational public https://github.com/davemlz https://science.nasa.gov/mission/landsat/etm-plus/ https://ntrs.nasa.gov/api/citations/20090027884/downloads/20090027884.pdf"
   },
   {
+    "id": "HRG_SPOT5",
+    "name": "High Resolution Geometric",
+    "acronym": "HRG",
+    "platform": "SPOT-5",
+    "platforms": [
+      "SPOT-5"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "CNES",
+    "operators": [
+      "CNES"
+    ],
+    "start_date": "2002-05-04",
+    "status": "retired",
+    "availability": "public",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://earth.esa.int/eogateway/missions/spot-5",
+      "https://cnes.fr/en/projects/spot",
+      "https://cnes.fr/projets/spot/instruments",
+      "https://regards.cnes.fr/html/swh/Satellites_en.html",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=183",
+      "https://geodes.cnes.fr/projects/swh-spot5-l1a/",
+      "https://space.oscar.wmo.int/satellites/view/spot_5"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [
+      "ceos",
+      "idb"
+    ],
+    "href": "/instruments/HRG_SPOT5",
+    "search_text": "hrg_spot5 high resolution geometric hrg spot-5 satellite multispectral cnes 2002-05-04 retired public https://github.com/davemlz https://earth.esa.int/eogateway/missions/spot-5 https://cnes.fr/en/projects/spot https://cnes.fr/projets/spot/instruments https://regards.cnes.fr/html/swh/satellites_en.html https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=183 https://geodes.cnes.fr/projects/swh-spot5-l1a/ https://space.oscar.wmo.int/satellites/view/spot_5"
+  },
+  {
+    "id": "HRS_SPOT5",
+    "name": "High Resolution Stereoscopic",
+    "acronym": "HRS",
+    "platform": "SPOT-5",
+    "platforms": [
+      "SPOT-5"
+    ],
+    "platform_type": "satellite",
+    "type": "other",
+    "operator": "CNES",
+    "operators": [
+      "CNES"
+    ],
+    "start_date": "2002-05-04",
+    "status": "retired",
+    "availability": "public",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://earth.esa.int/eogateway/missions/spot-5",
+      "https://cnes.fr/en/projects/spot",
+      "https://cnes.fr/projets/spot/instruments",
+      "https://regards.cnes.fr/html/swh/Satellites_en.html",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=759",
+      "https://geodes.cnes.fr/projects/swh-spot5-l1a/",
+      "https://space.oscar.wmo.int/satellites/view/spot_5"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [
+      "ceos"
+    ],
+    "href": "/instruments/HRS_SPOT5",
+    "search_text": "hrs_spot5 high resolution stereoscopic hrs spot-5 satellite other cnes 2002-05-04 retired public https://github.com/davemlz https://earth.esa.int/eogateway/missions/spot-5 https://cnes.fr/en/projects/spot https://cnes.fr/projets/spot/instruments https://regards.cnes.fr/html/swh/satellites_en.html https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=759 https://geodes.cnes.fr/projects/swh-spot5-l1a/ https://space.oscar.wmo.int/satellites/view/spot_5"
+  },
+  {
+    "id": "HRVIR_SPOT4",
+    "name": "High Resolution Visible and Infrared",
+    "acronym": "HRVIR",
+    "platform": "SPOT-4",
+    "platforms": [
+      "SPOT-4"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "CNES",
+    "operators": [
+      "CNES"
+    ],
+    "start_date": "1998-03-24",
+    "status": "retired",
+    "availability": "public",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://earth.esa.int/eogateway/missions/spot-4",
+      "https://cnes.fr/en/projects/spot",
+      "https://cnes.fr/projets/spot/instruments",
+      "https://regards.cnes.fr/html/swh/Satellites_en.html",
+      "https://www.intelligence-airbusds.com/files/pmedia/public/r1982_9_spot_resolutions_modes_spectraux_fr_sept2010.pdf",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=26",
+      "https://space.oscar.wmo.int/satellites/view/spot_4"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [
+      "ceos",
+      "idb"
+    ],
+    "href": "/instruments/HRVIR_SPOT4",
+    "search_text": "hrvir_spot4 high resolution visible and infrared hrvir spot-4 satellite multispectral cnes 1998-03-24 retired public https://github.com/davemlz https://earth.esa.int/eogateway/missions/spot-4 https://cnes.fr/en/projects/spot https://cnes.fr/projets/spot/instruments https://regards.cnes.fr/html/swh/satellites_en.html https://www.intelligence-airbusds.com/files/pmedia/public/r1982_9_spot_resolutions_modes_spectraux_fr_sept2010.pdf https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=26 https://space.oscar.wmo.int/satellites/view/spot_4"
+  },
+  {
+    "id": "HRV_SPOT1",
+    "name": "High Resolution Visible",
+    "acronym": "HRV",
+    "platform": "SPOT-1",
+    "platforms": [
+      "SPOT-1"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "CNES",
+    "operators": [
+      "CNES"
+    ],
+    "start_date": "1986-02-22",
+    "status": "retired",
+    "availability": "public",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://earth.esa.int/eogateway/missions/spot-1",
+      "https://cnes.fr/en/projects/spot",
+      "https://cnes.fr/projets/spot/instruments",
+      "https://regards.cnes.fr/html/swh/Satellites_en.html",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=19",
+      "https://space.oscar.wmo.int/instruments/view/hrv",
+      "https://space.oscar.wmo.int/satellites/view/spot_1",
+      "https://www.sciencedirect.com/science/article/abs/pii/S0273117704009160"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [
+      "ceos",
+      "idb"
+    ],
+    "href": "/instruments/HRV_SPOT1",
+    "search_text": "hrv_spot1 high resolution visible hrv spot-1 satellite multispectral cnes 1986-02-22 retired public https://github.com/davemlz https://earth.esa.int/eogateway/missions/spot-1 https://cnes.fr/en/projects/spot https://cnes.fr/projets/spot/instruments https://regards.cnes.fr/html/swh/satellites_en.html https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=19 https://space.oscar.wmo.int/instruments/view/hrv https://space.oscar.wmo.int/satellites/view/spot_1 https://www.sciencedirect.com/science/article/abs/pii/s0273117704009160"
+  },
+  {
+    "id": "HRV_SPOT2",
+    "name": "High Resolution Visible",
+    "acronym": "HRV",
+    "platform": "SPOT-2",
+    "platforms": [
+      "SPOT-2"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "CNES",
+    "operators": [
+      "CNES"
+    ],
+    "start_date": "1990-01-22",
+    "status": "retired",
+    "availability": "public",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://earth.esa.int/eogateway/missions/spot-2",
+      "https://cnes.fr/en/projects/spot",
+      "https://cnes.fr/projets/spot/instruments",
+      "https://regards.cnes.fr/html/swh/Satellites_en.html",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=19",
+      "https://space.oscar.wmo.int/instruments/view/hrv",
+      "https://space.oscar.wmo.int/satellites/view/spot_2"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [
+      "ceos",
+      "idb"
+    ],
+    "href": "/instruments/HRV_SPOT2",
+    "search_text": "hrv_spot2 high resolution visible hrv spot-2 satellite multispectral cnes 1990-01-22 retired public https://github.com/davemlz https://earth.esa.int/eogateway/missions/spot-2 https://cnes.fr/en/projects/spot https://cnes.fr/projets/spot/instruments https://regards.cnes.fr/html/swh/satellites_en.html https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=19 https://space.oscar.wmo.int/instruments/view/hrv https://space.oscar.wmo.int/satellites/view/spot_2"
+  },
+  {
+    "id": "HRV_SPOT3",
+    "name": "High Resolution Visible",
+    "acronym": "HRV",
+    "platform": "SPOT-3",
+    "platforms": [
+      "SPOT-3"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "CNES",
+    "operators": [
+      "CNES"
+    ],
+    "start_date": "1993-09-26",
+    "status": "retired",
+    "availability": "public",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://earth.esa.int/eogateway/missions/spot-3",
+      "https://cnes.fr/en/projects/spot",
+      "https://cnes.fr/projets/spot/instruments",
+      "https://regards.cnes.fr/html/swh/Satellites_en.html",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=19",
+      "https://space.oscar.wmo.int/instruments/view/hrv",
+      "https://space.oscar.wmo.int/satellites/view/spot_3"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [
+      "ceos",
+      "idb"
+    ],
+    "href": "/instruments/HRV_SPOT3",
+    "search_text": "hrv_spot3 high resolution visible hrv spot-3 satellite multispectral cnes 1993-09-26 retired public https://github.com/davemlz https://earth.esa.int/eogateway/missions/spot-3 https://cnes.fr/en/projects/spot https://cnes.fr/projets/spot/instruments https://regards.cnes.fr/html/swh/satellites_en.html https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=19 https://space.oscar.wmo.int/instruments/view/hrv https://space.oscar.wmo.int/satellites/view/spot_3"
+  },
+  {
     "id": "MODIS_AQUA",
     "name": "Moderate Resolution Imaging Spectroradiometer",
     "acronym": "MODIS",
@@ -635,6 +869,86 @@
     ],
     "href": "/instruments/MSS_L5",
     "search_text": "mss_l5 multispectral scanner system mss landsat 5 satellite multispectral nasa usgs 1984-03-01 retired public https://github.com/davemlz https://science.nasa.gov/mission/landsat/mss/"
+  },
+  {
+    "id": "NAOMI_SPOT6",
+    "name": "New AstroSat Optical Modular Instrument",
+    "acronym": "NAOMI",
+    "platform": "SPOT-6",
+    "platforms": [
+      "SPOT-6"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "Airbus Defence and Space",
+    "operators": [
+      "Airbus Defence and Space"
+    ],
+    "start_date": "2012-09-09",
+    "status": "operational",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://earth.esa.int/eogateway/missions/spot-6",
+      "https://cnes.fr/en/projects/spot",
+      "https://space-solutions.airbus.com/imagery/our-optical-and-radar-satellite-imagery/spot/",
+      "https://www.intelligence-airbusds.com/files/pmedia/public/r2767_9_int_012_spot6-7_en_low-2.pdf",
+      "https://www.engesat.com.br/wp-content/uploads/SPOT6-7_UserGuide_201906.pdf",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1765",
+      "https://space.oscar.wmo.int/satellites/view/spot_6"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [
+      "ceos",
+      "idb"
+    ],
+    "href": "/instruments/NAOMI_SPOT6",
+    "search_text": "naomi_spot6 new astrosat optical modular instrument naomi spot-6 satellite multispectral airbus defence and space 2012-09-09 operational private https://github.com/davemlz https://earth.esa.int/eogateway/missions/spot-6 https://cnes.fr/en/projects/spot https://space-solutions.airbus.com/imagery/our-optical-and-radar-satellite-imagery/spot/ https://www.intelligence-airbusds.com/files/pmedia/public/r2767_9_int_012_spot6-7_en_low-2.pdf https://www.engesat.com.br/wp-content/uploads/spot6-7_userguide_201906.pdf https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1765 https://space.oscar.wmo.int/satellites/view/spot_6"
+  },
+  {
+    "id": "NAOMI_SPOT7",
+    "name": "New AstroSat Optical Modular Instrument",
+    "acronym": "NAOMI",
+    "platform": "SPOT-7 (Azersky)",
+    "platforms": [
+      "SPOT-7 (Azersky)"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "Azercosmos",
+    "operators": [
+      "Azercosmos"
+    ],
+    "start_date": "2014-06-30",
+    "status": "retired",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://earth.esa.int/eogateway/missions/spot-6",
+      "https://cnes.fr/en/projects/spot",
+      "https://space-solutions.airbus.com/imagery/our-optical-and-radar-satellite-imagery/spot/",
+      "https://www.intelligence-airbusds.com/files/pmedia/public/r2767_9_int_012_spot6-7_en_low-2.pdf",
+      "https://www.engesat.com.br/wp-content/uploads/SPOT6-7_UserGuide_201906.pdf",
+      "https://azercosmos.az/az/media-center/news/azersky-peyki-missiyasini-sona-catdirmisdir",
+      "https://api.azercosmos.az/files/annual_report_2023.pdf",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1765",
+      "https://www.restec.or.jp/satellite/spot-6-7"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [
+      "ceos",
+      "idb"
+    ],
+    "href": "/instruments/NAOMI_SPOT7",
+    "search_text": "naomi_spot7 new astrosat optical modular instrument naomi spot-7 (azersky) satellite multispectral azercosmos 2014-06-30 retired private https://github.com/davemlz https://earth.esa.int/eogateway/missions/spot-6 https://cnes.fr/en/projects/spot https://space-solutions.airbus.com/imagery/our-optical-and-radar-satellite-imagery/spot/ https://www.intelligence-airbusds.com/files/pmedia/public/r2767_9_int_012_spot6-7_en_low-2.pdf https://www.engesat.com.br/wp-content/uploads/spot6-7_userguide_201906.pdf https://azercosmos.az/az/media-center/news/azersky-peyki-missiyasini-sona-catdirmisdir https://api.azercosmos.az/files/annual_report_2023.pdf https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1765 https://www.restec.or.jp/satellite/spot-6-7"
   },
   {
     "id": "OLCI_S3A",
@@ -1301,6 +1615,125 @@
     ],
     "href": "/instruments/TM_L5",
     "search_text": "tm_l5 thematic mapper tm landsat 5 satellite multispectral nasa usgs 1984-03-01 retired public https://github.com/davemlz https://science.nasa.gov/mission/landsat/tm/ https://ntrs.nasa.gov/api/citations/19830013201/downloads/19830013201.pdf"
+  },
+  {
+    "id": "VGT1_SPOT4",
+    "name": "Vegetation",
+    "acronym": "VGT-1",
+    "platform": "SPOT-4",
+    "platforms": [
+      "SPOT-4"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "CNES",
+    "operators": [
+      "CNES"
+    ],
+    "start_date": "1998-03-24",
+    "status": "retired",
+    "availability": "public",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://cnes.fr/projets/vegetation",
+      "https://cnes.fr/projets/vegetation/instruments",
+      "https://earth.esa.int/eogateway/missions/spot-4",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=404",
+      "https://publications.vito.be/2016-1034-spotvgt-collection-3-products-user-manual-v10.pdf",
+      "https://spot-vegetation.com/en",
+      "https://space.oscar.wmo.int/satellites/view/spot_4"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [
+      "ceos"
+    ],
+    "href": "/instruments/VGT1_SPOT4",
+    "search_text": "vgt1_spot4 vegetation vgt-1 spot-4 satellite multispectral cnes 1998-03-24 retired public https://github.com/davemlz https://cnes.fr/projets/vegetation https://cnes.fr/projets/vegetation/instruments https://earth.esa.int/eogateway/missions/spot-4 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=404 https://publications.vito.be/2016-1034-spotvgt-collection-3-products-user-manual-v10.pdf https://spot-vegetation.com/en https://space.oscar.wmo.int/satellites/view/spot_4"
+  },
+  {
+    "id": "VGT2_SPOT5",
+    "name": "Vegetation",
+    "acronym": "VGT-2",
+    "platform": "SPOT-5",
+    "platforms": [
+      "SPOT-5"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "CNES",
+    "operators": [
+      "CNES"
+    ],
+    "start_date": "2002-05-04",
+    "status": "retired",
+    "availability": "public",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://cnes.fr/projets/vegetation",
+      "https://cnes.fr/projets/vegetation/instruments",
+      "https://earth.esa.int/eogateway/missions/spot-5",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=404",
+      "https://publications.vito.be/2016-1034-spotvgt-collection-3-products-user-manual-v10.pdf",
+      "https://spot-vegetation.com/en",
+      "https://space.oscar.wmo.int/satellites/view/spot_5"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [
+      "ceos"
+    ],
+    "href": "/instruments/VGT2_SPOT5",
+    "search_text": "vgt2_spot5 vegetation vgt-2 spot-5 satellite multispectral cnes 2002-05-04 retired public https://github.com/davemlz https://cnes.fr/projets/vegetation https://cnes.fr/projets/vegetation/instruments https://earth.esa.int/eogateway/missions/spot-5 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=404 https://publications.vito.be/2016-1034-spotvgt-collection-3-products-user-manual-v10.pdf https://spot-vegetation.com/en https://space.oscar.wmo.int/satellites/view/spot_5"
+  },
+  {
+    "id": "VGT3_PROBAV",
+    "name": "Vegetation",
+    "acronym": "VGT-3",
+    "platform": "PROBA-V",
+    "platforms": [
+      "PROBA-V"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "ESA",
+    "operators": [
+      "ESA"
+    ],
+    "start_date": "2013-05-07",
+    "status": "retired",
+    "availability": "public",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://earth.esa.int/eogateway/instruments/vegetation-proba-v",
+      "https://earth.esa.int/eogateway/instruments/vegetation-proba-v/description",
+      "https://cnes.fr/projets/vegetation",
+      "https://cnes.fr/projets/vegetation/instruments",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1664",
+      "https://proba-v.vgt.vito.be/sites/probavvgt/files/downloads/PROBA-V_C2_Products_User_Manual.pdf",
+      "https://proba-v.vgt.vito.be/en/quality/spectral-response-functions",
+      "https://proba-v.vgt.vito.be/en/proba-v-ready-close-its-eyes",
+      "https://developers.google.com/earth-engine/datasets/catalog/VITO_PROBAV_C1_S1_TOC_333M"
+    ],
+    "has_bands": true,
+    "has_srf": true,
+    "data_access_points": [
+      "ee"
+    ],
+    "cross_links": [
+      "ceos",
+      "idb"
+    ],
+    "href": "/instruments/VGT3_PROBAV",
+    "search_text": "vgt3_probav vegetation vgt-3 proba-v satellite multispectral esa 2013-05-07 retired public https://github.com/davemlz https://earth.esa.int/eogateway/instruments/vegetation-proba-v https://earth.esa.int/eogateway/instruments/vegetation-proba-v/description https://cnes.fr/projets/vegetation https://cnes.fr/projets/vegetation/instruments https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1664 https://proba-v.vgt.vito.be/sites/probavvgt/files/downloads/proba-v_c2_products_user_manual.pdf https://proba-v.vgt.vito.be/en/quality/spectral-response-functions https://proba-v.vgt.vito.be/en/proba-v-ready-close-its-eyes https://developers.google.com/earth-engine/datasets/catalog/vito_probav_c1_s1_toc_333m"
   },
   {
     "id": "WV110_WV2",

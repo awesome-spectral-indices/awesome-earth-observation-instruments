@@ -1,0 +1,5 @@
+band,center_wavelength,bandwidth,band_description,common_name,gsd
+B0,450,40,Blue band for atmospheric correction,blue,1150
+B2,645,70,Red vegetation band,red,1150
+B3,835,110,Near-infrared vegetation band,nir08,1150
+MIR,1665,170,Mid-infrared vegetation and surface-moisture band,swir16,1150

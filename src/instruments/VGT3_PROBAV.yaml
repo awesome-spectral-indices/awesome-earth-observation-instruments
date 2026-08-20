@@ -1,0 +1,62 @@
+id: VGT3_PROBAV
+name: Vegetation
+acronym: VGT-3
+type: multispectral
+platform_type: satellite
+platform:
+  - PROBA-V
+operator:
+  - ESA
+start_date: 2013-05-07
+end_date: 2021-10-31
+status: retired
+availability: public
+contributors:
+  - "https://github.com/davemlz"
+references:
+  - "https://earth.esa.int/eogateway/instruments/vegetation-proba-v"
+  - "https://earth.esa.int/eogateway/instruments/vegetation-proba-v/description"
+  - "https://cnes.fr/projets/vegetation"
+  - "https://cnes.fr/projets/vegetation/instruments"
+  - "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1664"
+  - "https://proba-v.vgt.vito.be/sites/probavvgt/files/downloads/PROBA-V_C2_Products_User_Manual.pdf"
+  - "https://proba-v.vgt.vito.be/en/quality/spectral-response-functions"
+  - "https://proba-v.vgt.vito.be/en/proba-v-ready-close-its-eyes"
+  - "https://developers.google.com/earth-engine/datasets/catalog/VITO_PROBAV_C1_S1_TOC_333M"
+notes: >-
+  VGT-3 was a miniaturized successor to the SPOT-VEGETATION instruments. Its
+  three telescopes provided a continent-scale swath. Native nadir sampling was
+  100 m for the VNIR channels and 200 m for SWIR, degrading toward the swath
+  edges; commonly distributed synthesis products use 100 m, approximately
+  300/333 m, or 1 km grids. The included spectral response functions are the
+  measured central-camera responses published by VITO. Global operations ended
+  on 2020-06-30, followed by experimental observations over Europe and Africa
+  through 2021-10-31.
+
+data_links:
+  - "https://proba-v.vgt.vito.be/en/proba-v-collection-2-data-access"
+  - "https://documentation.dataspace.copernicus.eu/APIs/openEO/openeo-community-examples/python/AccessPROBA-V/PROBA_V.html"
+  - "https://developers.google.com/earth-engine/datasets/catalog/VITO_PROBAV_C1_S1_TOC_333M"
+
+extensions:
+
+  spectral:
+    bands: VGT3_PROBAV_BANDS.csv
+    spectral_response_function: VGT3_PROBAV_SRF.csv
+
+  imaging:
+    swath_width: 2250
+    across_fov: 102
+
+  data_access:
+    ee:
+      primary:
+        docs: "https://developers.google.com/earth-engine/datasets/catalog/VITO_PROBAV_C1_S1_TOC_333M"
+        collection: "VITO/PROBAV/C1/S1_TOC_333M"
+      boa:
+        docs: "https://developers.google.com/earth-engine/datasets/catalog/VITO_PROBAV_C1_S1_TOC_333M"
+        collection: "VITO/PROBAV/C1/S1_TOC_333M"
+
+  cross_links:
+    idb: "https://www.indexdatabase.de/db/s-single.php?id=169"
+    ceos: "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1664"

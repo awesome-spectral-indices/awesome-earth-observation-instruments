@@ -1,0 +1,46 @@
+id: HRV_SPOT1
+name: High Resolution Visible
+acronym: HRV
+type: multispectral
+platform_type: satellite
+platform:
+  - SPOT-1
+operator:
+  - CNES
+start_date: 1986-02-22
+end_date: 2003-11-17
+status: retired
+availability: public
+contributors:
+  - "https://github.com/davemlz"
+references:
+  - "https://earth.esa.int/eogateway/missions/spot-1"
+  - "https://cnes.fr/en/projects/spot"
+  - "https://cnes.fr/projets/spot/instruments"
+  - "https://regards.cnes.fr/html/swh/Satellites_en.html"
+  - "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=19"
+  - "https://space.oscar.wmo.int/instruments/view/hrv"
+  - "https://space.oscar.wmo.int/satellites/view/spot_1"
+  - "https://www.sciencedirect.com/science/article/abs/pii/S0273117704009160"
+notes: >-
+  SPOT-1 carried two independently programmable HRV instruments. Each unit
+  imaged a 60 km swath in either 10 m panchromatic mode or 20 m multispectral
+  mode; operating both units together provided a 117 km combined swath. The
+  three multispectral bands were acquired simultaneously, whereas the
+  panchromatic and multispectral modes were alternatives.
+
+data_links:
+  - "https://geodes.cnes.fr/projects/swh-spot1-l1c/"
+  - "https://geodes.cnes.fr/typologies/spot/"
+
+extensions:
+
+  spectral:
+    bands: HRV_SPOT123_BANDS.csv
+
+  imaging:
+    swath_width: 60
+
+  cross_links:
+    idb: "https://www.indexdatabase.de/db/s-single.php?id=16"
+    ceos: "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=19"

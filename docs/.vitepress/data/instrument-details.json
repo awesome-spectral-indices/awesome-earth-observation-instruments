@@ -4863,6 +4863,1127 @@
       }
     ]
   },
+  "HRG_SPOT5": {
+    "id": "HRG_SPOT5",
+    "summary": "HRG_SPOT5 (High Resolution Geometric) is a retired multispectral instrument operated by CNES on SPOT-5. It is associated with a satellite platform and has public data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "HRG_SPOT5"
+      },
+      {
+        "label": "Name",
+        "value": "High Resolution Geometric"
+      },
+      {
+        "label": "Acronym",
+        "value": "HRG"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "SPOT-5"
+      },
+      {
+        "label": "Operator",
+        "value": "CNES"
+      },
+      {
+        "label": "Start date",
+        "value": "2002-05-04"
+      },
+      {
+        "label": "End date",
+        "value": "2015-03-27"
+      },
+      {
+        "label": "Status",
+        "value": "retired"
+      },
+      {
+        "label": "Availability",
+        "value": "public"
+      }
+    ],
+    "timeline": {
+      "name": "High Resolution Geometric",
+      "acronym": "HRG",
+      "type": "multispectral",
+      "status": "retired",
+      "start_date": "2002-05-04",
+      "end_date": "2015-03-27"
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "5"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "545-1665 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "70-230 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "5-20 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "595",
+        "bandwidth": "230",
+        "common_name": "pan",
+        "gsd": "5",
+        "description": "Panchromatic band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 595 230 pan 5 panchromatic band  "
+      },
+      {
+        "id": "B1",
+        "center_wavelength": "545",
+        "bandwidth": "90",
+        "common_name": "green",
+        "gsd": "10",
+        "description": "Green band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b1 545 90 green 10 green band  "
+      },
+      {
+        "id": "B2",
+        "center_wavelength": "645",
+        "bandwidth": "70",
+        "common_name": "red",
+        "gsd": "10",
+        "description": "Red band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b2 645 70 red 10 red band  "
+      },
+      {
+        "id": "B3",
+        "center_wavelength": "835",
+        "bandwidth": "110",
+        "common_name": "nir08",
+        "gsd": "10",
+        "description": "Near-infrared band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b3 835 110 nir08 10 near-infrared band  "
+      },
+      {
+        "id": "B4",
+        "center_wavelength": "1665",
+        "bandwidth": "170",
+        "common_name": "swir16",
+        "gsd": "20",
+        "description": "Shortwave-infrared band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b4 1665 170 swir16 20 shortwave-infrared band  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "60"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "IndexDataBase",
+        "url": "https://www.indexdatabase.de/db/s-single.php?id=38"
+      },
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=183"
+      }
+    ],
+    "related": [
+      {
+        "id": "HRS_SPOT5",
+        "name": "High Resolution Stereoscopic",
+        "platform": "SPOT-5",
+        "href": "/instruments/HRS_SPOT5",
+        "reason": "same platform"
+      },
+      {
+        "id": "VGT2_SPOT5",
+        "name": "Vegetation",
+        "platform": "SPOT-5",
+        "href": "/instruments/VGT2_SPOT5",
+        "reason": "same platform"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://geodes.cnes.fr/projects/swh-spot5-l1a/"
+      },
+      {
+        "url": "https://geodes-portal.cnes.fr/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://earth.esa.int/eogateway/missions/spot-5"
+      },
+      {
+        "url": "https://cnes.fr/en/projects/spot"
+      },
+      {
+        "url": "https://cnes.fr/projets/spot/instruments"
+      },
+      {
+        "url": "https://regards.cnes.fr/html/swh/Satellites_en.html"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=183"
+      },
+      {
+        "url": "https://geodes.cnes.fr/projects/swh-spot5-l1a/"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/spot_5"
+      }
+    ]
+  },
+  "HRS_SPOT5": {
+    "id": "HRS_SPOT5",
+    "summary": "HRS_SPOT5 (High Resolution Stereoscopic) is a retired other instrument operated by CNES on SPOT-5. It is associated with a satellite platform and has public data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "HRS_SPOT5"
+      },
+      {
+        "label": "Name",
+        "value": "High Resolution Stereoscopic"
+      },
+      {
+        "label": "Acronym",
+        "value": "HRS"
+      },
+      {
+        "label": "Type",
+        "value": "other"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "SPOT-5"
+      },
+      {
+        "label": "Operator",
+        "value": "CNES"
+      },
+      {
+        "label": "Start date",
+        "value": "2002-05-04"
+      },
+      {
+        "label": "End date",
+        "value": "2015-03-27"
+      },
+      {
+        "label": "Status",
+        "value": "retired"
+      },
+      {
+        "label": "Availability",
+        "value": "public"
+      }
+    ],
+    "timeline": {
+      "name": "High Resolution Stereoscopic",
+      "acronym": "HRS",
+      "type": "other",
+      "status": "retired",
+      "start_date": "2002-05-04",
+      "end_date": "2015-03-27"
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "1"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "595 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "230 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "10 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "595",
+        "bandwidth": "230",
+        "common_name": "pan",
+        "gsd": "10",
+        "description": "Panchromatic stereo band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 595 230 pan 10 panchromatic stereo band  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "120"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=759"
+      }
+    ],
+    "related": [
+      {
+        "id": "HRG_SPOT5",
+        "name": "High Resolution Geometric",
+        "platform": "SPOT-5",
+        "href": "/instruments/HRG_SPOT5",
+        "reason": "same platform"
+      },
+      {
+        "id": "VGT2_SPOT5",
+        "name": "Vegetation",
+        "platform": "SPOT-5",
+        "href": "/instruments/VGT2_SPOT5",
+        "reason": "same platform"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://geodes.cnes.fr/projects/swh-spot5-l1a/"
+      },
+      {
+        "url": "https://geodes-portal.cnes.fr/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://earth.esa.int/eogateway/missions/spot-5"
+      },
+      {
+        "url": "https://cnes.fr/en/projects/spot"
+      },
+      {
+        "url": "https://cnes.fr/projets/spot/instruments"
+      },
+      {
+        "url": "https://regards.cnes.fr/html/swh/Satellites_en.html"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=759"
+      },
+      {
+        "url": "https://geodes.cnes.fr/projects/swh-spot5-l1a/"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/spot_5"
+      }
+    ]
+  },
+  "HRVIR_SPOT4": {
+    "id": "HRVIR_SPOT4",
+    "summary": "HRVIR_SPOT4 (High Resolution Visible and Infrared) is a retired multispectral instrument operated by CNES on SPOT-4. It is associated with a satellite platform and has public data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "HRVIR_SPOT4"
+      },
+      {
+        "label": "Name",
+        "value": "High Resolution Visible and Infrared"
+      },
+      {
+        "label": "Acronym",
+        "value": "HRVIR"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "SPOT-4"
+      },
+      {
+        "label": "Operator",
+        "value": "CNES"
+      },
+      {
+        "label": "Start date",
+        "value": "1998-03-24"
+      },
+      {
+        "label": "End date",
+        "value": "2013-06-29"
+      },
+      {
+        "label": "Status",
+        "value": "retired"
+      },
+      {
+        "label": "Availability",
+        "value": "public"
+      }
+    ],
+    "timeline": {
+      "name": "High Resolution Visible and Infrared",
+      "acronym": "HRVIR",
+      "type": "multispectral",
+      "status": "retired",
+      "start_date": "1998-03-24",
+      "end_date": "2013-06-29"
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "5"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "545-1665 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "70-170 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "10-20 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "M",
+        "center_wavelength": "645",
+        "bandwidth": "70",
+        "common_name": "red",
+        "gsd": "10",
+        "description": "High-resolution monospectral red band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "m 645 70 red 10 high-resolution monospectral red band  "
+      },
+      {
+        "id": "B1",
+        "center_wavelength": "545",
+        "bandwidth": "90",
+        "common_name": "green",
+        "gsd": "20",
+        "description": "Green band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b1 545 90 green 20 green band  "
+      },
+      {
+        "id": "B2",
+        "center_wavelength": "645",
+        "bandwidth": "70",
+        "common_name": "red",
+        "gsd": "20",
+        "description": "Red band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b2 645 70 red 20 red band  "
+      },
+      {
+        "id": "B3",
+        "center_wavelength": "835",
+        "bandwidth": "110",
+        "common_name": "nir08",
+        "gsd": "20",
+        "description": "Near-infrared band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b3 835 110 nir08 20 near-infrared band  "
+      },
+      {
+        "id": "B4",
+        "center_wavelength": "1665",
+        "bandwidth": "170",
+        "common_name": "swir16",
+        "gsd": "20",
+        "description": "Shortwave-infrared band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b4 1665 170 swir16 20 shortwave-infrared band  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "60"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "IndexDataBase",
+        "url": "https://www.indexdatabase.de/db/s-single.php?id=37"
+      },
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=26"
+      }
+    ],
+    "related": [
+      {
+        "id": "VGT1_SPOT4",
+        "name": "Vegetation",
+        "platform": "SPOT-4",
+        "href": "/instruments/VGT1_SPOT4",
+        "reason": "same platform"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://geodes.cnes.fr/typologies/spot/"
+      },
+      {
+        "url": "https://geodes-portal.cnes.fr/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://earth.esa.int/eogateway/missions/spot-4"
+      },
+      {
+        "url": "https://cnes.fr/en/projects/spot"
+      },
+      {
+        "url": "https://cnes.fr/projets/spot/instruments"
+      },
+      {
+        "url": "https://regards.cnes.fr/html/swh/Satellites_en.html"
+      },
+      {
+        "url": "https://www.intelligence-airbusds.com/files/pmedia/public/r1982_9_spot_resolutions_modes_spectraux_fr_sept2010.pdf"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=26"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/spot_4"
+      }
+    ]
+  },
+  "HRV_SPOT1": {
+    "id": "HRV_SPOT1",
+    "summary": "HRV_SPOT1 (High Resolution Visible) is a retired multispectral instrument operated by CNES on SPOT-1. It is associated with a satellite platform and has public data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "HRV_SPOT1"
+      },
+      {
+        "label": "Name",
+        "value": "High Resolution Visible"
+      },
+      {
+        "label": "Acronym",
+        "value": "HRV"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "SPOT-1"
+      },
+      {
+        "label": "Operator",
+        "value": "CNES"
+      },
+      {
+        "label": "Start date",
+        "value": "1986-02-22"
+      },
+      {
+        "label": "End date",
+        "value": "2003-11-17"
+      },
+      {
+        "label": "Status",
+        "value": "retired"
+      },
+      {
+        "label": "Availability",
+        "value": "public"
+      }
+    ],
+    "timeline": {
+      "name": "High Resolution Visible",
+      "acronym": "HRV",
+      "type": "multispectral",
+      "status": "retired",
+      "start_date": "1986-02-22",
+      "end_date": "2003-11-17"
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "4"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "545-835 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "70-230 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "10-20 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "615",
+        "bandwidth": "230",
+        "common_name": "pan",
+        "gsd": "10",
+        "description": "Panchromatic visible band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 615 230 pan 10 panchromatic visible band  "
+      },
+      {
+        "id": "B1",
+        "center_wavelength": "545",
+        "bandwidth": "90",
+        "common_name": "green",
+        "gsd": "20",
+        "description": "Green band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b1 545 90 green 20 green band  "
+      },
+      {
+        "id": "B2",
+        "center_wavelength": "645",
+        "bandwidth": "70",
+        "common_name": "red",
+        "gsd": "20",
+        "description": "Red band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b2 645 70 red 20 red band  "
+      },
+      {
+        "id": "B3",
+        "center_wavelength": "835",
+        "bandwidth": "110",
+        "common_name": "nir08",
+        "gsd": "20",
+        "description": "Near-infrared band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b3 835 110 nir08 20 near-infrared band  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "60"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "IndexDataBase",
+        "url": "https://www.indexdatabase.de/db/s-single.php?id=16"
+      },
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=19"
+      }
+    ],
+    "related": [
+      {
+        "id": "HRV_SPOT2",
+        "name": "High Resolution Visible",
+        "platform": "SPOT-2",
+        "href": "/instruments/HRV_SPOT2",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "HRV_SPOT3",
+        "name": "High Resolution Visible",
+        "platform": "SPOT-3",
+        "href": "/instruments/HRV_SPOT3",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://geodes.cnes.fr/projects/swh-spot1-l1c/"
+      },
+      {
+        "url": "https://geodes.cnes.fr/typologies/spot/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://earth.esa.int/eogateway/missions/spot-1"
+      },
+      {
+        "url": "https://cnes.fr/en/projects/spot"
+      },
+      {
+        "url": "https://cnes.fr/projets/spot/instruments"
+      },
+      {
+        "url": "https://regards.cnes.fr/html/swh/Satellites_en.html"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=19"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/instruments/view/hrv"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/spot_1"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/abs/pii/S0273117704009160"
+      }
+    ]
+  },
+  "HRV_SPOT2": {
+    "id": "HRV_SPOT2",
+    "summary": "HRV_SPOT2 (High Resolution Visible) is a retired multispectral instrument operated by CNES on SPOT-2. It is associated with a satellite platform and has public data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "HRV_SPOT2"
+      },
+      {
+        "label": "Name",
+        "value": "High Resolution Visible"
+      },
+      {
+        "label": "Acronym",
+        "value": "HRV"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "SPOT-2"
+      },
+      {
+        "label": "Operator",
+        "value": "CNES"
+      },
+      {
+        "label": "Start date",
+        "value": "1990-01-22"
+      },
+      {
+        "label": "End date",
+        "value": "2009-07-29"
+      },
+      {
+        "label": "Status",
+        "value": "retired"
+      },
+      {
+        "label": "Availability",
+        "value": "public"
+      }
+    ],
+    "timeline": {
+      "name": "High Resolution Visible",
+      "acronym": "HRV",
+      "type": "multispectral",
+      "status": "retired",
+      "start_date": "1990-01-22",
+      "end_date": "2009-07-29"
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "4"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "545-835 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "70-230 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "10-20 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "615",
+        "bandwidth": "230",
+        "common_name": "pan",
+        "gsd": "10",
+        "description": "Panchromatic visible band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 615 230 pan 10 panchromatic visible band  "
+      },
+      {
+        "id": "B1",
+        "center_wavelength": "545",
+        "bandwidth": "90",
+        "common_name": "green",
+        "gsd": "20",
+        "description": "Green band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b1 545 90 green 20 green band  "
+      },
+      {
+        "id": "B2",
+        "center_wavelength": "645",
+        "bandwidth": "70",
+        "common_name": "red",
+        "gsd": "20",
+        "description": "Red band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b2 645 70 red 20 red band  "
+      },
+      {
+        "id": "B3",
+        "center_wavelength": "835",
+        "bandwidth": "110",
+        "common_name": "nir08",
+        "gsd": "20",
+        "description": "Near-infrared band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b3 835 110 nir08 20 near-infrared band  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "60"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "IndexDataBase",
+        "url": "https://www.indexdatabase.de/db/s-single.php?id=16"
+      },
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=19"
+      }
+    ],
+    "related": [
+      {
+        "id": "HRV_SPOT1",
+        "name": "High Resolution Visible",
+        "platform": "SPOT-1",
+        "href": "/instruments/HRV_SPOT1",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "HRV_SPOT3",
+        "name": "High Resolution Visible",
+        "platform": "SPOT-3",
+        "href": "/instruments/HRV_SPOT3",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://geodes.cnes.fr/typologies/spot/"
+      },
+      {
+        "url": "https://geodes-portal.cnes.fr/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://earth.esa.int/eogateway/missions/spot-2"
+      },
+      {
+        "url": "https://cnes.fr/en/projects/spot"
+      },
+      {
+        "url": "https://cnes.fr/projets/spot/instruments"
+      },
+      {
+        "url": "https://regards.cnes.fr/html/swh/Satellites_en.html"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=19"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/instruments/view/hrv"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/spot_2"
+      }
+    ]
+  },
+  "HRV_SPOT3": {
+    "id": "HRV_SPOT3",
+    "summary": "HRV_SPOT3 (High Resolution Visible) is a retired multispectral instrument operated by CNES on SPOT-3. It is associated with a satellite platform and has public data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "HRV_SPOT3"
+      },
+      {
+        "label": "Name",
+        "value": "High Resolution Visible"
+      },
+      {
+        "label": "Acronym",
+        "value": "HRV"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "SPOT-3"
+      },
+      {
+        "label": "Operator",
+        "value": "CNES"
+      },
+      {
+        "label": "Start date",
+        "value": "1993-09-26"
+      },
+      {
+        "label": "End date",
+        "value": "1996-11-14"
+      },
+      {
+        "label": "Status",
+        "value": "retired"
+      },
+      {
+        "label": "Availability",
+        "value": "public"
+      }
+    ],
+    "timeline": {
+      "name": "High Resolution Visible",
+      "acronym": "HRV",
+      "type": "multispectral",
+      "status": "retired",
+      "start_date": "1993-09-26",
+      "end_date": "1996-11-14"
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "4"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "545-835 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "70-230 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "10-20 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "615",
+        "bandwidth": "230",
+        "common_name": "pan",
+        "gsd": "10",
+        "description": "Panchromatic visible band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 615 230 pan 10 panchromatic visible band  "
+      },
+      {
+        "id": "B1",
+        "center_wavelength": "545",
+        "bandwidth": "90",
+        "common_name": "green",
+        "gsd": "20",
+        "description": "Green band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b1 545 90 green 20 green band  "
+      },
+      {
+        "id": "B2",
+        "center_wavelength": "645",
+        "bandwidth": "70",
+        "common_name": "red",
+        "gsd": "20",
+        "description": "Red band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b2 645 70 red 20 red band  "
+      },
+      {
+        "id": "B3",
+        "center_wavelength": "835",
+        "bandwidth": "110",
+        "common_name": "nir08",
+        "gsd": "20",
+        "description": "Near-infrared band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b3 835 110 nir08 20 near-infrared band  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "60"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "IndexDataBase",
+        "url": "https://www.indexdatabase.de/db/s-single.php?id=16"
+      },
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=19"
+      }
+    ],
+    "related": [
+      {
+        "id": "HRV_SPOT1",
+        "name": "High Resolution Visible",
+        "platform": "SPOT-1",
+        "href": "/instruments/HRV_SPOT1",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "HRV_SPOT2",
+        "name": "High Resolution Visible",
+        "platform": "SPOT-2",
+        "href": "/instruments/HRV_SPOT2",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://geodes.cnes.fr/typologies/spot/"
+      },
+      {
+        "url": "https://geodes-portal.cnes.fr/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://earth.esa.int/eogateway/missions/spot-3"
+      },
+      {
+        "url": "https://cnes.fr/en/projects/spot"
+      },
+      {
+        "url": "https://cnes.fr/projets/spot/instruments"
+      },
+      {
+        "url": "https://regards.cnes.fr/html/swh/Satellites_en.html"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=19"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/instruments/view/hrv"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/spot_3"
+      }
+    ]
+  },
   "MODIS_AQUA": {
     "id": "MODIS_AQUA",
     "summary": "MODIS_AQUA (Moderate Resolution Imaging Spectroradiometer) is an operational multispectral instrument operated by NASA on Aqua. It is associated with a satellite platform and has public data availability.",
@@ -8173,6 +9294,396 @@
     "references": [
       {
         "url": "https://science.nasa.gov/mission/landsat/mss/"
+      }
+    ]
+  },
+  "NAOMI_SPOT6": {
+    "id": "NAOMI_SPOT6",
+    "summary": "NAOMI_SPOT6 (New AstroSat Optical Modular Instrument) is an operational multispectral instrument operated by Airbus Defence and Space on SPOT-6. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "NAOMI_SPOT6"
+      },
+      {
+        "label": "Name",
+        "value": "New AstroSat Optical Modular Instrument"
+      },
+      {
+        "label": "Acronym",
+        "value": "NAOMI"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "SPOT-6"
+      },
+      {
+        "label": "Operator",
+        "value": "Airbus Defence and Space"
+      },
+      {
+        "label": "Start date",
+        "value": "2012-09-09"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "New AstroSat Optical Modular Instrument",
+      "acronym": "NAOMI",
+      "type": "multispectral",
+      "status": "operational",
+      "start_date": "2012-09-09",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "5"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "486.5-818 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "60-289 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "2-8 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "599.5",
+        "bandwidth": "289",
+        "common_name": "pan",
+        "gsd": "2",
+        "description": "Panchromatic band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 599.5 289 pan 2 panchromatic band  "
+      },
+      {
+        "id": "B0",
+        "center_wavelength": "486.5",
+        "bandwidth": "65",
+        "common_name": "blue",
+        "gsd": "8",
+        "description": "Blue band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b0 486.5 65 blue 8 blue band  "
+      },
+      {
+        "id": "B1",
+        "center_wavelength": "557",
+        "bandwidth": "60",
+        "common_name": "green",
+        "gsd": "8",
+        "description": "Green band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b1 557 60 green 8 green band  "
+      },
+      {
+        "id": "B2",
+        "center_wavelength": "659",
+        "bandwidth": "70",
+        "common_name": "red",
+        "gsd": "8",
+        "description": "Red band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b2 659 70 red 8 red band  "
+      },
+      {
+        "id": "B3",
+        "center_wavelength": "818",
+        "bandwidth": "124",
+        "common_name": "nir08",
+        "gsd": "8",
+        "description": "Near-infrared band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b3 818 124 nir08 8 near-infrared band  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "60"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "IndexDataBase",
+        "url": "https://www.indexdatabase.de/db/s-single.php?id=173"
+      },
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1765"
+      }
+    ],
+    "related": [
+      {
+        "id": "NAOMI_SPOT7",
+        "name": "New AstroSat Optical Modular Instrument",
+        "platform": "SPOT-7 (Azersky)",
+        "href": "/instruments/NAOMI_SPOT7",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://space-solutions.airbus.com/imagery/how-to-order-imagery-and-data/"
+      },
+      {
+        "url": "https://space-solutions.airbus.com/imagery/how-to-order-imagery-and-data/archive-preview-tool/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://earth.esa.int/eogateway/missions/spot-6"
+      },
+      {
+        "url": "https://cnes.fr/en/projects/spot"
+      },
+      {
+        "url": "https://space-solutions.airbus.com/imagery/our-optical-and-radar-satellite-imagery/spot/"
+      },
+      {
+        "url": "https://www.intelligence-airbusds.com/files/pmedia/public/r2767_9_int_012_spot6-7_en_low-2.pdf"
+      },
+      {
+        "url": "https://www.engesat.com.br/wp-content/uploads/SPOT6-7_UserGuide_201906.pdf"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1765"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/spot_6"
+      }
+    ]
+  },
+  "NAOMI_SPOT7": {
+    "id": "NAOMI_SPOT7",
+    "summary": "NAOMI_SPOT7 (New AstroSat Optical Modular Instrument) is a retired multispectral instrument operated by Azercosmos on SPOT-7 (Azersky). It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "NAOMI_SPOT7"
+      },
+      {
+        "label": "Name",
+        "value": "New AstroSat Optical Modular Instrument"
+      },
+      {
+        "label": "Acronym",
+        "value": "NAOMI"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "SPOT-7 (Azersky)"
+      },
+      {
+        "label": "Operator",
+        "value": "Azercosmos"
+      },
+      {
+        "label": "Start date",
+        "value": "2014-06-30"
+      },
+      {
+        "label": "End date",
+        "value": "2023-03-17"
+      },
+      {
+        "label": "Status",
+        "value": "retired"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "New AstroSat Optical Modular Instrument",
+      "acronym": "NAOMI",
+      "type": "multispectral",
+      "status": "retired",
+      "start_date": "2014-06-30",
+      "end_date": "2023-03-17"
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "5"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "486.5-818 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "60-289 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "2-8 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "599.5",
+        "bandwidth": "289",
+        "common_name": "pan",
+        "gsd": "2",
+        "description": "Panchromatic band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 599.5 289 pan 2 panchromatic band  "
+      },
+      {
+        "id": "B0",
+        "center_wavelength": "486.5",
+        "bandwidth": "65",
+        "common_name": "blue",
+        "gsd": "8",
+        "description": "Blue band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b0 486.5 65 blue 8 blue band  "
+      },
+      {
+        "id": "B1",
+        "center_wavelength": "557",
+        "bandwidth": "60",
+        "common_name": "green",
+        "gsd": "8",
+        "description": "Green band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b1 557 60 green 8 green band  "
+      },
+      {
+        "id": "B2",
+        "center_wavelength": "659",
+        "bandwidth": "70",
+        "common_name": "red",
+        "gsd": "8",
+        "description": "Red band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b2 659 70 red 8 red band  "
+      },
+      {
+        "id": "B3",
+        "center_wavelength": "818",
+        "bandwidth": "124",
+        "common_name": "nir08",
+        "gsd": "8",
+        "description": "Near-infrared band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b3 818 124 nir08 8 near-infrared band  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "60"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "IndexDataBase",
+        "url": "https://www.indexdatabase.de/db/s-single.php?id=174"
+      },
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1765"
+      }
+    ],
+    "related": [
+      {
+        "id": "NAOMI_SPOT6",
+        "name": "New AstroSat Optical Modular Instrument",
+        "platform": "SPOT-6",
+        "href": "/instruments/NAOMI_SPOT6",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://space-solutions.airbus.com/imagery/how-to-order-imagery-and-data/"
+      },
+      {
+        "url": "https://space-solutions.airbus.com/imagery/how-to-order-imagery-and-data/archive-preview-tool/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://earth.esa.int/eogateway/missions/spot-6"
+      },
+      {
+        "url": "https://cnes.fr/en/projects/spot"
+      },
+      {
+        "url": "https://space-solutions.airbus.com/imagery/our-optical-and-radar-satellite-imagery/spot/"
+      },
+      {
+        "url": "https://www.intelligence-airbusds.com/files/pmedia/public/r2767_9_int_012_spot6-7_en_low-2.pdf"
+      },
+      {
+        "url": "https://www.engesat.com.br/wp-content/uploads/SPOT6-7_UserGuide_201906.pdf"
+      },
+      {
+        "url": "https://azercosmos.az/az/media-center/news/azersky-peyki-missiyasini-sona-catdirmisdir"
+      },
+      {
+        "url": "https://api.azercosmos.az/files/annual_report_2023.pdf"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1765"
+      },
+      {
+        "url": "https://www.restec.or.jp/satellite/spot-6-7"
       }
     ]
   },
@@ -12976,6 +14487,628 @@
       },
       {
         "url": "https://ntrs.nasa.gov/api/citations/19830013201/downloads/19830013201.pdf"
+      }
+    ]
+  },
+  "VGT1_SPOT4": {
+    "id": "VGT1_SPOT4",
+    "summary": "VGT1_SPOT4 (Vegetation) is a retired multispectral instrument operated by CNES on SPOT-4. It is associated with a satellite platform and has public data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "VGT1_SPOT4"
+      },
+      {
+        "label": "Name",
+        "value": "Vegetation"
+      },
+      {
+        "label": "Acronym",
+        "value": "VGT-1"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "SPOT-4"
+      },
+      {
+        "label": "Operator",
+        "value": "CNES"
+      },
+      {
+        "label": "Start date",
+        "value": "1998-03-24"
+      },
+      {
+        "label": "End date",
+        "value": "2013-01-11"
+      },
+      {
+        "label": "Status",
+        "value": "retired"
+      },
+      {
+        "label": "Availability",
+        "value": "public"
+      }
+    ],
+    "timeline": {
+      "name": "Vegetation",
+      "acronym": "VGT-1",
+      "type": "multispectral",
+      "status": "retired",
+      "start_date": "1998-03-24",
+      "end_date": "2013-01-11"
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "4"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "450-1665 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "40-170 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "1150 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "B0",
+        "center_wavelength": "450",
+        "bandwidth": "40",
+        "common_name": "blue",
+        "gsd": "1150",
+        "description": "Blue band for atmospheric correction",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b0 450 40 blue 1150 blue band for atmospheric correction  "
+      },
+      {
+        "id": "B2",
+        "center_wavelength": "645",
+        "bandwidth": "70",
+        "common_name": "red",
+        "gsd": "1150",
+        "description": "Red vegetation band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b2 645 70 red 1150 red vegetation band  "
+      },
+      {
+        "id": "B3",
+        "center_wavelength": "835",
+        "bandwidth": "110",
+        "common_name": "nir08",
+        "gsd": "1150",
+        "description": "Near-infrared vegetation band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b3 835 110 nir08 1150 near-infrared vegetation band  "
+      },
+      {
+        "id": "MIR",
+        "center_wavelength": "1665",
+        "bandwidth": "170",
+        "common_name": "swir16",
+        "gsd": "1150",
+        "description": "Mid-infrared vegetation and surface-moisture band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "mir 1665 170 swir16 1150 mid-infrared vegetation and surface-moisture band  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "2250"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=404"
+      }
+    ],
+    "related": [
+      {
+        "id": "VGT2_SPOT5",
+        "name": "Vegetation",
+        "platform": "SPOT-5",
+        "href": "/instruments/VGT2_SPOT5",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "VGT3_PROBAV",
+        "name": "Vegetation",
+        "platform": "PROBA-V",
+        "href": "/instruments/VGT3_PROBAV",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "HRVIR_SPOT4",
+        "name": "High Resolution Visible and Infrared",
+        "platform": "SPOT-4",
+        "href": "/instruments/HRVIR_SPOT4",
+        "reason": "same platform"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://dataspace.copernicus.eu/spot-vegetation"
+      },
+      {
+        "url": "https://docs.terrascope.be/DataProducts/SPOT-VGT/ProductsOverview.html"
+      },
+      {
+        "url": "https://spot-vegetation.com/en"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://cnes.fr/projets/vegetation"
+      },
+      {
+        "url": "https://cnes.fr/projets/vegetation/instruments"
+      },
+      {
+        "url": "https://earth.esa.int/eogateway/missions/spot-4"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=404"
+      },
+      {
+        "url": "https://publications.vito.be/2016-1034-spotvgt-collection-3-products-user-manual-v10.pdf"
+      },
+      {
+        "url": "https://spot-vegetation.com/en"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/spot_4"
+      }
+    ]
+  },
+  "VGT2_SPOT5": {
+    "id": "VGT2_SPOT5",
+    "summary": "VGT2_SPOT5 (Vegetation) is a retired multispectral instrument operated by CNES on SPOT-5. It is associated with a satellite platform and has public data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "VGT2_SPOT5"
+      },
+      {
+        "label": "Name",
+        "value": "Vegetation"
+      },
+      {
+        "label": "Acronym",
+        "value": "VGT-2"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "SPOT-5"
+      },
+      {
+        "label": "Operator",
+        "value": "CNES"
+      },
+      {
+        "label": "Start date",
+        "value": "2002-05-04"
+      },
+      {
+        "label": "End date",
+        "value": "2014-05-31"
+      },
+      {
+        "label": "Status",
+        "value": "retired"
+      },
+      {
+        "label": "Availability",
+        "value": "public"
+      }
+    ],
+    "timeline": {
+      "name": "Vegetation",
+      "acronym": "VGT-2",
+      "type": "multispectral",
+      "status": "retired",
+      "start_date": "2002-05-04",
+      "end_date": "2014-05-31"
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "4"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "450-1665 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "40-170 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "1150 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "B0",
+        "center_wavelength": "450",
+        "bandwidth": "40",
+        "common_name": "blue",
+        "gsd": "1150",
+        "description": "Blue band for atmospheric correction",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b0 450 40 blue 1150 blue band for atmospheric correction  "
+      },
+      {
+        "id": "B2",
+        "center_wavelength": "645",
+        "bandwidth": "70",
+        "common_name": "red",
+        "gsd": "1150",
+        "description": "Red vegetation band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b2 645 70 red 1150 red vegetation band  "
+      },
+      {
+        "id": "B3",
+        "center_wavelength": "835",
+        "bandwidth": "110",
+        "common_name": "nir08",
+        "gsd": "1150",
+        "description": "Near-infrared vegetation band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b3 835 110 nir08 1150 near-infrared vegetation band  "
+      },
+      {
+        "id": "MIR",
+        "center_wavelength": "1665",
+        "bandwidth": "170",
+        "common_name": "swir16",
+        "gsd": "1150",
+        "description": "Mid-infrared vegetation and surface-moisture band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "mir 1665 170 swir16 1150 mid-infrared vegetation and surface-moisture band  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "2250"
+      }
+    ],
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=404"
+      }
+    ],
+    "related": [
+      {
+        "id": "VGT1_SPOT4",
+        "name": "Vegetation",
+        "platform": "SPOT-4",
+        "href": "/instruments/VGT1_SPOT4",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "VGT3_PROBAV",
+        "name": "Vegetation",
+        "platform": "PROBA-V",
+        "href": "/instruments/VGT3_PROBAV",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "HRG_SPOT5",
+        "name": "High Resolution Geometric",
+        "platform": "SPOT-5",
+        "href": "/instruments/HRG_SPOT5",
+        "reason": "same platform"
+      },
+      {
+        "id": "HRS_SPOT5",
+        "name": "High Resolution Stereoscopic",
+        "platform": "SPOT-5",
+        "href": "/instruments/HRS_SPOT5",
+        "reason": "same platform"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://dataspace.copernicus.eu/spot-vegetation"
+      },
+      {
+        "url": "https://docs.terrascope.be/DataProducts/SPOT-VGT/ProductsOverview.html"
+      },
+      {
+        "url": "https://spot-vegetation.com/en"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://cnes.fr/projets/vegetation"
+      },
+      {
+        "url": "https://cnes.fr/projets/vegetation/instruments"
+      },
+      {
+        "url": "https://earth.esa.int/eogateway/missions/spot-5"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=404"
+      },
+      {
+        "url": "https://publications.vito.be/2016-1034-spotvgt-collection-3-products-user-manual-v10.pdf"
+      },
+      {
+        "url": "https://spot-vegetation.com/en"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/spot_5"
+      }
+    ]
+  },
+  "VGT3_PROBAV": {
+    "id": "VGT3_PROBAV",
+    "summary": "VGT3_PROBAV (Vegetation) is a retired multispectral instrument operated by ESA on PROBA-V. It is associated with a satellite platform and has public data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "VGT3_PROBAV"
+      },
+      {
+        "label": "Name",
+        "value": "Vegetation"
+      },
+      {
+        "label": "Acronym",
+        "value": "VGT-3"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "PROBA-V"
+      },
+      {
+        "label": "Operator",
+        "value": "ESA"
+      },
+      {
+        "label": "Start date",
+        "value": "2013-05-07"
+      },
+      {
+        "label": "End date",
+        "value": "2021-10-31"
+      },
+      {
+        "label": "Status",
+        "value": "retired"
+      },
+      {
+        "label": "Availability",
+        "value": "public"
+      }
+    ],
+    "timeline": {
+      "name": "Vegetation",
+      "acronym": "VGT-3",
+      "type": "multispectral",
+      "status": "retired",
+      "start_date": "2013-05-07",
+      "end_date": "2021-10-31"
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "4"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "460-1610 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "42-121 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "100-200 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Available",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/VGT3_PROBAV_SRF.csv",
+        "link_text": "Download CSV"
+      }
+    ],
+    "bands": [
+      {
+        "id": "BLUE",
+        "center_wavelength": "460",
+        "bandwidth": "42",
+        "common_name": "blue",
+        "gsd": "100",
+        "description": "Blue band for atmospheric correction",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "blue 460 42 blue 100 blue band for atmospheric correction  "
+      },
+      {
+        "id": "RED",
+        "center_wavelength": "658",
+        "bandwidth": "82",
+        "common_name": "red",
+        "gsd": "100",
+        "description": "Red vegetation band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red 658 82 red 100 red vegetation band  "
+      },
+      {
+        "id": "NIR",
+        "center_wavelength": "834",
+        "bandwidth": "121",
+        "common_name": "nir08",
+        "gsd": "100",
+        "description": "Near-infrared vegetation band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "nir 834 121 nir08 100 near-infrared vegetation band  "
+      },
+      {
+        "id": "SWIR",
+        "center_wavelength": "1610",
+        "bandwidth": "89",
+        "common_name": "swir16",
+        "gsd": "200",
+        "description": "Shortwave-infrared vegetation and surface-moisture band",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "swir 1610 89 swir16 200 shortwave-infrared vegetation and surface-moisture band  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Across Fov",
+        "value": "102"
+      },
+      {
+        "label": "Swath Width",
+        "value": "2250"
+      }
+    ],
+    "data_access": [
+      {
+        "key": "ee",
+        "title": "Google Earth Engine",
+        "stac_endpoint": "",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://developers.google.com/earth-engine/datasets/catalog/VITO_PROBAV_C1_S1_TOC_333M",
+            "collection": "VITO/PROBAV/C1/S1_TOC_333M"
+          },
+          {
+            "label": "Bottom of atmosphere",
+            "docs": "https://developers.google.com/earth-engine/datasets/catalog/VITO_PROBAV_C1_S1_TOC_333M",
+            "collection": "VITO/PROBAV/C1/S1_TOC_333M"
+          }
+        ]
+      }
+    ],
+    "external_catalogues": [
+      {
+        "label": "IndexDataBase",
+        "url": "https://www.indexdatabase.de/db/s-single.php?id=169"
+      },
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1664"
+      }
+    ],
+    "related": [
+      {
+        "id": "VGT1_SPOT4",
+        "name": "Vegetation",
+        "platform": "SPOT-4",
+        "href": "/instruments/VGT1_SPOT4",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "VGT2_SPOT5",
+        "name": "Vegetation",
+        "platform": "SPOT-5",
+        "href": "/instruments/VGT2_SPOT5",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://proba-v.vgt.vito.be/en/proba-v-collection-2-data-access"
+      },
+      {
+        "url": "https://documentation.dataspace.copernicus.eu/APIs/openEO/openeo-community-examples/python/AccessPROBA-V/PROBA_V.html"
+      },
+      {
+        "url": "https://developers.google.com/earth-engine/datasets/catalog/VITO_PROBAV_C1_S1_TOC_333M"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://earth.esa.int/eogateway/instruments/vegetation-proba-v"
+      },
+      {
+        "url": "https://earth.esa.int/eogateway/instruments/vegetation-proba-v/description"
+      },
+      {
+        "url": "https://cnes.fr/projets/vegetation"
+      },
+      {
+        "url": "https://cnes.fr/projets/vegetation/instruments"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1664"
+      },
+      {
+        "url": "https://proba-v.vgt.vito.be/sites/probavvgt/files/downloads/PROBA-V_C2_Products_User_Manual.pdf"
+      },
+      {
+        "url": "https://proba-v.vgt.vito.be/en/quality/spectral-response-functions"
+      },
+      {
+        "url": "https://proba-v.vgt.vito.be/en/proba-v-ready-close-its-eyes"
+      },
+      {
+        "url": "https://developers.google.com/earth-engine/datasets/catalog/VITO_PROBAV_C1_S1_TOC_333M"
       }
     ]
   },

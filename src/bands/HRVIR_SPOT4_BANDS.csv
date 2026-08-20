@@ -1,0 +1,6 @@
+band,center_wavelength,bandwidth,band_description,common_name,gsd
+M,645,70,High-resolution monospectral red band,red,10
+B1,545,90,Green band,green,20
+B2,645,70,Red band,red,20
+B3,835,110,Near-infrared band,nir08,20
+B4,1665,170,Shortwave-infrared band,swir16,20

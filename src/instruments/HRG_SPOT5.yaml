@@ -1,0 +1,45 @@
+id: HRG_SPOT5
+name: High Resolution Geometric
+acronym: HRG
+type: multispectral
+platform_type: satellite
+platform:
+  - SPOT-5
+operator:
+  - CNES
+start_date: 2002-05-04
+end_date: 2015-03-27
+status: retired
+availability: public
+contributors:
+  - "https://github.com/davemlz"
+references:
+  - "https://earth.esa.int/eogateway/missions/spot-5"
+  - "https://cnes.fr/en/projects/spot"
+  - "https://cnes.fr/projets/spot/instruments"
+  - "https://regards.cnes.fr/html/swh/Satellites_en.html"
+  - "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=183"
+  - "https://geodes.cnes.fr/projects/swh-spot5-l1a/"
+  - "https://space.oscar.wmo.int/satellites/view/spot_5"
+notes: >-
+  SPOT-5 carried two HRG instruments, each with a nominal 60 km swath; using
+  both instruments together provided up to 117 km. The panchromatic detector
+  sampled at 5 m. The 2.5 m THR super-mode was a processed product generated
+  from two simultaneous 5 m images acquired with a half-pixel offset, not a
+  native 2.5 m detector sampling distance.
+
+data_links:
+  - "https://geodes.cnes.fr/projects/swh-spot5-l1a/"
+  - "https://geodes-portal.cnes.fr/"
+
+extensions:
+
+  spectral:
+    bands: HRG_SPOT5_BANDS.csv
+
+  imaging:
+    swath_width: 60
+
+  cross_links:
+    idb: "https://www.indexdatabase.de/db/s-single.php?id=38"
+    ceos: "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=183"

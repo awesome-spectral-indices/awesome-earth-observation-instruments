@@ -1,0 +1,46 @@
+id: VGT2_SPOT5
+name: Vegetation
+acronym: VGT-2
+type: multispectral
+platform_type: satellite
+platform:
+  - SPOT-5
+operator:
+  - CNES
+start_date: 2002-05-04
+end_date: 2014-05-31
+status: retired
+availability: public
+contributors:
+  - "https://github.com/davemlz"
+references:
+  - "https://cnes.fr/projets/vegetation"
+  - "https://cnes.fr/projets/vegetation/instruments"
+  - "https://earth.esa.int/eogateway/missions/spot-5"
+  - "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=404"
+  - "https://publications.vito.be/2016-1034-spotvgt-collection-3-products-user-manual-v10.pdf"
+  - "https://spot-vegetation.com/en"
+  - "https://space.oscar.wmo.int/satellites/view/spot_5"
+notes: >-
+  VGT-2 retained the VGT-1 spectral configuration while improving stray-light
+  control, the MIR detector, calibration, and attitude restitution. Its native
+  nadir ground sampling distance was approximately 1.15 km and increased
+  toward the swath edge; standard synthesis products were distributed on a
+  1 km grid. SPOT-VEGETATION measurements concluded on 2014-05-31, before the
+  end of the wider SPOT-5 mission.
+
+data_links:
+  - "https://dataspace.copernicus.eu/spot-vegetation"
+  - "https://docs.terrascope.be/DataProducts/SPOT-VGT/ProductsOverview.html"
+  - "https://spot-vegetation.com/en"
+
+extensions:
+
+  spectral:
+    bands: VGT12_SPOT45_BANDS.csv
+
+  imaging:
+    swath_width: 2250
+
+  cross_links:
+    ceos: "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=404"
