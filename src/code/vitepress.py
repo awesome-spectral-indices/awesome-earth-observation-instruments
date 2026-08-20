@@ -217,7 +217,7 @@ def render_frontmatter(instrument: dict[str, Any]) -> str:
         f"    alt: {platform_type} platform",
         "  actions:",
         "    - theme: alt",
-        "      text: 🡰 Back to Instrument Index",
+        "      text: 🡰 Back to Search Instruments",
         "      link: /instruments/",
         "",
         "---",
@@ -387,7 +387,7 @@ def render_index(instruments: dict[str, dict[str, Any]]) -> str:
     """Render the VitePress instrument index page."""
 
     lines = [
-        "# Instrument Index",
+        "# Search Instruments",
         "",
         "Browse the instruments currently available in the Awesome Earth Observation Instruments catalogue.",
         "",

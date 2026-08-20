@@ -1,4 +1,4 @@
-# Instrument Index
+# Search Instruments
 
 Browse the instruments currently available in the Awesome Earth Observation Instruments catalogue.
 

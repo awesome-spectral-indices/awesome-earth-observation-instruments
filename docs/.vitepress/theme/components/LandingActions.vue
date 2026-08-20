@@ -4,16 +4,18 @@ import { withBase } from 'vitepress'
 
 <template>
   <nav class="landing-actions" aria-label="Catalogue actions">
-    <div class="landing-action-group">
-      <span class="landing-action-label">Explore the catalogue</span>
-      <div class="landing-action-row">
+    <div class="landing-action-row">
+      <div class="landing-action-group">
         <a
           class="landing-action landing-action-primary"
           :href="withBase('/instruments/')"
-          aria-label="Explore the catalogue in the Instrument Index"
+          aria-label="Search instruments in the catalogue"
         >
-          Instrument Index
+          Search Instruments
         </a>
+        <span class="landing-action-label">Explore</span>
+      </div>
+      <div class="landing-action-group">
         <a
           class="landing-action landing-action-secondary"
           href="https://awesome-spectral-indices.github.io/xeo/"
@@ -21,18 +23,18 @@ import { withBase } from 'vitepress'
         >
           Python API <span class="landing-action-symbol" aria-hidden="true">↗</span>
         </a>
+        <span class="landing-action-label">Code</span>
       </div>
-    </div>
-
-    <div class="landing-action-group landing-action-download-group">
-      <span class="landing-action-label">Download the catalogue</span>
-      <a
-        class="landing-action landing-action-download"
-        href="https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/catalogue/catalogue.json"
-        aria-label="Download the catalogue as JSON"
-      >
-        JSON <span class="landing-action-symbol" aria-hidden="true">↓</span>
-      </a>
+      <div class="landing-action-group">
+        <a
+          class="landing-action landing-action-secondary"
+          href="https://doi.org/10.48550/arXiv.2606.13923"
+          aria-label="Read the catalogue paper"
+        >
+          Read the paper <span class="landing-action-symbol" aria-hidden="true">↗</span>
+        </a>
+        <span class="landing-action-label">Arxiv</span>
+      </div>
     </div>
   </nav>
 </template>

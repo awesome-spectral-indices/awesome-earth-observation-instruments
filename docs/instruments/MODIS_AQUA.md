@@ -14,7 +14,7 @@ hero:
     alt: satellite platform
   actions:
     - theme: alt
-      text: 🡰 Back to Instrument Index
+      text: 🡰 Back to Search Instruments
       link: /instruments/
 
 ---

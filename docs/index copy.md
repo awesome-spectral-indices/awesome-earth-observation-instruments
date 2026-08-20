@@ -8,7 +8,7 @@ hero:
   tagline: A machine-readable catalogue of Earth observation instruments with spectral, spatial, temporal, and operational characteristics
   actions:
     - theme: brand
-      text: Instrument Index
+      text: Search Instruments
       link: /instruments
     - theme: alt
       text: Schema
@@ -22,4 +22,3 @@ features:
   - title: Feature C
     details: Lorem ipsum dolor sit amet, consectetur adipiscing elit
 ---
-

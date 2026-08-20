@@ -9,6 +9,6 @@ aside: false
 
 Explore the composition, history, spectral coverage, and connectivity of the
 catalogue. The figures are generated from the same metadata used by the
-instrument index and update whenever the catalogue is rebuilt.
+instrument search page and update whenever the catalogue is rebuilt.
 
 <CatalogueDashboard />

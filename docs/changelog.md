@@ -22,6 +22,8 @@ All notable changes to Awesome Earth Observation Instruments are summarized here
   VitePress website.
 - Added an interactive catalogue dashboard covering instrument composition,
   operations, spectral resources, data access, and external catalogue links.
+- Renamed the website catalogue index to `Search Instruments` and redesigned
+  the landing-page actions around the site brand color.
 - Grouped secondary website links under a `More` navigation menu.
 
 ## 0.3.0

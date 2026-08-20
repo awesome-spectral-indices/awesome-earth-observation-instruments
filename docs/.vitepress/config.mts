@@ -9,7 +9,7 @@ export default defineConfig({
     // https://vitepress.dev/reference/default-theme-config
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Instrument Index', link: '/instruments/' },
+      { text: 'Search Instruments', link: '/instruments/' },
       { text: 'Schema', link: '/schema' },
       { text: 'Python API', link: 'https://awesome-spectral-indices.github.io/xeo/' },
       {
