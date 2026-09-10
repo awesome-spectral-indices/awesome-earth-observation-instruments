@@ -8,8 +8,8 @@
 <a href="https://github.com/sindresorhus/awesome" target="_blank">
     <img src="https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg" alt="Awesome">
 </a>
-<a href="https://arxiv.org/abs/2606.13923" target="_blank">
-    <img src="https://img.shields.io/badge/arXiv-2606.13923-b31b1b.svg" alt="arXiv">
+<a href="https://doi.org/10.5194/isprs-archives-L-4-W1-2026-167-2026" target="_blank">
+    <img src="https://img.shields.io/badge/DOI-10.5194%2Fisprs--archives--L--4--W1--2026--167--2026-blue.svg" alt="Published paper DOI">
 </a>
 <a href="https://github.com/awesome-spectral-indices/awesome-earth-observation-instruments/actions/workflows/tests.yml" target="_blank">
     <img src="https://github.com/awesome-spectral-indices/awesome-earth-observation-instruments/actions/workflows/tests.yml/badge.svg" alt="Tests">

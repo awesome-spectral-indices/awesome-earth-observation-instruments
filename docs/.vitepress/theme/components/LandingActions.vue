@@ -28,12 +28,12 @@ import { withBase } from 'vitepress'
       <div class="landing-action-group">
         <a
           class="landing-action landing-action-secondary"
-          href="https://doi.org/10.48550/arXiv.2606.13923"
+          href="https://doi.org/10.5194/isprs-archives-L-4-W1-2026-167-2026"
           aria-label="Read the catalogue paper"
         >
           Read the paper <span class="landing-action-symbol" aria-hidden="true">↗</span>
         </a>
-        <span class="landing-action-label">Arxiv</span>
+        <span class="landing-action-label">Paper</span>
       </div>
     </div>
   </nav>

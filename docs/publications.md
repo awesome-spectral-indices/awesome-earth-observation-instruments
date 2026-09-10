@@ -8,15 +8,15 @@ please cite the relevant publication and link back to the repository.
 Use the following bibtex entry:
 
 ```bibtex
-@misc{montero2026towards,
-  doi = {10.48550/ARXIV.2606.13923},
-  url = {https://arxiv.org/abs/2606.13923},
-  author = {Montero,  David and Aybar,  César and Mahecha,  Miguel D. and Gómez-Chova,  Luis},
-  keywords = {Databases (cs.DB),  Digital Libraries (cs.DL),  FOS: Computer and information sciences,  FOS: Computer and information sciences},
+@article{montero2026towards,
+  author = {Montero, David and Aybar, César and Mahecha, Miguel D. and Gómez-Chova, Luis},
   title = {Towards an open registry of Earth observation instruments},
-  publisher = {arXiv},
+  journal = {The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences},
+  volume = {L-4/W1-2026},
+  pages = {167--174},
   year = {2026},
-  copyright = {Creative Commons Attribution 4.0 International}
+  doi = {10.5194/isprs-archives-L-4-W1-2026-167-2026},
+  url = {https://doi.org/10.5194/isprs-archives-L-4-W1-2026-167-2026}
 }
 ```
 
@@ -25,6 +25,5 @@ Use the following bibtex entry:
 Use the following APA citation style:
 
 ```
-Montero, D., Aybar, C., Mahecha, M. D., & Gómez-Chova, L. (2026). Towards an open registry of Earth observation instruments. https://doi.org/10.48550/ARXIV.2606.13923
+Montero, D., Aybar, C., Mahecha, M. D., & Gómez-Chova, L. (2026). Towards an open registry of Earth observation instruments. The International Archives of the Photogrammetry, Remote Sensing and Spatial Information Sciences, L-4/W1-2026, 167–174. https://doi.org/10.5194/isprs-archives-L-4-W1-2026-167-2026
 ```
-
