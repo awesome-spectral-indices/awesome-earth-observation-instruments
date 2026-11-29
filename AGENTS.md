@@ -50,7 +50,10 @@ It must provide:
      `ne_delta_t` must be a positive value in kelvin.
    - `range`: `min` and `max` must be non-negative, and `min < max`.
    - `spectral_response_function`: the CSV must exist in `src/srf/`, include a
-     `wavelength` column, and its band columns must match the spectral bands.
+     `wavelength` column with unique, increasing values, contain only numeric
+     columns, and its band columns must match the spectral bands.
+   - `spectral_response_function_source` documents the original SRF data and
+     requires `spectral_response_function`.
 
 ## Catalogue Generation
 

@@ -819,6 +819,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/ASTER_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://asterweb.jpl.nasa.gov/content/01_mission/03_instrument/archive/vnir.txt",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -4453,6 +4459,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/ETM_L7_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -5820,6 +5832,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MODIS_AQUA_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://mcst.gsfc.nasa.gov/calibration/parameters",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -6379,6 +6397,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MODIS_TERRA_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://mcst.gsfc.nasa.gov/calibration/parameters",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -6945,6 +6969,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSI_S2A_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://sentiwiki.copernicus.eu/web/s2-documents",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -7309,6 +7339,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSI_S2B_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://sentiwiki.copernicus.eu/web/s2-documents",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -7669,6 +7705,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSI_S2C_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://sentiwiki.copernicus.eu/web/s2-documents",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -8033,6 +8075,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSS_L1_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -8251,6 +8299,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSS_L2_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -8469,6 +8523,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSS_L3_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -8687,6 +8747,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSS_L4_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -8912,6 +8978,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSS_L5_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -9523,6 +9595,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/OLCI_S3A_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://sentiwiki.copernicus.eu/web/s3-olci-instrument",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -9984,6 +10062,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/OLCI_S3B_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://sentiwiki.copernicus.eu/web/s3-olci-instrument",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -10445,6 +10529,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/OLI2_L9_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -10720,6 +10810,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/OLI_L8_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -12070,6 +12166,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/SLSTR_S3A_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://sentiwiki.copernicus.eu/web/s3-slstr-instrument",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -12422,6 +12524,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/SLSTR_S3B_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://sentiwiki.copernicus.eu/web/s3-slstr-instrument",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -12947,6 +13055,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/TIRS2_L9_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -13148,6 +13262,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/TIRS_L8_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -13357,6 +13477,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/TM_L4_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -13611,6 +13737,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/TM_L5_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+        "link_text": "Open source"
       }
     ],
     "bands": [
@@ -14264,6 +14396,12 @@
         "value": "Available",
         "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/VGT3_PROBAV_SRF.csv",
         "link_text": "Download CSV"
+      },
+      {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": "https://proba-v.vgt.vito.be/en/quality/spectral-response-functions",
+        "link_text": "Open source"
       }
     ],
     "bands": [

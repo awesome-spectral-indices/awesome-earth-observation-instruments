@@ -119,6 +119,27 @@ properties:
     type: string
     description: Filename of the spectral response function (SRF) CSV file (with extension)
 
+  spectral_response_function_source:
+    type: object
+    description: Origin of the spectral response function (SRF) data in the CSV file
+    additionalProperties: false
+    required:
+      - url
+    properties:
+      url:
+        type: string
+        description: URL of the original SRF data as published by its provider (direct file link when available)
+      page:
+        type: string
+        description: URL of the page that describes or lists the original SRF data
+      notes:
+        type: string
+        description: Processing applied to the original data to produce the CSV file (e.g., unit conversion, band renaming, removal of duplicated samples)
+
+dependentRequired:
+  spectral_response_function_source:
+    - spectral_response_function
+
 allOf:
   - oneOf:
       - required: [bands]

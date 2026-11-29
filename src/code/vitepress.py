@@ -653,6 +653,22 @@ def quick_facts(instrument: dict[str, Any]) -> list[dict[str, str]]:
     ]
 
 
+def srf_source_items(spectral: dict[str, Any]) -> list[dict[str, str]]:
+    """Return a link to the original SRF data, when documented."""
+
+    source = spectral.get("spectral_response_function_source")
+    if not isinstance(source, dict) or not text_value(source.get("url")):
+        return []
+
+    item = {
+        "label": "SRF source",
+        "value": "Original data",
+        "url": text_value(source.get("page")) or text_value(source.get("url")),
+        "link_text": "Open source",
+    }
+    return [item]
+
+
 def spectral_summary(instrument: dict[str, Any]) -> list[dict[str, str]]:
     """Return high-level spectral characteristics."""
 
@@ -697,6 +713,7 @@ def spectral_summary(instrument: dict[str, Any]) -> list[dict[str, str]]:
         {"label": "Bandwidth range", "value": range_text(bandwidths, "nm")},
         {"label": "Ground sampling distance", "value": range_text(gsds, "m")},
         srf_item,
+        *srf_source_items(spectral),
     ]
 
     if isinstance(range_info, dict) and range_info:

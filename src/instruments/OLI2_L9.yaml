@@ -25,6 +25,10 @@ extensions:
   spectral:
     bands: OLI89_BANDS.csv
     spectral_response_function: OLI2_L9_SRF.csv
+    spectral_response_function_source:
+      url: "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L9_OLI2_RSR.xlsx"
+      page: "https://landsat.usgs.gov/spectral-characteristics-viewer"
+      notes: "Identical to the Ball BA RSR v1.0 file published by NASA."
     
   data_access:
     ee:

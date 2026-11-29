@@ -45,6 +45,10 @@ extensions:
   spectral:
     bands: SLSTR_BANDS.csv
     spectral_response_function: SLSTR_S3B_SRF.csv
+    spectral_response_function_source:
+      url: "https://sentiwiki.copernicus.eu/__attachments/a_e4699d3a086eeaaba636b279ec6e96e0721ecda34a04018b9a7ebb14e114244e/SLSTR_B_PFM_Spectral_Responses_Netcdf.zip?cb=d22d2a91201c02d330547dc3caddb3eb"
+      page: "https://sentiwiki.copernicus.eu/web/s3-slstr-instrument"
+      notes: "Converted from the per-band NetCDF files. F1 and F2 use the S7 and S8 responses."
 
   imaging:
     swath_width: 1470

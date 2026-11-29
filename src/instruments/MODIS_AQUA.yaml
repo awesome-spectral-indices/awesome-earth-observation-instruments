@@ -29,6 +29,10 @@ extensions:
   spectral:
     bands: MODIS_BANDS.csv
     spectral_response_function: MODIS_AQUA_SRF.csv
+    spectral_response_function_source:
+      url: "https://mcst.gsfc.nasa.gov/sites/default/files/file_attachments/Aqua_RSR_in-band-oob-merged.xlsx"
+      page: "https://mcst.gsfc.nasa.gov/calibration/parameters"
+      notes: "In-band and out-of-band merged responses (Method2 columns)."
 
   imaging:
     swath_width: 2330

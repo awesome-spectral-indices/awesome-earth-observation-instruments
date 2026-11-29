@@ -26,6 +26,9 @@ extensions:
   spectral:
     bands: MSS123_BANDS.csv
     spectral_response_function: MSS_L2_SRF.csv
+    spectral_response_function_source:
+      url: "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L2_MSS_RSR.xls"
+      page: "https://landsat.usgs.gov/spectral-characteristics-viewer"
     
   data_access:
     ee:

@@ -477,6 +477,10 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/ASTER_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://asterweb.jpl.nasa.gov/content/01_mission/03_instrument/archive/vnir.txt",
+                        "notes": "Combined from vnir.txt, swir.txt, and tir.txt in the same directory; duplicated zero rows removed."
+                    },
                     "spectral_response_function_file": "ASTER_SRF.csv",
                     "spectral_response_function_sha256": "1c51bd9dcbddb1e033d71a8a7d6995af3e8571b4d00e0219cdf461b156a7b737"
                 },
@@ -1810,8 +1814,13 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/ETM_L7_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L7_ETM_RSR.xlsx",
+                        "page": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+                        "notes": "B6 is taken from https://landsat.usgs.gov/landsat/spectral_viewer/bands/HANDBOOK_LandsatThermalRSRs.spectral.dat.xlsx (Landsat 7 Science Data Users Handbook). That file lists 12540 nm twice for B6 (0.149 and 0.126); the two values were averaged (0.1375)."
+                    },
                     "spectral_response_function_file": "ETM_L7_SRF.csv",
-                    "spectral_response_function_sha256": "f13fccd9a499802120b94b0069f5f55c1c2f1b29fe83f16ae8f4079cc4b613d6"
+                    "spectral_response_function_sha256": "2a90eb21a47c732c8622c58e95b9458f90681245d93c89021a1296ea84aa2fba"
                 },
                 "data_access": {
                     "ee": {
@@ -2639,6 +2648,11 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MODIS_AQUA_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://mcst.gsfc.nasa.gov/sites/default/files/file_attachments/Aqua_RSR_in-band-oob-merged.xlsx",
+                        "page": "https://mcst.gsfc.nasa.gov/calibration/parameters",
+                        "notes": "In-band and out-of-band merged responses (Method2 columns)."
+                    },
                     "spectral_response_function_file": "MODIS_AQUA_SRF.csv",
                     "spectral_response_function_sha256": "70e5b1dd6011bac1401aa60feaa772747568745ef14e06bdaeb6a34d83d8b912"
                 },
@@ -2985,6 +2999,11 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MODIS_TERRA_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://mcst.gsfc.nasa.gov/sites/default/files/file_attachments/MODIS_PFM_IB_OOB_RSR_merged.xls",
+                        "page": "https://mcst.gsfc.nasa.gov/calibration/parameters",
+                        "notes": "In-band and out-of-band merged responses (sheet modis_pfm_rsp_mid_chnl_sum)."
+                    },
                     "spectral_response_function_file": "MODIS_TERRA_SRF.csv",
                     "spectral_response_function_sha256": "ea80620b942988bfeb6faaf86edb281cde59e62d48a754c233387e9907770302"
                 },
@@ -3158,6 +3177,11 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSI_S2A_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://sentiwiki.copernicus.eu/__attachments/a_ece6183b6698587e7ecd9804974bece3d82e39e151aa5aeca9d8fd95e1f1558c/COPE-GSEG-EOPG-TN-15-0007%20-%20Sentinel-2%20Spectral%20Response%20Functions%202024%20-%204.0.xlsx",
+                        "page": "https://sentiwiki.copernicus.eu/web/s2-documents",
+                        "notes": "Sentinel-2A sheet of the Sentinel-2 Spectral Response Functions document, version 4.0 (2024)."
+                    },
                     "spectral_response_function_file": "MSI_S2A_SRF.csv",
                     "spectral_response_function_sha256": "cdb1c17a672d41119850aa9041e5e725f99a4124abb81fa24ac217c0ca0ed0eb"
                 },
@@ -3369,6 +3393,11 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSI_S2B_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://sentiwiki.copernicus.eu/__attachments/a_ece6183b6698587e7ecd9804974bece3d82e39e151aa5aeca9d8fd95e1f1558c/COPE-GSEG-EOPG-TN-15-0007%20-%20Sentinel-2%20Spectral%20Response%20Functions%202024%20-%204.0.xlsx",
+                        "page": "https://sentiwiki.copernicus.eu/web/s2-documents",
+                        "notes": "Sentinel-2B sheet of the Sentinel-2 Spectral Response Functions document, version 4.0 (2024)."
+                    },
                     "spectral_response_function_file": "MSI_S2B_SRF.csv",
                     "spectral_response_function_sha256": "7ff7be6627542736370e1887ce2bb74beb3fd36f6a7ea5df1a3edb1625ea8252"
                 },
@@ -3579,6 +3608,11 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSI_S2C_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://sentiwiki.copernicus.eu/__attachments/a_ece6183b6698587e7ecd9804974bece3d82e39e151aa5aeca9d8fd95e1f1558c/COPE-GSEG-EOPG-TN-15-0007%20-%20Sentinel-2%20Spectral%20Response%20Functions%202024%20-%204.0.xlsx",
+                        "page": "https://sentiwiki.copernicus.eu/web/s2-documents",
+                        "notes": "Sentinel-2C sheet of the Sentinel-2 Spectral Response Functions document, version 4.0 (2024)."
+                    },
                     "spectral_response_function_file": "MSI_S2C_SRF.csv",
                     "spectral_response_function_sha256": "0520faa45bfb2aa44ed4d5ca061930f7594c230ca2de35ebe5e9f7763a87519a"
                 },
@@ -3705,6 +3739,10 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSS_L1_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L1_MSS_RSR.xls",
+                        "page": "https://landsat.usgs.gov/spectral-characteristics-viewer"
+                    },
                     "spectral_response_function_file": "MSS_L1_SRF.csv",
                     "spectral_response_function_sha256": "e5a6fd51dd4991cd8656b15a44971d7e4df342a209b39b27f7d8912639ee4b81"
                 },
@@ -3800,6 +3838,10 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSS_L2_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L2_MSS_RSR.xls",
+                        "page": "https://landsat.usgs.gov/spectral-characteristics-viewer"
+                    },
                     "spectral_response_function_file": "MSS_L2_SRF.csv",
                     "spectral_response_function_sha256": "065a264e630c74e7386770f16db82c90bfb79867928dc4ae0fb12abb6e67cbb4"
                 },
@@ -3894,6 +3936,10 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSS_L3_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L3_MSS_RSR.xlsx",
+                        "page": "https://landsat.usgs.gov/spectral-characteristics-viewer"
+                    },
                     "spectral_response_function_file": "MSS_L3_SRF.csv",
                     "spectral_response_function_sha256": "c110c8221341f3f392bcff1c1069cf51a6de62fa4b2838f56859bd9335bae0bd"
                 },
@@ -3989,6 +4035,10 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSS_L4_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L4_MSS_RSR.xlsx",
+                        "page": "https://landsat.usgs.gov/spectral-characteristics-viewer"
+                    },
                     "spectral_response_function_file": "MSS_L4_SRF.csv",
                     "spectral_response_function_sha256": "cfbd68590e3cfc86a44e3e6ce1607329d5a678990cf73a6122fb52e26d9d25de"
                 },
@@ -4086,6 +4136,10 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSS_L5_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L5_MSS_RSR.xlsx",
+                        "page": "https://landsat.usgs.gov/spectral-characteristics-viewer"
+                    },
                     "spectral_response_function_file": "MSS_L5_SRF.csv",
                     "spectral_response_function_sha256": "c5f3af998775b1066966711717be0125a842d1b3ca38dd1801048a2c95a040a6"
                 },
@@ -4505,6 +4559,11 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/OLCI_S3A_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://sentiwiki.copernicus.eu/__attachments/a_1376b0c7651794dd4dc96b9372d6cd9142231ae04d8578f9bfc884eba902cbc3/S3A_OL_SRF_20160713_mean_rsr.nc4",
+                        "page": "https://sentiwiki.copernicus.eu/web/s3-olci-instrument",
+                        "notes": "Mean spectral responses converted from NetCDF."
+                    },
                     "spectral_response_function_file": "OLCI_S3A_SRF.csv",
                     "spectral_response_function_sha256": "071192de48320bdb3a01315d0d4ff64796d7991e2d00d2311f9a5d57cf5d4414"
                 },
@@ -4782,6 +4841,11 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/OLCI_S3B_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://sentiwiki.copernicus.eu/__attachments/a_a3662d25ceecc2d2c0927107c2dcc9a3299a1a1d15dd28c9b7f9e09daece7c4d/S3B_OL_SRF_0_20180109_mean_rsr.nc4",
+                        "page": "https://sentiwiki.copernicus.eu/web/s3-olci-instrument",
+                        "notes": "Mean spectral responses converted from NetCDF."
+                    },
                     "spectral_response_function_file": "OLCI_S3B_SRF.csv",
                     "spectral_response_function_sha256": "8e82002bc0261bef8c57675592ffaffd8759693efc34c84525cf741a28aa4e4c"
                 },
@@ -4948,6 +5012,11 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/OLI2_L9_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L9_OLI2_RSR.xlsx",
+                        "page": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+                        "notes": "Identical to the Ball BA RSR v1.0 file published by NASA."
+                    },
                     "spectral_response_function_file": "OLI2_L9_SRF.csv",
                     "spectral_response_function_sha256": "f07a1d00641d0ab22a15008d24aa3c44b27993883e40e71854479fe2047c48f7"
                 },
@@ -5097,6 +5166,11 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/OLI_L8_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L8_OLI_RSR.xlsx",
+                        "page": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+                        "notes": "Identical to the Ball BA RSR v1.2 file published by NASA."
+                    },
                     "spectral_response_function_file": "OLI_L8_SRF.csv",
                     "spectral_response_function_sha256": "e477e08cbc2e8ebf2c3a471961c0498d4008f008266f213c81ee0bc266c5c59a"
                 },
@@ -5740,6 +5814,11 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/SLSTR_S3A_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://sentiwiki.copernicus.eu/__attachments/a_aacdd1ba3831d1eefcea7c4d52b0cf9b26e65378d1a6f307f13e433ef353e10b/SLSTR_FM02_Spectral_Responses_Necdf_zip.zip",
+                        "page": "https://sentiwiki.copernicus.eu/web/s3-slstr-instrument",
+                        "notes": "Converted from the per-band NetCDF files. F1 and F2 use the S7 and S8 responses."
+                    },
                     "spectral_response_function_file": "SLSTR_S3A_SRF.csv",
                     "spectral_response_function_sha256": "3fa2e2b0a8482ef649ec7b206a89c10850fef1b7cefac0ed08305b4adf92c5cd"
                 },
@@ -5939,6 +6018,11 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/SLSTR_S3B_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://sentiwiki.copernicus.eu/__attachments/a_e4699d3a086eeaaba636b279ec6e96e0721ecda34a04018b9a7ebb14e114244e/SLSTR_B_PFM_Spectral_Responses_Netcdf.zip?cb=d22d2a91201c02d330547dc3caddb3eb",
+                        "page": "https://sentiwiki.copernicus.eu/web/s3-slstr-instrument",
+                        "notes": "Converted from the per-band NetCDF files. F1 and F2 use the S7 and S8 responses."
+                    },
                     "spectral_response_function_file": "SLSTR_S3B_SRF.csv",
                     "spectral_response_function_sha256": "3cca86297db7e181e70b91137355cd6a4a3b1084da8640d71b255760ddbe03a7"
                 },
@@ -6136,6 +6220,10 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/TIRS2_L9_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L9_TIRS2_RSR.xlsx",
+                        "page": "https://landsat.usgs.gov/spectral-characteristics-viewer"
+                    },
                     "spectral_response_function_file": "TIRS2_L9_SRF.csv",
                     "spectral_response_function_sha256": "92d3d4e01750d80dd16f01987263d55ec98dc86d7ebd7c93ea9582dea9a24c02"
                 },
@@ -6239,6 +6327,10 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/TIRS_L8_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L8_TIRS_RSR.xlsx",
+                        "page": "https://landsat.usgs.gov/spectral-characteristics-viewer"
+                    },
                     "spectral_response_function_file": "TIRS_L8_SRF.csv",
                     "spectral_response_function_sha256": "d28cd9371f308a0b8413f2d2b351313fef68ef2087da62eb7c13e4aed569a73d"
                 },
@@ -6378,8 +6470,13 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/TM_L4_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L4_TM_RSR.xlsx",
+                        "page": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+                        "notes": "B6 is taken from https://landsat.usgs.gov/landsat/spectral_viewer/bands/HANDBOOK_LandsatThermalRSRs.spectral.dat.xlsx, with its duplicated 12540 nm row removed (identical values). B5 is taken from the L4 column of the Landsat 7 Science Data Users Handbook (https://web.archive.org/web/2011/http://landsathandbook.gsfc.nasa.gov/data_files/spectral_b5.dat), because the B5 values in the USGS file are shifted by one sample."
+                    },
                     "spectral_response_function_file": "TM_L4_SRF.csv",
-                    "spectral_response_function_sha256": "5613f04d755ff9236c4d438fff9ccb7a7d74430a6ea07c3dedc66659f31b2ef0"
+                    "spectral_response_function_sha256": "a8f57cf3129a0fc75dc821fa2313b6bf96a49aed654e47ee471bf4051162dd2f"
                 },
                 "data_access": {
                     "ee": {
@@ -6508,8 +6605,13 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/TM_L5_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L5_TM_RSR.xlsx",
+                        "page": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+                        "notes": "B6 is taken from https://landsat.usgs.gov/landsat/spectral_viewer/bands/HANDBOOK_LandsatThermalRSRs.spectral.dat.xlsx, with its duplicated 12540 nm row removed (identical values)."
+                    },
                     "spectral_response_function_file": "TM_L5_SRF.csv",
-                    "spectral_response_function_sha256": "2c7a9d1c41767d0d92c25fbbe5b029ffc00aa3cb4b4b5bc27d1b9c61f076bb1d"
+                    "spectral_response_function_sha256": "427ac24c317f54aef22f24bf64cb3d04102fa337e1f13b91517574a0928b423a"
                 },
                 "data_access": {
                     "ee": {
@@ -6789,6 +6891,11 @@
                         }
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/VGT3_PROBAV_SRF.csv",
+                    "spectral_response_function_source": {
+                        "url": "https://proba-v.vgt.vito.be/sites/probavvgt/files/downloads/PROBA-V_SRF.xlsx",
+                        "page": "https://proba-v.vgt.vito.be/en/quality/spectral-response-functions",
+                        "notes": "CENTER camera responses."
+                    },
                     "spectral_response_function_file": "VGT3_PROBAV_SRF.csv",
                     "spectral_response_function_sha256": "ea037234ba64f3fe63447efe715780b4c2c74ddc29302396f09f5c1ffc61152f"
                 },

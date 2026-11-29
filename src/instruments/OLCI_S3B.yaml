@@ -39,6 +39,10 @@ extensions:
   spectral:
     bands: OLCI_BANDS.csv
     spectral_response_function: OLCI_S3B_SRF.csv
+    spectral_response_function_source:
+      url: "https://sentiwiki.copernicus.eu/__attachments/a_a3662d25ceecc2d2c0927107c2dcc9a3299a1a1d15dd28c9b7f9e09daece7c4d/S3B_OL_SRF_0_20180109_mean_rsr.nc4"
+      page: "https://sentiwiki.copernicus.eu/web/s3-olci-instrument"
+      notes: "Mean spectral responses converted from NetCDF."
 
   imaging:
     swath_width: 1270

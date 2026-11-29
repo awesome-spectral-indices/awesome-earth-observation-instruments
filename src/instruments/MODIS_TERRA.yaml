@@ -29,6 +29,10 @@ extensions:
   spectral:
     bands: MODIS_BANDS.csv
     spectral_response_function: MODIS_TERRA_SRF.csv
+    spectral_response_function_source:
+      url: "https://mcst.gsfc.nasa.gov/sites/default/files/file_attachments/MODIS_PFM_IB_OOB_RSR_merged.xls"
+      page: "https://mcst.gsfc.nasa.gov/calibration/parameters"
+      notes: "In-band and out-of-band merged responses (sheet modis_pfm_rsp_mid_chnl_sum)."
 
   imaging:
     swath_width: 2330

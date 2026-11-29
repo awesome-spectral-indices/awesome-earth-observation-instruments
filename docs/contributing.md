@@ -39,7 +39,19 @@ scientific papers, provider catalogues, and official data access documentation.
 
 If bands are provided as a CSV file, place it in `src/bands/` and reference the
 filename from the instrument YAML. If an SRF CSV is available, place it in
-`src/srf/` and reference it through `spectral_response_function`.
+`src/srf/` and reference it through `spectral_response_function`. Record where
+the original data came from in `spectral_response_function_source`: `url` for
+the original file (required), `page` for the page that lists it, and `notes`
+for any processing applied (unit conversion, band renaming, removed rows).
+
+```yaml
+spectral_response_function: OLI_L8_SRF.csv
+spectral_response_function_source:
+  url: "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L8_OLI_RSR.xlsx"
+  page: "https://landsat.usgs.gov/spectral-characteristics-viewer"
+```
+
+SRF wavelengths must be in nanometers, unique, and increasing.
 
 The catalogue generator materializes these CSV files into `catalogue.json`, so
 do not manually edit transformed spectral data in the generated catalogue.

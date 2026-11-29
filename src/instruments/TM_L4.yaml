@@ -27,6 +27,10 @@ extensions:
   spectral:
     bands: TM45_BANDS.csv
     spectral_response_function: TM_L4_SRF.csv
+    spectral_response_function_source:
+      url: "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L4_TM_RSR.xlsx"
+      page: "https://landsat.usgs.gov/spectral-characteristics-viewer"
+      notes: "B6 is taken from https://landsat.usgs.gov/landsat/spectral_viewer/bands/HANDBOOK_LandsatThermalRSRs.spectral.dat.xlsx, with its duplicated 12540 nm row removed (identical values). B5 is taken from the L4 column of the Landsat 7 Science Data Users Handbook (https://web.archive.org/web/2011/http://landsathandbook.gsfc.nasa.gov/data_files/spectral_b5.dat), because the B5 values in the USGS file are shifted by one sample."
     
   data_access:
     ee:

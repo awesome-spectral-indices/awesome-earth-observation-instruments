@@ -30,6 +30,7 @@ The tables below summarize the properties defined by the core schema and its ext
 | bands | No | oneOf | Band definitions provided inline or via a CSV file |
 | range | No | object | Continuous spectral coverage metadata for instruments without explicit bands |
 | spectral_response_function | No | string | Filename of the spectral response function (SRF) CSV file (with extension) |
+| spectral_response_function_source | No | object | Origin of the spectral response function (SRF) data in the CSV file |
 
 ## Imaging Extension ([`schema/extensions/imaging.yaml`](https://github.com/awesome-spectral-indices/awesome-earth-observation-instruments/blob/main/schema/extensions/imaging.yaml))
 

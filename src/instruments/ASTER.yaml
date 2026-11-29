@@ -39,6 +39,9 @@ extensions:
   spectral:
     bands: ASTER_BANDS.csv
     spectral_response_function: ASTER_SRF.csv
+    spectral_response_function_source:
+      url: "https://asterweb.jpl.nasa.gov/content/01_mission/03_instrument/archive/vnir.txt"
+      notes: "Combined from vnir.txt, swir.txt, and tir.txt in the same directory; duplicated zero rows removed."
 
   imaging:
     swath_width: 60

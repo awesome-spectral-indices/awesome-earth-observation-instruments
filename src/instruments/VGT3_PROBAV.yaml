@@ -43,6 +43,10 @@ extensions:
   spectral:
     bands: VGT3_PROBAV_BANDS.csv
     spectral_response_function: VGT3_PROBAV_SRF.csv
+    spectral_response_function_source:
+      url: "https://proba-v.vgt.vito.be/sites/probavvgt/files/downloads/PROBA-V_SRF.xlsx"
+      page: "https://proba-v.vgt.vito.be/en/quality/spectral-response-functions"
+      notes: "CENTER camera responses."
 
   imaging:
     swath_width: 2250

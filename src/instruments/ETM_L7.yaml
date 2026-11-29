@@ -29,6 +29,10 @@ extensions:
   spectral:
     bands: ETM_L7_BANDS.csv
     spectral_response_function: ETM_L7_SRF.csv
+    spectral_response_function_source:
+      url: "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L7_ETM_RSR.xlsx"
+      page: "https://landsat.usgs.gov/spectral-characteristics-viewer"
+      notes: "B6 is taken from https://landsat.usgs.gov/landsat/spectral_viewer/bands/HANDBOOK_LandsatThermalRSRs.spectral.dat.xlsx (Landsat 7 Science Data Users Handbook). That file lists 12540 nm twice for B6 (0.149 and 0.126); the two values were averaged (0.1375)."
     
   data_access:
     ee:
