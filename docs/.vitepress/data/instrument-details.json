@@ -4510,7 +4510,7 @@
       {
         "label": "SRF source",
         "value": "Original data",
-        "url": "https://web.archive.org/web/20220117222706/https://landsat.gsfc.nasa.gov/article/spectral-characterization/",
+        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
         "link_text": "Open source"
       }
     ],
@@ -10583,7 +10583,7 @@
       {
         "label": "SRF source",
         "value": "Original data",
-        "url": "https://web.archive.org/web/20241224022549/https://landsat.gsfc.nasa.gov/satellites/landsat-9/landsat-9-instruments/oli-2-design/oli-2-relative-spectral-response/",
+        "url": "https://doi.org/10.3390/rs16060981",
         "link_text": "Open source"
       }
     ],
@@ -13688,7 +13688,7 @@
       {
         "label": "SRF source",
         "value": "Original data",
-        "url": "https://web.archive.org/web/20220117222706/https://landsat.gsfc.nasa.gov/article/spectral-characterization/",
+        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
         "link_text": "Open source"
       }
     ],
@@ -13948,7 +13948,7 @@
       {
         "label": "SRF source",
         "value": "Original data",
-        "url": "https://web.archive.org/web/20220117222706/https://landsat.gsfc.nasa.gov/article/spectral-characterization/",
+        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
         "link_text": "Open source"
       }
     ],
