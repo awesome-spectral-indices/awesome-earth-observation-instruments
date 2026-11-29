@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import math
 from pathlib import Path
@@ -8,7 +9,7 @@ from urllib.parse import quote
 
 import pandas as pd
 
-from validators import BANDS_DIR, INSTRUMENTS_DIR, REPO_ROOT, validate_instrument
+from validators import BANDS_DIR, INSTRUMENTS_DIR, REPO_ROOT, SRF_DIR, validate_instrument
 
 CATALOGUE_DIR = REPO_ROOT / "catalogue"
 CATALOGUE_PATH = CATALOGUE_DIR / "catalogue.json"
@@ -115,6 +116,11 @@ def _transform_spectral_inputs(instrument: dict[str, Any]) -> dict[str, Any]:
     srf_value = spectral.get("spectral_response_function")
     if isinstance(srf_value, str):
         spectral["spectral_response_function_file"] = srf_value
+        # Lets clients detect when the published CSV no longer matches this
+        # catalogue and cache SRFs by content instead of by version.
+        spectral["spectral_response_function_sha256"] = hashlib.sha256(
+            (SRF_DIR / srf_value).read_bytes()
+        ).hexdigest()
         spectral["spectral_response_function"] = (
             f"{SRF_RAW_BASE_URL}/{quote(srf_value)}"
         )

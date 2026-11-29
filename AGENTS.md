@@ -76,8 +76,9 @@ Transformation rules:
   `schema/extensions/spectral.yaml`.
 - Preserve the `spectral.spectral_response_function` CSV filename in
   `spectral.spectral_response_function_file`, and replace the source value with
-  the raw GitHub URL for that CSV. Do not materialize SRF samples in the
-  catalogue.
+  the raw GitHub URL for that CSV. Add the SHA-256 of the CSV bytes in
+  `spectral.spectral_response_function_sha256`. Do not materialize SRF
+  samples in the catalogue.
 - When `spectral.range` is supplied instead of `spectral.bands`, create
   `spectral.bands` as `B1` through `Bn`. `min` and `max` are the center
   wavelengths of the first and last bands; centers are spaced evenly using

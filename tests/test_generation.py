@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import hashlib
 import json
 import sys
 from pathlib import Path
@@ -413,6 +414,9 @@ def test_catalogue_structure_and_spectral_transforms(
         assert spectral["spectral_response_function"] == (
             f"{SRF_RAW_BASE_URL}/{quote(filename)}"
         )
+        assert spectral["spectral_response_function_sha256"] == hashlib.sha256(
+            (REPO_ROOT / "src" / "srf" / filename).read_bytes()
+        ).hexdigest()
 
     # Generated JSON must remain standards-compliant without embedded SRF samples.
     assert "NaN" not in catalogue_text
