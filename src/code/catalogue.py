@@ -54,21 +54,28 @@ def _bands_from_range(range_payload: dict[str, Any]) -> dict[str, dict[str, Any]
     if maximum <= minimum:
         raise ValueError("spectral.range.max must be greater than spectral.range.min.")
 
+    # In both modes, min and max are the center wavelengths of the first and
+    # last bands, and the default bandwidth is the spacing between centers.
     if "total_bands" in range_payload:
         total_bands = int(range_payload["total_bands"])
         if total_bands <= 0:
             raise ValueError("spectral.range.total_bands must be greater than 0.")
 
-        sampling = (maximum - minimum) / total_bands
-        center_wavelengths = [
-            minimum + (idx + 0.5) * sampling for idx in range(total_bands)
-        ]
+        if total_bands == 1:
+            sampling = maximum - minimum
+            center_wavelengths = [(minimum + maximum) / 2]
+        else:
+            sampling = (maximum - minimum) / (total_bands - 1)
+            center_wavelengths = [
+                minimum + idx * sampling for idx in range(total_bands)
+            ]
     elif "sampling" in range_payload:
         sampling = float(range_payload["sampling"])
         if sampling <= 0:
             raise ValueError("spectral.range.sampling must be greater than 0.")
 
-        # Treat min and max as sampled wavelength bounds and retain points up to max.
+        # Retain centers up to max; max is not reached when the interval is
+        # not a multiple of the sampling.
         total_bands = math.floor((maximum - minimum) / sampling + 1e-12) + 1
         center_wavelengths = [minimum + idx * sampling for idx in range(total_bands)]
     else:

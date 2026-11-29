@@ -388,7 +388,11 @@ def test_catalogue_structure_and_spectral_transforms(
     # EMIT is the current real fixture for range-based hyperspectral band generation.
     assert "EMIT" in instruments
     emit_bands = instruments["EMIT"]["extensions"]["spectral"]["bands"]
-    assert len(emit_bands) == instruments["EMIT"]["extensions"]["spectral"]["range"]["total_bands"]
+    emit_range = instruments["EMIT"]["extensions"]["spectral"]["range"]
+    assert len(emit_bands) == emit_range["total_bands"]
+    # min and max are the first and last band centers.
+    assert emit_bands["B1"]["center_wavelength"] == emit_range["min"]
+    assert emit_bands[f"B{len(emit_bands)}"]["center_wavelength"] == emit_range["max"]
     assert set(emit_bands["B1"]) == {"center_wavelength", "bandwidth"}
 
     # Bands remain materialized, while SRFs are represented by their raw CSV URLs.
@@ -493,10 +497,10 @@ def test_range_bandwidth_overrides_generated_bandwidth() -> None:
     total_band_result = _bands_from_range(total_band_range)
 
     assert [band["center_wavelength"] for band in total_band_result.values()] == [
-        412.5,
-        437.5,
-        462.5,
-        487.5,
+        400.0,
+        pytest.approx(433.3333333),
+        pytest.approx(466.6666667),
+        500.0,
     ]
     assert {band["bandwidth"] for band in total_band_result.values()} == {12.0}
 
@@ -519,7 +523,7 @@ def test_range_bandwidth_overrides_generated_bandwidth() -> None:
 
 def test_range_defaults_bandwidth_to_generation_interval() -> None:
     total_band_result = _bands_from_range(
-        {"min": 400, "max": 500, "total_bands": 4}
+        {"min": 400, "max": 500, "total_bands": 5}
     )
     sampling_result = _bands_from_range({"min": 400, "max": 410, "sampling": 3})
 

@@ -89,22 +89,22 @@ properties:
       min:
         type: number
         minimum: 0
-        description: Minimum wavelength (nm)
+        description: Center wavelength of the first band (nm)
 
       max:
         type: number
         minimum: 0
-        description: Maximum wavelength (nm)
+        description: Center wavelength of the last band (nm). With sampling, the last band is the last center not exceeding this value
 
       sampling:
         type: number
         exclusiveMinimum: 0
-        description: Spectral sampling interval (nm)
+        description: Spacing between consecutive band centers (nm)
 
       total_bands:
         type: integer
         minimum: 1
-        description: Number of bands
+        description: Number of bands, evenly spaced from min to max
 
       bandwidth:
         type: number

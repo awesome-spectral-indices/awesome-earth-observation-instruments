@@ -79,8 +79,9 @@ Transformation rules:
   the raw GitHub URL for that CSV. Do not materialize SRF samples in the
   catalogue.
 - When `spectral.range` is supplied instead of `spectral.bands`, create
-  `spectral.bands` as `B1` through `Bn`, using `min`, `max`, and either
-  `total_bands` or `sampling` to calculate center wavelengths. Use the optional
+  `spectral.bands` as `B1` through `Bn`. `min` and `max` are the center
+  wavelengths of the first and last bands; centers are spaced evenly using
+  either `total_bands` or `sampling`. Use the optional
   range `bandwidth` for every band; otherwise derive it from the generation
   interval.
 - Add generated relationship fields to each catalogue instrument:
