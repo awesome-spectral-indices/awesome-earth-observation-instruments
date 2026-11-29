@@ -73,9 +73,9 @@ Use the table of contents below to jump directly to available categories and sub
   - [Multispectral](#catalogue-satellite-multispectral)
   - [Hyperspectral](#catalogue-satellite-hyperspectral)
   - [Other](#catalogue-satellite-other)
-- [Uav Instruments](#catalogue-uav-instruments)
+- [UAV Instruments](#catalogue-uav-instruments)
   - [Multispectral](#catalogue-uav-multispectral)
-  - [Rgb](#catalogue-uav-rgb)
+  - [RGB](#catalogue-uav-rgb)
 
 <a id="catalogue-satellite-instruments"></a>
 
@@ -148,7 +148,7 @@ Use the table of contents below to jump directly to available categories and sub
 
 <a id="catalogue-uav-instruments"></a>
 
-## Uav Instruments
+## UAV Instruments
 
 <a id="catalogue-uav-multispectral"></a>
 
@@ -169,7 +169,7 @@ Use the table of contents below to jump directly to available categories and sub
 
 <a id="catalogue-uav-rgb"></a>
 
-### Rgb
+### RGB
 
 | Id | Name | Platforms | Status | Earth Engine | Planetary Computer |
 | --- | --- | --- | --- | --- | --- |

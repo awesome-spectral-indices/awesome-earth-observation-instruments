@@ -7,7 +7,6 @@ import math
 import re
 from pathlib import Path
 from typing import Any
-from urllib.parse import quote
 
 import pandas as pd
 
@@ -29,11 +28,6 @@ GITHUB_BLOB_BASE_URL = (
     "https://github.com/"
     "awesome-spectral-indices/awesome-earth-observation-instruments/"
     "blob/main/"
-)
-SRF_RAW_BASE_URL = (
-    "https://raw.githubusercontent.com/"
-    "awesome-spectral-indices/awesome-earth-observation-instruments/"
-    "main/src/srf"
 )
 
 ACCESS_POINT_LABELS = {
@@ -587,7 +581,11 @@ def render_spectral_response_data(
                         and math.isfinite(response_value)
                     ):
                         continue
-                    points.append((wavelength_value, response_value))
+                    # Round so the output does not depend on the pandas
+                    # float parser; plots need far less precision.
+                    points.append(
+                        (round(wavelength_value, 4), float(f"{response_value:.6g}"))
+                    )
 
                 if points:
                     response_curves.append(
@@ -688,8 +686,9 @@ def spectral_summary(instrument: dict[str, Any]) -> list[dict[str, str]]:
         "label": "Spectral response function",
         "value": "Available" if spectral.get("spectral_response_function") else "Not available",
     }
-    if srf_file:
-        srf_item["url"] = f"{SRF_RAW_BASE_URL}/{quote(srf_file)}"
+    srf_url = text_value(spectral.get("spectral_response_function"))
+    if srf_file and srf_url:
+        srf_item["url"] = srf_url
         srf_item["link_text"] = "Download CSV"
 
     summary = [
@@ -884,6 +883,11 @@ def generate_pages() -> None:
     SPECTRAL_RESPONSE_PATH.write_text(
         render_spectral_response_data(instruments), encoding="utf-8"
     )
+
+    # Remove pages of instruments that are no longer in the catalogue.
+    for stale_page in INSTRUMENTS_DIR.glob("*.md"):
+        if stale_page.stem != "index" and stale_page.stem not in instruments:
+            stale_page.unlink()
 
     for instrument_id, instrument in instruments.items():
         output_path = INSTRUMENTS_DIR / f"{instrument_id}.md"

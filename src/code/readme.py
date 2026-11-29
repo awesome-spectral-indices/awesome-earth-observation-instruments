@@ -52,6 +52,7 @@ SCHEMA_TABLES = [
 ]
 PLATFORM_CATEGORIES = ["satellite", "airborne", "uav", "terrestrial"]
 INSTRUMENT_TYPES = ["multispectral", "hyperspectral", "radar", "lidar", "rgb", "other"]
+DISPLAY_NAMES = {"uav": "UAV", "rgb": "RGB"}
 STATUS_EMOJIS = {
     "operational": ":white_check_mark:",
     "active": ":white_check_mark:",
@@ -60,6 +61,10 @@ STATUS_EMOJIS = {
     "retired": ":no_entry:",
     "legacy": ":no_entry:",
 }
+
+
+def _display_name(value: str) -> str:
+    return DISPLAY_NAMES.get(value, value.title())
 
 
 def _read_text(path: Path, default: str = "") -> str:
@@ -213,7 +218,7 @@ def _build_catalogue_sections(catalogue: dict[str, dict[str, Any]]) -> str:
         category_id = f"catalogue-{platform}-instruments"
         section_parts: list[str] = [
             f"<a id=\"{category_id}\"></a>",
-            f"## {platform.title()} Instruments",
+            f"## {_display_name(platform)} Instruments",
         ]
         for instrument_type in INSTRUMENT_TYPES:
             type_entries = [
@@ -225,7 +230,7 @@ def _build_catalogue_sections(catalogue: dict[str, dict[str, Any]]) -> str:
                 continue
             subcategory_id = f"catalogue-{platform}-{instrument_type}"
             section_parts.append(f"<a id=\"{subcategory_id}\"></a>")
-            section_parts.append(f"### {instrument_type.title()}")
+            section_parts.append(f"### {_display_name(instrument_type)}")
             section_parts.append(_table_for_group(type_entries))
 
         if len(section_parts) > 1:
@@ -266,10 +271,10 @@ def _catalogue_intro_and_toc(catalogue: dict[str, dict[str, Any]]) -> str:
         "## Table of Contents",
     ]
     for platform, instrument_types in groups:
-        category_title = f"{platform.title()} Instruments"
+        category_title = f"{_display_name(platform)} Instruments"
         lines.append(f"- [{category_title}](#catalogue-{platform}-instruments)")
         for instrument_type in instrument_types:
-            lines.append(f"  - [{instrument_type.title()}](#catalogue-{platform}-{instrument_type})")
+            lines.append(f"  - [{_display_name(instrument_type)}](#catalogue-{platform}-{instrument_type})")
     return "\n".join(lines)
 
 

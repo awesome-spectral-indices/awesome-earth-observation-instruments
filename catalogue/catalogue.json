@@ -80,16 +80,7 @@
                 "ALTUMAL05_MICASENSE",
                 "ALTUMAL06_gte_MICASENSE"
             ],
-            "platform_companions": [
-                "ALTUMPT_MICASENSE",
-                "REDEDGE3_MICASENSE",
-                "REDEDGEMX_RX01_MICASENSE",
-                "REDEDGEMX_RX02_gte_MICASENSE",
-                "REDEDGEM_MICASENSE",
-                "REDEDGEP_MICASENSE",
-                "SEQUOIA_MULTISPECTRAL_PARROT",
-                "SEQUOIA_RGB_PARROT"
-            ]
+            "platform_companions": []
         },
         "ALTUMAL05_MICASENSE": {
             "id": "ALTUMAL05_MICASENSE",
@@ -168,16 +159,7 @@
                 "ALTUMAL04_lte_MICASENSE",
                 "ALTUMAL06_gte_MICASENSE"
             ],
-            "platform_companions": [
-                "ALTUMPT_MICASENSE",
-                "REDEDGE3_MICASENSE",
-                "REDEDGEMX_RX01_MICASENSE",
-                "REDEDGEMX_RX02_gte_MICASENSE",
-                "REDEDGEM_MICASENSE",
-                "REDEDGEP_MICASENSE",
-                "SEQUOIA_MULTISPECTRAL_PARROT",
-                "SEQUOIA_RGB_PARROT"
-            ]
+            "platform_companions": []
         },
         "ALTUMAL06_gte_MICASENSE": {
             "id": "ALTUMAL06_gte_MICASENSE",
@@ -256,16 +238,7 @@
                 "ALTUMAL04_lte_MICASENSE",
                 "ALTUMAL05_MICASENSE"
             ],
-            "platform_companions": [
-                "ALTUMPT_MICASENSE",
-                "REDEDGE3_MICASENSE",
-                "REDEDGEMX_RX01_MICASENSE",
-                "REDEDGEMX_RX02_gte_MICASENSE",
-                "REDEDGEM_MICASENSE",
-                "REDEDGEP_MICASENSE",
-                "SEQUOIA_MULTISPECTRAL_PARROT",
-                "SEQUOIA_RGB_PARROT"
-            ]
+            "platform_companions": []
         },
         "ALTUMPT_MICASENSE": {
             "id": "ALTUMPT_MICASENSE",
@@ -352,18 +325,7 @@
                 }
             },
             "family": [],
-            "platform_companions": [
-                "ALTUMAL04_lte_MICASENSE",
-                "ALTUMAL05_MICASENSE",
-                "ALTUMAL06_gte_MICASENSE",
-                "REDEDGE3_MICASENSE",
-                "REDEDGEMX_RX01_MICASENSE",
-                "REDEDGEMX_RX02_gte_MICASENSE",
-                "REDEDGEM_MICASENSE",
-                "REDEDGEP_MICASENSE",
-                "SEQUOIA_MULTISPECTRAL_PARROT",
-                "SEQUOIA_RGB_PARROT"
-            ]
+            "platform_companions": []
         },
         "ASTER": {
             "id": "ASTER",
@@ -5241,18 +5203,7 @@
                 }
             },
             "family": [],
-            "platform_companions": [
-                "ALTUMAL04_lte_MICASENSE",
-                "ALTUMAL05_MICASENSE",
-                "ALTUMAL06_gte_MICASENSE",
-                "ALTUMPT_MICASENSE",
-                "REDEDGEMX_RX01_MICASENSE",
-                "REDEDGEMX_RX02_gte_MICASENSE",
-                "REDEDGEM_MICASENSE",
-                "REDEDGEP_MICASENSE",
-                "SEQUOIA_MULTISPECTRAL_PARROT",
-                "SEQUOIA_RGB_PARROT"
-            ]
+            "platform_companions": []
         },
         "REDEDGEMX_RX01_MICASENSE": {
             "id": "REDEDGEMX_RX01_MICASENSE",
@@ -5323,17 +5274,7 @@
             "family": [
                 "REDEDGEMX_RX02_gte_MICASENSE"
             ],
-            "platform_companions": [
-                "ALTUMAL04_lte_MICASENSE",
-                "ALTUMAL05_MICASENSE",
-                "ALTUMAL06_gte_MICASENSE",
-                "ALTUMPT_MICASENSE",
-                "REDEDGE3_MICASENSE",
-                "REDEDGEM_MICASENSE",
-                "REDEDGEP_MICASENSE",
-                "SEQUOIA_MULTISPECTRAL_PARROT",
-                "SEQUOIA_RGB_PARROT"
-            ]
+            "platform_companions": []
         },
         "REDEDGEMX_RX02_gte_MICASENSE": {
             "id": "REDEDGEMX_RX02_gte_MICASENSE",
@@ -5404,17 +5345,7 @@
             "family": [
                 "REDEDGEMX_RX01_MICASENSE"
             ],
-            "platform_companions": [
-                "ALTUMAL04_lte_MICASENSE",
-                "ALTUMAL05_MICASENSE",
-                "ALTUMAL06_gte_MICASENSE",
-                "ALTUMPT_MICASENSE",
-                "REDEDGE3_MICASENSE",
-                "REDEDGEM_MICASENSE",
-                "REDEDGEP_MICASENSE",
-                "SEQUOIA_MULTISPECTRAL_PARROT",
-                "SEQUOIA_RGB_PARROT"
-            ]
+            "platform_companions": []
         },
         "REDEDGEM_MICASENSE": {
             "id": "REDEDGEM_MICASENSE",
@@ -5482,18 +5413,7 @@
                 }
             },
             "family": [],
-            "platform_companions": [
-                "ALTUMAL04_lte_MICASENSE",
-                "ALTUMAL05_MICASENSE",
-                "ALTUMAL06_gte_MICASENSE",
-                "ALTUMPT_MICASENSE",
-                "REDEDGE3_MICASENSE",
-                "REDEDGEMX_RX01_MICASENSE",
-                "REDEDGEMX_RX02_gte_MICASENSE",
-                "REDEDGEP_MICASENSE",
-                "SEQUOIA_MULTISPECTRAL_PARROT",
-                "SEQUOIA_RGB_PARROT"
-            ]
+            "platform_companions": []
         },
         "REDEDGEP_MICASENSE": {
             "id": "REDEDGEP_MICASENSE",
@@ -5572,18 +5492,7 @@
                 }
             },
             "family": [],
-            "platform_companions": [
-                "ALTUMAL04_lte_MICASENSE",
-                "ALTUMAL05_MICASENSE",
-                "ALTUMAL06_gte_MICASENSE",
-                "ALTUMPT_MICASENSE",
-                "REDEDGE3_MICASENSE",
-                "REDEDGEMX_RX01_MICASENSE",
-                "REDEDGEMX_RX02_gte_MICASENSE",
-                "REDEDGEM_MICASENSE",
-                "SEQUOIA_MULTISPECTRAL_PARROT",
-                "SEQUOIA_RGB_PARROT"
-            ]
+            "platform_companions": []
         },
         "SEQUOIA_MULTISPECTRAL_PARROT": {
             "id": "SEQUOIA_MULTISPECTRAL_PARROT",
@@ -5649,17 +5558,7 @@
             "family": [
                 "SEQUOIA_RGB_PARROT"
             ],
-            "platform_companions": [
-                "ALTUMAL04_lte_MICASENSE",
-                "ALTUMAL05_MICASENSE",
-                "ALTUMAL06_gte_MICASENSE",
-                "ALTUMPT_MICASENSE",
-                "REDEDGE3_MICASENSE",
-                "REDEDGEMX_RX01_MICASENSE",
-                "REDEDGEMX_RX02_gte_MICASENSE",
-                "REDEDGEM_MICASENSE",
-                "REDEDGEP_MICASENSE"
-            ]
+            "platform_companions": []
         },
         "SEQUOIA_RGB_PARROT": {
             "id": "SEQUOIA_RGB_PARROT",
@@ -5693,17 +5592,7 @@
             "family": [
                 "SEQUOIA_MULTISPECTRAL_PARROT"
             ],
-            "platform_companions": [
-                "ALTUMAL04_lte_MICASENSE",
-                "ALTUMAL05_MICASENSE",
-                "ALTUMAL06_gte_MICASENSE",
-                "ALTUMPT_MICASENSE",
-                "REDEDGE3_MICASENSE",
-                "REDEDGEMX_RX01_MICASENSE",
-                "REDEDGEMX_RX02_gte_MICASENSE",
-                "REDEDGEM_MICASENSE",
-                "REDEDGEP_MICASENSE"
-            ]
+            "platform_companions": []
         },
         "SLSTR_S3A": {
             "id": "SLSTR_S3A",

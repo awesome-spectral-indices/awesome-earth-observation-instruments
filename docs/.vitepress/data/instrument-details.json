@@ -172,62 +172,6 @@
         "platform": "UAV",
         "href": "/instruments/ALTUMAL06_gte_MICASENSE",
         "reason": "same instrument family"
-      },
-      {
-        "id": "ALTUMPT_MICASENSE",
-        "name": "Altum-PT",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMPT_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGE3_MICASENSE",
-        "name": "RedEdge-3",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGE3_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX01_MICASENSE",
-        "name": "RedEdge-MX RX01 Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX01_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX02_gte_MICASENSE",
-        "name": "RedEdge-MX RX02 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX02_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEM_MICASENSE",
-        "name": "RedEdge-M",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEM_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEP_MICASENSE",
-        "name": "RedEdge-P",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEP_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_MULTISPECTRAL_PARROT",
-        "name": "Sequoia Multispectral Sensor",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_MULTISPECTRAL_PARROT",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_RGB_PARROT",
-        "name": "Sequoia RGB Camera",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_RGB_PARROT",
-        "reason": "same platform"
       }
     ],
     "data_links": [],
@@ -416,62 +360,6 @@
         "platform": "UAV",
         "href": "/instruments/ALTUMAL06_gte_MICASENSE",
         "reason": "same instrument family"
-      },
-      {
-        "id": "ALTUMPT_MICASENSE",
-        "name": "Altum-PT",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMPT_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGE3_MICASENSE",
-        "name": "RedEdge-3",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGE3_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX01_MICASENSE",
-        "name": "RedEdge-MX RX01 Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX01_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX02_gte_MICASENSE",
-        "name": "RedEdge-MX RX02 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX02_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEM_MICASENSE",
-        "name": "RedEdge-M",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEM_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEP_MICASENSE",
-        "name": "RedEdge-P",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEP_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_MULTISPECTRAL_PARROT",
-        "name": "Sequoia Multispectral Sensor",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_MULTISPECTRAL_PARROT",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_RGB_PARROT",
-        "name": "Sequoia RGB Camera",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_RGB_PARROT",
-        "reason": "same platform"
       }
     ],
     "data_links": [],
@@ -660,62 +548,6 @@
         "platform": "UAV",
         "href": "/instruments/ALTUMAL05_MICASENSE",
         "reason": "same instrument family"
-      },
-      {
-        "id": "ALTUMPT_MICASENSE",
-        "name": "Altum-PT",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMPT_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGE3_MICASENSE",
-        "name": "RedEdge-3",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGE3_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX01_MICASENSE",
-        "name": "RedEdge-MX RX01 Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX01_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX02_gte_MICASENSE",
-        "name": "RedEdge-MX RX02 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX02_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEM_MICASENSE",
-        "name": "RedEdge-M",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEM_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEP_MICASENSE",
-        "name": "RedEdge-P",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEP_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_MULTISPECTRAL_PARROT",
-        "name": "Sequoia Multispectral Sensor",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_MULTISPECTRAL_PARROT",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_RGB_PARROT",
-        "name": "Sequoia RGB Camera",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_RGB_PARROT",
-        "reason": "same platform"
       }
     ],
     "data_links": [],
@@ -901,78 +733,7 @@
     ],
     "data_access": [],
     "external_catalogues": [],
-    "related": [
-      {
-        "id": "ALTUMAL04_lte_MICASENSE",
-        "name": "Altum AL04 (or lower) Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL04_lte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMAL05_MICASENSE",
-        "name": "Altum AL05 Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL05_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMAL06_gte_MICASENSE",
-        "name": "Altum AL06 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL06_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGE3_MICASENSE",
-        "name": "RedEdge-3",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGE3_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX01_MICASENSE",
-        "name": "RedEdge-MX RX01 Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX01_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX02_gte_MICASENSE",
-        "name": "RedEdge-MX RX02 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX02_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEM_MICASENSE",
-        "name": "RedEdge-M",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEM_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEP_MICASENSE",
-        "name": "RedEdge-P",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEP_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_MULTISPECTRAL_PARROT",
-        "name": "Sequoia Multispectral Sensor",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_MULTISPECTRAL_PARROT",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_RGB_PARROT",
-        "name": "Sequoia RGB Camera",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_RGB_PARROT",
-        "reason": "same platform"
-      }
-    ],
+    "related": [],
     "data_links": [],
     "references": [
       {
@@ -1056,7 +817,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/ASTER_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/ASTER_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -4690,7 +4451,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/ETM_L7_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/ETM_L7_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -6057,7 +5818,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/MODIS_AQUA_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MODIS_AQUA_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -6616,7 +6377,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/MODIS_TERRA_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MODIS_TERRA_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -7182,7 +6943,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/MSI_S2A_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSI_S2A_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -7546,7 +7307,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/MSI_S2B_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSI_S2B_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -7906,7 +7667,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/MSI_S2C_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSI_S2C_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -8270,7 +8031,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/MSS_L1_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSS_L1_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -8488,7 +8249,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/MSS_L2_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSS_L2_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -8706,7 +8467,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/MSS_L3_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSS_L3_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -8924,7 +8685,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/MSS_L4_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSS_L4_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -9149,7 +8910,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/MSS_L5_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSS_L5_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -9760,7 +9521,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/OLCI_S3A_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/OLCI_S3A_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -10221,7 +9982,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/OLCI_S3B_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/OLCI_S3B_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -10682,7 +10443,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/OLI2_L9_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/OLI2_L9_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -10957,7 +10718,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/OLI_L8_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/OLI_L8_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -11307,78 +11068,7 @@
     ],
     "data_access": [],
     "external_catalogues": [],
-    "related": [
-      {
-        "id": "ALTUMAL04_lte_MICASENSE",
-        "name": "Altum AL04 (or lower) Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL04_lte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMAL05_MICASENSE",
-        "name": "Altum AL05 Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL05_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMAL06_gte_MICASENSE",
-        "name": "Altum AL06 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL06_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMPT_MICASENSE",
-        "name": "Altum-PT",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMPT_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX01_MICASENSE",
-        "name": "RedEdge-MX RX01 Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX01_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX02_gte_MICASENSE",
-        "name": "RedEdge-MX RX02 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX02_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEM_MICASENSE",
-        "name": "RedEdge-M",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEM_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEP_MICASENSE",
-        "name": "RedEdge-P",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEP_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_MULTISPECTRAL_PARROT",
-        "name": "Sequoia Multispectral Sensor",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_MULTISPECTRAL_PARROT",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_RGB_PARROT",
-        "name": "Sequoia RGB Camera",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_RGB_PARROT",
-        "reason": "same platform"
-      }
-    ],
+    "related": [],
     "data_links": [],
     "references": [
       {
@@ -11547,69 +11237,6 @@
         "platform": "UAV",
         "href": "/instruments/REDEDGEMX_RX02_gte_MICASENSE",
         "reason": "same instrument family"
-      },
-      {
-        "id": "ALTUMAL04_lte_MICASENSE",
-        "name": "Altum AL04 (or lower) Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL04_lte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMAL05_MICASENSE",
-        "name": "Altum AL05 Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL05_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMAL06_gte_MICASENSE",
-        "name": "Altum AL06 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL06_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMPT_MICASENSE",
-        "name": "Altum-PT",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMPT_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGE3_MICASENSE",
-        "name": "RedEdge-3",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGE3_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEM_MICASENSE",
-        "name": "RedEdge-M",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEM_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEP_MICASENSE",
-        "name": "RedEdge-P",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEP_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_MULTISPECTRAL_PARROT",
-        "name": "Sequoia Multispectral Sensor",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_MULTISPECTRAL_PARROT",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_RGB_PARROT",
-        "name": "Sequoia RGB Camera",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_RGB_PARROT",
-        "reason": "same platform"
       }
     ],
     "data_links": [],
@@ -11780,69 +11407,6 @@
         "platform": "UAV",
         "href": "/instruments/REDEDGEMX_RX01_MICASENSE",
         "reason": "same instrument family"
-      },
-      {
-        "id": "ALTUMAL04_lte_MICASENSE",
-        "name": "Altum AL04 (or lower) Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL04_lte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMAL05_MICASENSE",
-        "name": "Altum AL05 Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL05_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMAL06_gte_MICASENSE",
-        "name": "Altum AL06 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL06_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMPT_MICASENSE",
-        "name": "Altum-PT",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMPT_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGE3_MICASENSE",
-        "name": "RedEdge-3",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGE3_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEM_MICASENSE",
-        "name": "RedEdge-M",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEM_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEP_MICASENSE",
-        "name": "RedEdge-P",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEP_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_MULTISPECTRAL_PARROT",
-        "name": "Sequoia Multispectral Sensor",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_MULTISPECTRAL_PARROT",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_RGB_PARROT",
-        "name": "Sequoia RGB Camera",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_RGB_PARROT",
-        "reason": "same platform"
       }
     ],
     "data_links": [],
@@ -12002,78 +11566,7 @@
     ],
     "data_access": [],
     "external_catalogues": [],
-    "related": [
-      {
-        "id": "ALTUMAL04_lte_MICASENSE",
-        "name": "Altum AL04 (or lower) Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL04_lte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMAL05_MICASENSE",
-        "name": "Altum AL05 Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL05_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMAL06_gte_MICASENSE",
-        "name": "Altum AL06 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL06_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMPT_MICASENSE",
-        "name": "Altum-PT",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMPT_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGE3_MICASENSE",
-        "name": "RedEdge-3",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGE3_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX01_MICASENSE",
-        "name": "RedEdge-MX RX01 Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX01_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX02_gte_MICASENSE",
-        "name": "RedEdge-MX RX02 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX02_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEP_MICASENSE",
-        "name": "RedEdge-P",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEP_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_MULTISPECTRAL_PARROT",
-        "name": "Sequoia Multispectral Sensor",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_MULTISPECTRAL_PARROT",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_RGB_PARROT",
-        "name": "Sequoia RGB Camera",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_RGB_PARROT",
-        "reason": "same platform"
-      }
-    ],
+    "related": [],
     "data_links": [],
     "references": [
       {
@@ -12246,78 +11739,7 @@
     ],
     "data_access": [],
     "external_catalogues": [],
-    "related": [
-      {
-        "id": "ALTUMAL04_lte_MICASENSE",
-        "name": "Altum AL04 (or lower) Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL04_lte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMAL05_MICASENSE",
-        "name": "Altum AL05 Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL05_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMAL06_gte_MICASENSE",
-        "name": "Altum AL06 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL06_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMPT_MICASENSE",
-        "name": "Altum-PT",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMPT_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGE3_MICASENSE",
-        "name": "RedEdge-3",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGE3_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX01_MICASENSE",
-        "name": "RedEdge-MX RX01 Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX01_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX02_gte_MICASENSE",
-        "name": "RedEdge-MX RX02 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX02_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEM_MICASENSE",
-        "name": "RedEdge-M",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEM_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_MULTISPECTRAL_PARROT",
-        "name": "Sequoia Multispectral Sensor",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_MULTISPECTRAL_PARROT",
-        "reason": "same platform"
-      },
-      {
-        "id": "SEQUOIA_RGB_PARROT",
-        "name": "Sequoia RGB Camera",
-        "platform": "UAV",
-        "href": "/instruments/SEQUOIA_RGB_PARROT",
-        "reason": "same platform"
-      }
-    ],
+    "related": [],
     "data_links": [],
     "references": [
       {
@@ -12464,69 +11886,6 @@
         "platform": "UAV",
         "href": "/instruments/SEQUOIA_RGB_PARROT",
         "reason": "same instrument family"
-      },
-      {
-        "id": "ALTUMAL04_lte_MICASENSE",
-        "name": "Altum AL04 (or lower) Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL04_lte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMAL05_MICASENSE",
-        "name": "Altum AL05 Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL05_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMAL06_gte_MICASENSE",
-        "name": "Altum AL06 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL06_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMPT_MICASENSE",
-        "name": "Altum-PT",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMPT_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGE3_MICASENSE",
-        "name": "RedEdge-3",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGE3_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX01_MICASENSE",
-        "name": "RedEdge-MX RX01 Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX01_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX02_gte_MICASENSE",
-        "name": "RedEdge-MX RX02 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX02_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEM_MICASENSE",
-        "name": "RedEdge-M",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEM_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEP_MICASENSE",
-        "name": "RedEdge-P",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEP_MICASENSE",
-        "reason": "same platform"
       }
     ],
     "data_links": [],
@@ -12621,69 +11980,6 @@
         "platform": "UAV",
         "href": "/instruments/SEQUOIA_MULTISPECTRAL_PARROT",
         "reason": "same instrument family"
-      },
-      {
-        "id": "ALTUMAL04_lte_MICASENSE",
-        "name": "Altum AL04 (or lower) Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL04_lte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMAL05_MICASENSE",
-        "name": "Altum AL05 Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL05_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMAL06_gte_MICASENSE",
-        "name": "Altum AL06 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMAL06_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "ALTUMPT_MICASENSE",
-        "name": "Altum-PT",
-        "platform": "UAV",
-        "href": "/instruments/ALTUMPT_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGE3_MICASENSE",
-        "name": "RedEdge-3",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGE3_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX01_MICASENSE",
-        "name": "RedEdge-MX RX01 Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX01_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEMX_RX02_gte_MICASENSE",
-        "name": "RedEdge-MX RX02 (or greater) Series",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEMX_RX02_gte_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEM_MICASENSE",
-        "name": "RedEdge-M",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEM_MICASENSE",
-        "reason": "same platform"
-      },
-      {
-        "id": "REDEDGEP_MICASENSE",
-        "name": "RedEdge-P",
-        "platform": "UAV",
-        "href": "/instruments/REDEDGEP_MICASENSE",
-        "reason": "same platform"
       }
     ],
     "data_links": [],
@@ -12772,7 +12068,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/SLSTR_S3A_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/SLSTR_S3A_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -13124,7 +12420,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/SLSTR_S3B_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/SLSTR_S3B_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -13649,7 +12945,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/TIRS2_L9_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/TIRS2_L9_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -13850,7 +13146,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/TIRS_L8_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/TIRS_L8_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -14059,7 +13355,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/TM_L4_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/TM_L4_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -14313,7 +13609,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/TM_L5_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/TM_L5_SRF.csv",
         "link_text": "Download CSV"
       }
     ],
@@ -14966,7 +14262,7 @@
       {
         "label": "Spectral response function",
         "value": "Available",
-        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/src/srf/VGT3_PROBAV_SRF.csv",
+        "url": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/VGT3_PROBAV_SRF.csv",
         "link_text": "Download CSV"
       }
     ],

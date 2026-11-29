@@ -140,12 +140,16 @@ def _project_version(pyproject_path: Path = PYPROJECT_PATH) -> str:
 
 
 def _platform_set(instrument: dict[str, Any]) -> set[str]:
+    """Return specific platforms, ignoring generic ones such as "UAV".
+
+    A platform named after its platform type does not identify a vehicle, so
+    it cannot make two instruments companions.
+    """
     platforms = instrument.get("platform", [])
-    if isinstance(platforms, list):
-        return {str(platform) for platform in platforms}
-    if platforms:
-        return {str(platforms)}
-    return set()
+    if not isinstance(platforms, list):
+        platforms = [platforms] if platforms else []
+    generic = str(instrument.get("platform_type", "")).lower()
+    return {str(platform) for platform in platforms if str(platform).lower() != generic}
 
 
 def _same_family(left: dict[str, Any], right: dict[str, Any]) -> bool:
