@@ -266,3 +266,39 @@ def test_readme_lists_every_instrument_under_existing_sections(
         if line.lstrip().startswith("- [") and "(#catalogue-" in line:
             anchor = line.split("(#", 1)[1].rstrip(")")
             assert f'<a id="{anchor}"></a>' in readme
+
+
+@pytest.mark.parametrize(
+    ("srf_rows", "is_valid"),
+    [
+        (["400,0.1", "410,1.0"], True),
+        (["400,0.1", "400,1.0"], False),
+        (["410,0.1", "400,1.0"], False),
+        (["400,0.1", "x,1.0"], False),
+    ],
+)
+def test_srf_wavelengths_must_be_unique_and_increasing(
+    tmp_path: Path,
+    monkeypatch: pytest.MonkeyPatch,
+    srf_rows: list[str],
+    is_valid: bool,
+) -> None:
+    monkeypatch.setattr(validators_module, "SRF_DIR", tmp_path)
+    (tmp_path / "TEST_SRF.csv").write_text(
+        "wavelength,B1\n" + "\n".join(srf_rows) + "\n", encoding="utf-8"
+    )
+    path = write_instrument(
+        tmp_path,
+        extensions={
+            "spectral": {
+                "bands": {"B1": {"center_wavelength": 405, "bandwidth": 10}},
+                "spectral_response_function": "TEST_SRF.csv",
+            }
+        },
+    )
+
+    if is_valid:
+        validate_instrument(path)
+    else:
+        with pytest.raises(ValidationError):
+            validate_instrument(path)

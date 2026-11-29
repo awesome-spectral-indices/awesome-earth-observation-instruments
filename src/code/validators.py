@@ -227,6 +227,23 @@ def _validate_srf_csv(
     if "wavelength" not in df.columns:
         raise ValidationError(f"[{instrument_id}] SRF CSV must include a 'wavelength' column.")
 
+    non_numeric = [
+        column for column in df.columns if not pd.api.types.is_numeric_dtype(df[column])
+    ]
+    if non_numeric:
+        raise ValidationError(
+            f"[{instrument_id}] SRF CSV columns must be numeric: {', '.join(non_numeric)}."
+        )
+    wavelength = df["wavelength"]
+    if (
+        wavelength.isna().any()
+        or wavelength.duplicated().any()
+        or not wavelength.is_monotonic_increasing
+    ):
+        raise ValidationError(
+            f"[{instrument_id}] SRF wavelengths must be present, unique, and increasing."
+        )
+
     if expected_bands is not None:
         srf_bands = [c for c in df.columns if c != "wavelength"]
         if srf_bands != expected_bands:
