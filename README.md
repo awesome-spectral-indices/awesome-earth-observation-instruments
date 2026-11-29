@@ -55,6 +55,7 @@ In practical terms, the core schema makes data exchange more reliable:
 Additionally, we added some extensions to the core schema. They add domain-specific details without changing the core model:
 - `spectral` for band and wavelength information,
 - `imaging` for optical and geometric parameters,
+- `radar` for active microwave instruments (SAR, altimeters, scatterometers): frequencies, polarizations, antenna, and acquisition modes,
 - `data_access` for data access metadata, with access points such as Google Earth Engine and Microsoft Planetary Computer.
 - `cross_links` for links to matching instrument records in external catalogues and indexes.
 
@@ -72,6 +73,7 @@ Use the table of contents below to jump directly to available categories and sub
 - [Satellite Instruments](#catalogue-satellite-instruments)
   - [Multispectral](#catalogue-satellite-multispectral)
   - [Hyperspectral](#catalogue-satellite-hyperspectral)
+  - [Radar](#catalogue-satellite-radar)
   - [Other](#catalogue-satellite-other)
 - [UAV Instruments](#catalogue-uav-instruments)
   - [Multispectral](#catalogue-uav-multispectral)
@@ -136,6 +138,17 @@ Use the table of contents below to jump directly to available categories and sub
 | Id | Name | Platforms | Status | Earth Engine | Planetary Computer |
 | --- | --- | --- | --- | --- | --- |
 | [EMIT](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/EMIT) | Earth Surface Mineral Dust Source Investigation | ISS | **operational :white_check_mark:** | [:link: link](https://developers.google.com/earth-engine/datasets/catalog/NASA_EMIT_L2A_RFL) |  |
+
+<a id="catalogue-satellite-radar"></a>
+
+### Radar
+
+| Id | Name | Platforms | Status | Earth Engine | Planetary Computer |
+| --- | --- | --- | --- | --- | --- |
+| [CSAR_S1A](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/CSAR_S1A) | C-band Synthetic Aperture Radar | Sentinel-1A | **retired :no_entry:** | [:link: link](https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD) | [:link: link](https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd) |
+| [CSAR_S1B](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/CSAR_S1B) | C-band Synthetic Aperture Radar | Sentinel-1B | **retired :no_entry:** | [:link: link](https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD) | [:link: link](https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd) |
+| [CSAR_S1C](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/CSAR_S1C) | C-band Synthetic Aperture Radar | Sentinel-1C | **operational :white_check_mark:** | [:link: link](https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD) | [:link: link](https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd) |
+| [CSAR_S1D](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/CSAR_S1D) | C-band Synthetic Aperture Radar | Sentinel-1D | **operational :white_check_mark:** | [:link: link](https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD) | [:link: link](https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd) |
 
 <a id="catalogue-satellite-other"></a>
 

@@ -172,6 +172,174 @@
     "search_text": "aster advanced spaceborne thermal emission and reflection radiometer aster terra satellite multispectral nasa meti japan space systems 1999-12-18 operational public https://github.com/davemlz https://asterweb.jpl.nasa.gov/index.asp https://asterweb.jpl.nasa.gov/characteristics.asp https://asterweb.jpl.nasa.gov/content/01_mission/03_instrument/archive/vnir.txt https://asterweb.jpl.nasa.gov/content/01_mission/03_instrument/archive/swir.txt https://asterweb.jpl.nasa.gov/content/01_mission/03_instrument/archive/tir.txt https://asterweb.jpl.nasa.gov/content/01_mission/03_instrument/04_tir/tir-des.htm https://science.nasa.gov/blogs/science-news/2026/02/12/terra-adjusts-instrument-operations-to-extend-mission-life/"
   },
   {
+    "id": "CSAR_S1A",
+    "name": "C-band Synthetic Aperture Radar",
+    "acronym": "C-SAR",
+    "platform": "Sentinel-1A",
+    "platforms": [
+      "Sentinel-1A"
+    ],
+    "platform_type": "satellite",
+    "type": "radar",
+    "operator": "ESA, Copernicus",
+    "operators": [
+      "ESA",
+      "Copernicus"
+    ],
+    "start_date": "2014-04-03",
+    "status": "retired",
+    "availability": "public",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://sentiwiki.copernicus.eu/web/s1-mission",
+      "https://sentiwiki.copernicus.eu/web/s1-products",
+      "https://doi.org/10.1016/j.rse.2011.05.028",
+      "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Time_to_say_goodbye_to_Sentinel-1A"
+    ],
+    "has_bands": false,
+    "has_srf": false,
+    "data_access_points": [
+      "cdse",
+      "ee",
+      "eopf",
+      "planetary_computer"
+    ],
+    "cross_links": [
+      "ceos",
+      "earthdata"
+    ],
+    "href": "/instruments/CSAR_S1A",
+    "search_text": "csar_s1a c-band synthetic aperture radar c-sar sentinel-1a satellite radar esa copernicus 2014-04-03 retired public https://github.com/davemlz https://sentiwiki.copernicus.eu/web/s1-mission https://sentiwiki.copernicus.eu/web/s1-products https://doi.org/10.1016/j.rse.2011.05.028 https://www.esa.int/applications/observing_the_earth/copernicus/sentinel-1/time_to_say_goodbye_to_sentinel-1a"
+  },
+  {
+    "id": "CSAR_S1B",
+    "name": "C-band Synthetic Aperture Radar",
+    "acronym": "C-SAR",
+    "platform": "Sentinel-1B",
+    "platforms": [
+      "Sentinel-1B"
+    ],
+    "platform_type": "satellite",
+    "type": "radar",
+    "operator": "ESA, Copernicus",
+    "operators": [
+      "ESA",
+      "Copernicus"
+    ],
+    "start_date": "2016-04-25",
+    "status": "retired",
+    "availability": "public",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://sentiwiki.copernicus.eu/web/s1-mission",
+      "https://sentiwiki.copernicus.eu/web/s1-products",
+      "https://doi.org/10.1016/j.rse.2011.05.028",
+      "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Mission_ends_for_Copernicus_Sentinel-1B_satellite"
+    ],
+    "has_bands": false,
+    "has_srf": false,
+    "data_access_points": [
+      "cdse",
+      "ee",
+      "eopf",
+      "planetary_computer"
+    ],
+    "cross_links": [
+      "ceos",
+      "earthdata"
+    ],
+    "href": "/instruments/CSAR_S1B",
+    "search_text": "csar_s1b c-band synthetic aperture radar c-sar sentinel-1b satellite radar esa copernicus 2016-04-25 retired public https://github.com/davemlz https://sentiwiki.copernicus.eu/web/s1-mission https://sentiwiki.copernicus.eu/web/s1-products https://doi.org/10.1016/j.rse.2011.05.028 https://www.esa.int/applications/observing_the_earth/copernicus/sentinel-1/mission_ends_for_copernicus_sentinel-1b_satellite"
+  },
+  {
+    "id": "CSAR_S1C",
+    "name": "C-band Synthetic Aperture Radar",
+    "acronym": "C-SAR",
+    "platform": "Sentinel-1C",
+    "platforms": [
+      "Sentinel-1C"
+    ],
+    "platform_type": "satellite",
+    "type": "radar",
+    "operator": "ESA, Copernicus",
+    "operators": [
+      "ESA",
+      "Copernicus"
+    ],
+    "start_date": "2024-12-05",
+    "status": "operational",
+    "availability": "public",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://sentiwiki.copernicus.eu/web/s1-mission",
+      "https://sentiwiki.copernicus.eu/web/s1-products",
+      "https://doi.org/10.1016/j.rse.2011.05.028",
+      "https://sentinels.copernicus.eu/-/sentinel-1c-user-data-opening"
+    ],
+    "has_bands": false,
+    "has_srf": false,
+    "data_access_points": [
+      "cdse",
+      "ee",
+      "eopf",
+      "planetary_computer"
+    ],
+    "cross_links": [
+      "ceos",
+      "earthdata"
+    ],
+    "href": "/instruments/CSAR_S1C",
+    "search_text": "csar_s1c c-band synthetic aperture radar c-sar sentinel-1c satellite radar esa copernicus 2024-12-05 operational public https://github.com/davemlz https://sentiwiki.copernicus.eu/web/s1-mission https://sentiwiki.copernicus.eu/web/s1-products https://doi.org/10.1016/j.rse.2011.05.028 https://sentinels.copernicus.eu/-/sentinel-1c-user-data-opening"
+  },
+  {
+    "id": "CSAR_S1D",
+    "name": "C-band Synthetic Aperture Radar",
+    "acronym": "C-SAR",
+    "platform": "Sentinel-1D",
+    "platforms": [
+      "Sentinel-1D"
+    ],
+    "platform_type": "satellite",
+    "type": "radar",
+    "operator": "ESA, Copernicus",
+    "operators": [
+      "ESA",
+      "Copernicus"
+    ],
+    "start_date": "2025-11-04",
+    "status": "operational",
+    "availability": "public",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://sentiwiki.copernicus.eu/web/s1-mission",
+      "https://sentiwiki.copernicus.eu/web/s1-products",
+      "https://doi.org/10.1016/j.rse.2011.05.028",
+      "https://sentinels.copernicus.eu/-/sentinel-1d-user-data-opening-from-17-april-2026"
+    ],
+    "has_bands": false,
+    "has_srf": false,
+    "data_access_points": [
+      "cdse",
+      "ee",
+      "eopf",
+      "planetary_computer"
+    ],
+    "cross_links": [
+      "ceos",
+      "earthdata"
+    ],
+    "href": "/instruments/CSAR_S1D",
+    "search_text": "csar_s1d c-band synthetic aperture radar c-sar sentinel-1d satellite radar esa copernicus 2025-11-04 operational public https://github.com/davemlz https://sentiwiki.copernicus.eu/web/s1-mission https://sentiwiki.copernicus.eu/web/s1-products https://doi.org/10.1016/j.rse.2011.05.028 https://sentinels.copernicus.eu/-/sentinel-1d-user-data-opening-from-17-april-2026"
+  },
+  {
     "id": "EMIT",
     "name": "Earth Surface Mineral Dust Source Investigation",
     "acronym": "EMIT",

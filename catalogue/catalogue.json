@@ -1,7 +1,7 @@
 {
     "name": "Awesome Earth Observation Instruments",
     "version": "0.4.0",
-    "updated": "2026-11-29T21:25:12Z",
+    "updated": "2026-11-29T21:36:10Z",
     "link": "https://github.com/awesome-spectral-indices/awesome-earth-observation-instruments/raw/refs/heads/main/catalogue/catalogue.json",
     "instruments": {
         "ALTUMAL04_lte_MICASENSE": {
@@ -525,6 +525,1004 @@
             "platform_companions": [
                 "MODIS_TERRA"
             ]
+        },
+        "CSAR_S1A": {
+            "id": "CSAR_S1A",
+            "name": "C-band Synthetic Aperture Radar",
+            "acronym": "C-SAR",
+            "type": "radar",
+            "platform_type": "satellite",
+            "platform": [
+                "Sentinel-1A"
+            ],
+            "operator": [
+                "ESA",
+                "Copernicus"
+            ],
+            "start_date": "2014-04-03",
+            "end_date": "2026-06-29",
+            "status": "retired",
+            "availability": "public",
+            "contributors": [
+                "https://github.com/davemlz"
+            ],
+            "references": [
+                "https://sentiwiki.copernicus.eu/web/s1-mission",
+                "https://sentiwiki.copernicus.eu/web/s1-products",
+                "https://doi.org/10.1016/j.rse.2011.05.028",
+                "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Time_to_say_goodbye_to_Sentinel-1A"
+            ],
+            "notes": "Sentinel-1A ended its operational duties on 2026-06-29 (ESA; Sentinel Online reports 2026-06-30). Mode resolutions are the nominal single-look values (range x azimuth); the noise-equivalent sigma zero of -22 dB is the maximum for all modes.",
+            "data_links": [
+                "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+                "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+                "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd"
+            ],
+            "extensions": {
+                "radar": {
+                    "radar_type": "sar",
+                    "look_direction": "right",
+                    "frequencies": {
+                        "C": {
+                            "center_frequency": 5.405,
+                            "bandwidth": 100,
+                            "band_designation": "C",
+                            "polarizations": [
+                                "HH",
+                                "HV",
+                                "VH",
+                                "VV"
+                            ]
+                        }
+                    },
+                    "antenna": {
+                        "type": "phased_array",
+                        "length": 12.3,
+                        "width": 0.821
+                    },
+                    "pulse_repetition_frequency": {
+                        "min": 1000,
+                        "max": 3000
+                    },
+                    "nesz": -22,
+                    "radiometric_accuracy": 1,
+                    "radiometric_stability": 0.5,
+                    "modes": {
+                        "SM": {
+                            "name": "Stripmap",
+                            "description": "One of six selectable elevation beams over a 375 km access range",
+                            "polarizations": [
+                                [
+                                    "HH",
+                                    "HV"
+                                ],
+                                [
+                                    "VV",
+                                    "VH"
+                                ],
+                                [
+                                    "HH"
+                                ],
+                                [
+                                    "VV"
+                                ]
+                            ],
+                            "swath_width": 80,
+                            "resolution": {
+                                "range": 5,
+                                "azimuth": 5
+                            },
+                            "incidence_angle": {
+                                "min": 18.3,
+                                "max": 46.8
+                            }
+                        },
+                        "IW": {
+                            "name": "Interferometric Wide swath",
+                            "description": "TOPSAR acquisition over three sub-swaths; the default mode over land",
+                            "polarizations": [
+                                [
+                                    "HH",
+                                    "HV"
+                                ],
+                                [
+                                    "VV",
+                                    "VH"
+                                ],
+                                [
+                                    "HH"
+                                ],
+                                [
+                                    "VV"
+                                ]
+                            ],
+                            "swath_width": 250,
+                            "resolution": {
+                                "range": 5,
+                                "azimuth": 20
+                            },
+                            "incidence_angle": {
+                                "min": 29.1,
+                                "max": 46.0
+                            },
+                            "sub_swaths": 3
+                        },
+                        "EW": {
+                            "name": "Extra Wide swath",
+                            "description": "TOPSAR acquisition over five sub-swaths for maritime, ice, and polar zones",
+                            "polarizations": [
+                                [
+                                    "HH",
+                                    "HV"
+                                ],
+                                [
+                                    "VV",
+                                    "VH"
+                                ],
+                                [
+                                    "HH"
+                                ],
+                                [
+                                    "VV"
+                                ]
+                            ],
+                            "swath_width": 400,
+                            "resolution": {
+                                "range": 20,
+                                "azimuth": 40
+                            },
+                            "incidence_angle": {
+                                "min": 18.9,
+                                "max": 47.0
+                            },
+                            "sub_swaths": 5
+                        },
+                        "WV": {
+                            "name": "Wave",
+                            "description": "20 km x 20 km vignettes every 100 km along the orbit, alternating between two incidence angles (WV1 and WV2)",
+                            "polarizations": [
+                                [
+                                    "HH"
+                                ],
+                                [
+                                    "VV"
+                                ]
+                            ],
+                            "swath_width": 20,
+                            "resolution": {
+                                "range": 5,
+                                "azimuth": 5
+                            },
+                            "incidence_angle": [
+                                {
+                                    "min": 21.6,
+                                    "max": 25.1
+                                },
+                                {
+                                    "min": 34.8,
+                                    "max": 38.0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "data_access": {
+                    "ee": {
+                        "primary": {
+                            "docs": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+                            "collection": "COPERNICUS/S1_GRD"
+                        },
+                        "grd": {
+                            "docs": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+                            "collection": "COPERNICUS/S1_GRD"
+                        }
+                    },
+                    "planetary_computer": {
+                        "stac_endpoint": "https://planetarycomputer.microsoft.com/api/stac/v1",
+                        "primary": {
+                            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd",
+                            "collection": "sentinel-1-grd"
+                        },
+                        "grd": {
+                            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd",
+                            "collection": "sentinel-1-grd"
+                        },
+                        "rtc": {
+                            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+                            "collection": "sentinel-1-rtc"
+                        }
+                    },
+                    "cdse": {
+                        "stac_endpoint": "https://stac.dataspace.copernicus.eu/v1",
+                        "primary": {
+                            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+                            "collection": "sentinel-1-grd"
+                        },
+                        "grd": {
+                            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+                            "collection": "sentinel-1-grd"
+                        },
+                        "slc": {
+                            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-slc",
+                            "collection": "sentinel-1-slc"
+                        }
+                    },
+                    "eopf": {
+                        "stac_endpoint": "https://stac.core.eopf.eodc.eu/",
+                        "primary": {
+                            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-grd",
+                            "collection": "sentinel-1-l1-grd"
+                        },
+                        "grd": {
+                            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-grd",
+                            "collection": "sentinel-1-l1-grd"
+                        },
+                        "slc": {
+                            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-slc",
+                            "collection": "sentinel-1-l1-slc"
+                        }
+                    }
+                },
+                "cross_links": {
+                    "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=939",
+                    "earthdata": "https://www.earthdata.nasa.gov/data/instruments/sentinel-1-c-sar"
+                }
+            },
+            "family": "C-SAR",
+            "family_members": [
+                "CSAR_S1B",
+                "CSAR_S1C",
+                "CSAR_S1D"
+            ],
+            "platform_companions": []
+        },
+        "CSAR_S1B": {
+            "id": "CSAR_S1B",
+            "name": "C-band Synthetic Aperture Radar",
+            "acronym": "C-SAR",
+            "type": "radar",
+            "platform_type": "satellite",
+            "platform": [
+                "Sentinel-1B"
+            ],
+            "operator": [
+                "ESA",
+                "Copernicus"
+            ],
+            "start_date": "2016-04-25",
+            "end_date": "2021-12-23",
+            "status": "retired",
+            "availability": "public",
+            "contributors": [
+                "https://github.com/davemlz"
+            ],
+            "references": [
+                "https://sentiwiki.copernicus.eu/web/s1-mission",
+                "https://sentiwiki.copernicus.eu/web/s1-products",
+                "https://doi.org/10.1016/j.rse.2011.05.028",
+                "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Mission_ends_for_Copernicus_Sentinel-1B_satellite"
+            ],
+            "notes": "Sentinel-1B has not delivered radar data since 2021-12-23 because of an anomaly in the C-SAR antenna power supply. ESA and the European Commission announced the end of the mission on 2022-08-03. Mode resolutions are the nominal single-look values (range x azimuth); the noise-equivalent sigma zero of -22 dB is the maximum for all modes.",
+            "data_links": [
+                "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+                "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+                "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd"
+            ],
+            "extensions": {
+                "radar": {
+                    "radar_type": "sar",
+                    "look_direction": "right",
+                    "frequencies": {
+                        "C": {
+                            "center_frequency": 5.405,
+                            "bandwidth": 100,
+                            "band_designation": "C",
+                            "polarizations": [
+                                "HH",
+                                "HV",
+                                "VH",
+                                "VV"
+                            ]
+                        }
+                    },
+                    "antenna": {
+                        "type": "phased_array",
+                        "length": 12.3,
+                        "width": 0.821
+                    },
+                    "pulse_repetition_frequency": {
+                        "min": 1000,
+                        "max": 3000
+                    },
+                    "nesz": -22,
+                    "radiometric_accuracy": 1,
+                    "radiometric_stability": 0.5,
+                    "modes": {
+                        "SM": {
+                            "name": "Stripmap",
+                            "description": "One of six selectable elevation beams over a 375 km access range",
+                            "polarizations": [
+                                [
+                                    "HH",
+                                    "HV"
+                                ],
+                                [
+                                    "VV",
+                                    "VH"
+                                ],
+                                [
+                                    "HH"
+                                ],
+                                [
+                                    "VV"
+                                ]
+                            ],
+                            "swath_width": 80,
+                            "resolution": {
+                                "range": 5,
+                                "azimuth": 5
+                            },
+                            "incidence_angle": {
+                                "min": 18.3,
+                                "max": 46.8
+                            }
+                        },
+                        "IW": {
+                            "name": "Interferometric Wide swath",
+                            "description": "TOPSAR acquisition over three sub-swaths; the default mode over land",
+                            "polarizations": [
+                                [
+                                    "HH",
+                                    "HV"
+                                ],
+                                [
+                                    "VV",
+                                    "VH"
+                                ],
+                                [
+                                    "HH"
+                                ],
+                                [
+                                    "VV"
+                                ]
+                            ],
+                            "swath_width": 250,
+                            "resolution": {
+                                "range": 5,
+                                "azimuth": 20
+                            },
+                            "incidence_angle": {
+                                "min": 29.1,
+                                "max": 46.0
+                            },
+                            "sub_swaths": 3
+                        },
+                        "EW": {
+                            "name": "Extra Wide swath",
+                            "description": "TOPSAR acquisition over five sub-swaths for maritime, ice, and polar zones",
+                            "polarizations": [
+                                [
+                                    "HH",
+                                    "HV"
+                                ],
+                                [
+                                    "VV",
+                                    "VH"
+                                ],
+                                [
+                                    "HH"
+                                ],
+                                [
+                                    "VV"
+                                ]
+                            ],
+                            "swath_width": 400,
+                            "resolution": {
+                                "range": 20,
+                                "azimuth": 40
+                            },
+                            "incidence_angle": {
+                                "min": 18.9,
+                                "max": 47.0
+                            },
+                            "sub_swaths": 5
+                        },
+                        "WV": {
+                            "name": "Wave",
+                            "description": "20 km x 20 km vignettes every 100 km along the orbit, alternating between two incidence angles (WV1 and WV2)",
+                            "polarizations": [
+                                [
+                                    "HH"
+                                ],
+                                [
+                                    "VV"
+                                ]
+                            ],
+                            "swath_width": 20,
+                            "resolution": {
+                                "range": 5,
+                                "azimuth": 5
+                            },
+                            "incidence_angle": [
+                                {
+                                    "min": 21.6,
+                                    "max": 25.1
+                                },
+                                {
+                                    "min": 34.8,
+                                    "max": 38.0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "data_access": {
+                    "ee": {
+                        "primary": {
+                            "docs": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+                            "collection": "COPERNICUS/S1_GRD"
+                        },
+                        "grd": {
+                            "docs": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+                            "collection": "COPERNICUS/S1_GRD"
+                        }
+                    },
+                    "planetary_computer": {
+                        "stac_endpoint": "https://planetarycomputer.microsoft.com/api/stac/v1",
+                        "primary": {
+                            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd",
+                            "collection": "sentinel-1-grd"
+                        },
+                        "grd": {
+                            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd",
+                            "collection": "sentinel-1-grd"
+                        },
+                        "rtc": {
+                            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+                            "collection": "sentinel-1-rtc"
+                        }
+                    },
+                    "cdse": {
+                        "stac_endpoint": "https://stac.dataspace.copernicus.eu/v1",
+                        "primary": {
+                            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+                            "collection": "sentinel-1-grd"
+                        },
+                        "grd": {
+                            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+                            "collection": "sentinel-1-grd"
+                        },
+                        "slc": {
+                            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-slc",
+                            "collection": "sentinel-1-slc"
+                        }
+                    },
+                    "eopf": {
+                        "stac_endpoint": "https://stac.core.eopf.eodc.eu/",
+                        "primary": {
+                            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-grd",
+                            "collection": "sentinel-1-l1-grd"
+                        },
+                        "grd": {
+                            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-grd",
+                            "collection": "sentinel-1-l1-grd"
+                        },
+                        "slc": {
+                            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-slc",
+                            "collection": "sentinel-1-l1-slc"
+                        }
+                    }
+                },
+                "cross_links": {
+                    "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=939",
+                    "earthdata": "https://www.earthdata.nasa.gov/data/instruments/sentinel-1-c-sar"
+                }
+            },
+            "family": "C-SAR",
+            "family_members": [
+                "CSAR_S1A",
+                "CSAR_S1C",
+                "CSAR_S1D"
+            ],
+            "platform_companions": []
+        },
+        "CSAR_S1C": {
+            "id": "CSAR_S1C",
+            "name": "C-band Synthetic Aperture Radar",
+            "acronym": "C-SAR",
+            "type": "radar",
+            "platform_type": "satellite",
+            "platform": [
+                "Sentinel-1C"
+            ],
+            "operator": [
+                "ESA",
+                "Copernicus"
+            ],
+            "start_date": "2024-12-05",
+            "status": "operational",
+            "availability": "public",
+            "contributors": [
+                "https://github.com/davemlz"
+            ],
+            "references": [
+                "https://sentiwiki.copernicus.eu/web/s1-mission",
+                "https://sentiwiki.copernicus.eu/web/s1-products",
+                "https://doi.org/10.1016/j.rse.2011.05.028",
+                "https://sentinels.copernicus.eu/-/sentinel-1c-user-data-opening"
+            ],
+            "notes": "Sentinel-1C also carries an Automatic Identification System (AIS) receiver for ship detection. Mode resolutions are the nominal single-look values (range x azimuth); the noise-equivalent sigma zero of -22 dB is the maximum for all modes.",
+            "data_links": [
+                "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+                "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+                "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd"
+            ],
+            "extensions": {
+                "radar": {
+                    "radar_type": "sar",
+                    "look_direction": "right",
+                    "frequencies": {
+                        "C": {
+                            "center_frequency": 5.405,
+                            "bandwidth": 100,
+                            "band_designation": "C",
+                            "polarizations": [
+                                "HH",
+                                "HV",
+                                "VH",
+                                "VV"
+                            ]
+                        }
+                    },
+                    "antenna": {
+                        "type": "phased_array",
+                        "length": 12.3,
+                        "width": 0.821
+                    },
+                    "pulse_repetition_frequency": {
+                        "min": 1000,
+                        "max": 3000
+                    },
+                    "nesz": -22,
+                    "radiometric_accuracy": 1,
+                    "radiometric_stability": 0.5,
+                    "modes": {
+                        "SM": {
+                            "name": "Stripmap",
+                            "description": "One of six selectable elevation beams over a 375 km access range",
+                            "polarizations": [
+                                [
+                                    "HH",
+                                    "HV"
+                                ],
+                                [
+                                    "VV",
+                                    "VH"
+                                ],
+                                [
+                                    "HH"
+                                ],
+                                [
+                                    "VV"
+                                ]
+                            ],
+                            "swath_width": 80,
+                            "resolution": {
+                                "range": 5,
+                                "azimuth": 5
+                            },
+                            "incidence_angle": {
+                                "min": 18.3,
+                                "max": 46.8
+                            }
+                        },
+                        "IW": {
+                            "name": "Interferometric Wide swath",
+                            "description": "TOPSAR acquisition over three sub-swaths; the default mode over land",
+                            "polarizations": [
+                                [
+                                    "HH",
+                                    "HV"
+                                ],
+                                [
+                                    "VV",
+                                    "VH"
+                                ],
+                                [
+                                    "HH"
+                                ],
+                                [
+                                    "VV"
+                                ]
+                            ],
+                            "swath_width": 250,
+                            "resolution": {
+                                "range": 5,
+                                "azimuth": 20
+                            },
+                            "incidence_angle": {
+                                "min": 29.1,
+                                "max": 46.0
+                            },
+                            "sub_swaths": 3
+                        },
+                        "EW": {
+                            "name": "Extra Wide swath",
+                            "description": "TOPSAR acquisition over five sub-swaths for maritime, ice, and polar zones",
+                            "polarizations": [
+                                [
+                                    "HH",
+                                    "HV"
+                                ],
+                                [
+                                    "VV",
+                                    "VH"
+                                ],
+                                [
+                                    "HH"
+                                ],
+                                [
+                                    "VV"
+                                ]
+                            ],
+                            "swath_width": 400,
+                            "resolution": {
+                                "range": 20,
+                                "azimuth": 40
+                            },
+                            "incidence_angle": {
+                                "min": 18.9,
+                                "max": 47.0
+                            },
+                            "sub_swaths": 5
+                        },
+                        "WV": {
+                            "name": "Wave",
+                            "description": "20 km x 20 km vignettes every 100 km along the orbit, alternating between two incidence angles (WV1 and WV2)",
+                            "polarizations": [
+                                [
+                                    "HH"
+                                ],
+                                [
+                                    "VV"
+                                ]
+                            ],
+                            "swath_width": 20,
+                            "resolution": {
+                                "range": 5,
+                                "azimuth": 5
+                            },
+                            "incidence_angle": [
+                                {
+                                    "min": 21.6,
+                                    "max": 25.1
+                                },
+                                {
+                                    "min": 34.8,
+                                    "max": 38.0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "data_access": {
+                    "ee": {
+                        "primary": {
+                            "docs": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+                            "collection": "COPERNICUS/S1_GRD"
+                        },
+                        "grd": {
+                            "docs": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+                            "collection": "COPERNICUS/S1_GRD"
+                        }
+                    },
+                    "planetary_computer": {
+                        "stac_endpoint": "https://planetarycomputer.microsoft.com/api/stac/v1",
+                        "primary": {
+                            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd",
+                            "collection": "sentinel-1-grd"
+                        },
+                        "grd": {
+                            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd",
+                            "collection": "sentinel-1-grd"
+                        },
+                        "rtc": {
+                            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+                            "collection": "sentinel-1-rtc"
+                        }
+                    },
+                    "cdse": {
+                        "stac_endpoint": "https://stac.dataspace.copernicus.eu/v1",
+                        "primary": {
+                            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+                            "collection": "sentinel-1-grd"
+                        },
+                        "grd": {
+                            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+                            "collection": "sentinel-1-grd"
+                        },
+                        "slc": {
+                            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-slc",
+                            "collection": "sentinel-1-slc"
+                        }
+                    },
+                    "eopf": {
+                        "stac_endpoint": "https://stac.core.eopf.eodc.eu/",
+                        "primary": {
+                            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-grd",
+                            "collection": "sentinel-1-l1-grd"
+                        },
+                        "grd": {
+                            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-grd",
+                            "collection": "sentinel-1-l1-grd"
+                        },
+                        "slc": {
+                            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-slc",
+                            "collection": "sentinel-1-l1-slc"
+                        }
+                    }
+                },
+                "cross_links": {
+                    "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=939",
+                    "earthdata": "https://www.earthdata.nasa.gov/data/instruments/sentinel-1-c-sar"
+                }
+            },
+            "family": "C-SAR",
+            "family_members": [
+                "CSAR_S1A",
+                "CSAR_S1B",
+                "CSAR_S1D"
+            ],
+            "platform_companions": []
+        },
+        "CSAR_S1D": {
+            "id": "CSAR_S1D",
+            "name": "C-band Synthetic Aperture Radar",
+            "acronym": "C-SAR",
+            "type": "radar",
+            "platform_type": "satellite",
+            "platform": [
+                "Sentinel-1D"
+            ],
+            "operator": [
+                "ESA",
+                "Copernicus"
+            ],
+            "start_date": "2025-11-04",
+            "status": "operational",
+            "availability": "public",
+            "contributors": [
+                "https://github.com/davemlz"
+            ],
+            "references": [
+                "https://sentiwiki.copernicus.eu/web/s1-mission",
+                "https://sentiwiki.copernicus.eu/web/s1-products",
+                "https://doi.org/10.1016/j.rse.2011.05.028",
+                "https://sentinels.copernicus.eu/-/sentinel-1d-user-data-opening-from-17-april-2026"
+            ],
+            "notes": "Sentinel-1D also carries an Automatic Identification System (AIS) receiver for ship detection. Mode resolutions are the nominal single-look values (range x azimuth); the noise-equivalent sigma zero of -22 dB is the maximum for all modes.",
+            "data_links": [
+                "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+                "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+                "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd"
+            ],
+            "extensions": {
+                "radar": {
+                    "radar_type": "sar",
+                    "look_direction": "right",
+                    "frequencies": {
+                        "C": {
+                            "center_frequency": 5.405,
+                            "bandwidth": 100,
+                            "band_designation": "C",
+                            "polarizations": [
+                                "HH",
+                                "HV",
+                                "VH",
+                                "VV"
+                            ]
+                        }
+                    },
+                    "antenna": {
+                        "type": "phased_array",
+                        "length": 12.3,
+                        "width": 0.821
+                    },
+                    "pulse_repetition_frequency": {
+                        "min": 1000,
+                        "max": 3000
+                    },
+                    "nesz": -22,
+                    "radiometric_accuracy": 1,
+                    "radiometric_stability": 0.5,
+                    "modes": {
+                        "SM": {
+                            "name": "Stripmap",
+                            "description": "One of six selectable elevation beams over a 375 km access range",
+                            "polarizations": [
+                                [
+                                    "HH",
+                                    "HV"
+                                ],
+                                [
+                                    "VV",
+                                    "VH"
+                                ],
+                                [
+                                    "HH"
+                                ],
+                                [
+                                    "VV"
+                                ]
+                            ],
+                            "swath_width": 80,
+                            "resolution": {
+                                "range": 5,
+                                "azimuth": 5
+                            },
+                            "incidence_angle": {
+                                "min": 18.3,
+                                "max": 46.8
+                            }
+                        },
+                        "IW": {
+                            "name": "Interferometric Wide swath",
+                            "description": "TOPSAR acquisition over three sub-swaths; the default mode over land",
+                            "polarizations": [
+                                [
+                                    "HH",
+                                    "HV"
+                                ],
+                                [
+                                    "VV",
+                                    "VH"
+                                ],
+                                [
+                                    "HH"
+                                ],
+                                [
+                                    "VV"
+                                ]
+                            ],
+                            "swath_width": 250,
+                            "resolution": {
+                                "range": 5,
+                                "azimuth": 20
+                            },
+                            "incidence_angle": {
+                                "min": 29.1,
+                                "max": 46.0
+                            },
+                            "sub_swaths": 3
+                        },
+                        "EW": {
+                            "name": "Extra Wide swath",
+                            "description": "TOPSAR acquisition over five sub-swaths for maritime, ice, and polar zones",
+                            "polarizations": [
+                                [
+                                    "HH",
+                                    "HV"
+                                ],
+                                [
+                                    "VV",
+                                    "VH"
+                                ],
+                                [
+                                    "HH"
+                                ],
+                                [
+                                    "VV"
+                                ]
+                            ],
+                            "swath_width": 400,
+                            "resolution": {
+                                "range": 20,
+                                "azimuth": 40
+                            },
+                            "incidence_angle": {
+                                "min": 18.9,
+                                "max": 47.0
+                            },
+                            "sub_swaths": 5
+                        },
+                        "WV": {
+                            "name": "Wave",
+                            "description": "20 km x 20 km vignettes every 100 km along the orbit, alternating between two incidence angles (WV1 and WV2)",
+                            "polarizations": [
+                                [
+                                    "HH"
+                                ],
+                                [
+                                    "VV"
+                                ]
+                            ],
+                            "swath_width": 20,
+                            "resolution": {
+                                "range": 5,
+                                "azimuth": 5
+                            },
+                            "incidence_angle": [
+                                {
+                                    "min": 21.6,
+                                    "max": 25.1
+                                },
+                                {
+                                    "min": 34.8,
+                                    "max": 38.0
+                                }
+                            ]
+                        }
+                    }
+                },
+                "data_access": {
+                    "ee": {
+                        "primary": {
+                            "docs": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+                            "collection": "COPERNICUS/S1_GRD"
+                        },
+                        "grd": {
+                            "docs": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+                            "collection": "COPERNICUS/S1_GRD"
+                        }
+                    },
+                    "planetary_computer": {
+                        "stac_endpoint": "https://planetarycomputer.microsoft.com/api/stac/v1",
+                        "primary": {
+                            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd",
+                            "collection": "sentinel-1-grd"
+                        },
+                        "grd": {
+                            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd",
+                            "collection": "sentinel-1-grd"
+                        },
+                        "rtc": {
+                            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+                            "collection": "sentinel-1-rtc"
+                        }
+                    },
+                    "cdse": {
+                        "stac_endpoint": "https://stac.dataspace.copernicus.eu/v1",
+                        "primary": {
+                            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+                            "collection": "sentinel-1-grd"
+                        },
+                        "grd": {
+                            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+                            "collection": "sentinel-1-grd"
+                        },
+                        "slc": {
+                            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-slc",
+                            "collection": "sentinel-1-slc"
+                        }
+                    },
+                    "eopf": {
+                        "stac_endpoint": "https://stac.core.eopf.eodc.eu/",
+                        "primary": {
+                            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-grd",
+                            "collection": "sentinel-1-l1-grd"
+                        },
+                        "grd": {
+                            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-grd",
+                            "collection": "sentinel-1-l1-grd"
+                        },
+                        "slc": {
+                            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-slc",
+                            "collection": "sentinel-1-l1-slc"
+                        }
+                    }
+                },
+                "cross_links": {
+                    "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=939",
+                    "earthdata": "https://www.earthdata.nasa.gov/data/instruments/sentinel-1-c-sar"
+                }
+            },
+            "family": "C-SAR",
+            "family_members": [
+                "CSAR_S1A",
+                "CSAR_S1B",
+                "CSAR_S1C"
+            ],
+            "platform_companions": []
         },
         "EMIT": {
             "id": "EMIT",

@@ -156,6 +156,11 @@
         "value": "36.8"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [],
     "related": [
@@ -351,6 +356,11 @@
         "value": "36.8"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [],
     "related": [
@@ -546,6 +556,11 @@
         "value": "38.4"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [],
     "related": [
@@ -752,6 +767,11 @@
         "value": "36.8"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [],
     "related": [
@@ -1043,6 +1063,11 @@
         "value": "60"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -1124,6 +1149,1202 @@
       },
       {
         "url": "https://science.nasa.gov/blogs/science-news/2026/02/12/terra-adjusts-instrument-operations-to-extend-mission-life/"
+      }
+    ]
+  },
+  "CSAR_S1A": {
+    "id": "CSAR_S1A",
+    "summary": "CSAR_S1A (C-band Synthetic Aperture Radar) is a retired radar instrument operated by ESA, Copernicus on Sentinel-1A. It is associated with a satellite platform and has public data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "CSAR_S1A"
+      },
+      {
+        "label": "Name",
+        "value": "C-band Synthetic Aperture Radar"
+      },
+      {
+        "label": "Acronym",
+        "value": "C-SAR"
+      },
+      {
+        "label": "Type",
+        "value": "radar"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "Sentinel-1A"
+      },
+      {
+        "label": "Operator",
+        "value": "ESA, Copernicus"
+      },
+      {
+        "label": "Start date",
+        "value": "2014-04-03"
+      },
+      {
+        "label": "End date",
+        "value": "2026-06-29"
+      },
+      {
+        "label": "Status",
+        "value": "retired"
+      },
+      {
+        "label": "Availability",
+        "value": "public"
+      }
+    ],
+    "timeline": {
+      "name": "C-band Synthetic Aperture Radar",
+      "acronym": "C-SAR",
+      "type": "radar",
+      "status": "retired",
+      "start_date": "2014-04-03",
+      "end_date": "2026-06-29"
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "0"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [],
+    "imaging": [],
+    "radar": {
+      "summary": [
+        {
+          "label": "Radar type",
+          "value": "Synthetic aperture radar (SAR)"
+        },
+        {
+          "label": "Look direction",
+          "value": "Right"
+        },
+        {
+          "label": "Antenna",
+          "value": "Phased array (12.3 x 0.821 m)"
+        },
+        {
+          "label": "Pulse repetition frequency",
+          "value": "1000-3000 Hz"
+        },
+        {
+          "label": "NESZ",
+          "value": "-22 dB"
+        },
+        {
+          "label": "Radiometric accuracy",
+          "value": "1 dB"
+        },
+        {
+          "label": "Radiometric stability",
+          "value": "0.5 dB"
+        }
+      ],
+      "frequencies": [
+        {
+          "id": "C",
+          "center_frequency": "5.405",
+          "wavelength": "5.55",
+          "band_designation": "C",
+          "bandwidth": "100",
+          "polarizations": "HH, HV, VH, VV"
+        }
+      ],
+      "modes": [
+        {
+          "id": "SM",
+          "name": "Stripmap",
+          "swath_width": "80",
+          "resolution": "5 x 5",
+          "incidence_angle": "18.3-46.8",
+          "polarizations": "HH+HV, VV+VH, HH, VV",
+          "sub_swaths": "",
+          "nesz": "",
+          "description": "One of six selectable elevation beams over a 375 km access range"
+        },
+        {
+          "id": "IW",
+          "name": "Interferometric Wide swath",
+          "swath_width": "250",
+          "resolution": "5 x 20",
+          "incidence_angle": "29.1-46",
+          "polarizations": "HH+HV, VV+VH, HH, VV",
+          "sub_swaths": "3",
+          "nesz": "",
+          "description": "TOPSAR acquisition over three sub-swaths; the default mode over land"
+        },
+        {
+          "id": "EW",
+          "name": "Extra Wide swath",
+          "swath_width": "400",
+          "resolution": "20 x 40",
+          "incidence_angle": "18.9-47",
+          "polarizations": "HH+HV, VV+VH, HH, VV",
+          "sub_swaths": "5",
+          "nesz": "",
+          "description": "TOPSAR acquisition over five sub-swaths for maritime, ice, and polar zones"
+        },
+        {
+          "id": "WV",
+          "name": "Wave",
+          "swath_width": "20",
+          "resolution": "5 x 5",
+          "incidence_angle": "21.6-25.1 / 34.8-38",
+          "polarizations": "HH, VV",
+          "sub_swaths": "",
+          "nesz": "",
+          "description": "20 km x 20 km vignettes every 100 km along the orbit, alternating between two incidence angles (WV1 and WV2)"
+        }
+      ]
+    },
+    "data_access": [
+      {
+        "key": "ee",
+        "title": "Google Earth Engine",
+        "stac_endpoint": "",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+            "collection": "COPERNICUS/S1_GRD"
+          },
+          {
+            "label": "Ground range detected",
+            "docs": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+            "collection": "COPERNICUS/S1_GRD"
+          }
+        ]
+      },
+      {
+        "key": "planetary_computer",
+        "title": "Microsoft Planetary Computer",
+        "stac_endpoint": "https://planetarycomputer.microsoft.com/api/stac/v1",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd",
+            "collection": "sentinel-1-grd"
+          },
+          {
+            "label": "Ground range detected",
+            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd",
+            "collection": "sentinel-1-grd"
+          },
+          {
+            "label": "Radiometrically terrain corrected",
+            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+            "collection": "sentinel-1-rtc"
+          }
+        ]
+      },
+      {
+        "key": "cdse",
+        "title": "Copernicus Data Space Ecosystem",
+        "stac_endpoint": "https://stac.dataspace.copernicus.eu/v1",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+            "collection": "sentinel-1-grd"
+          },
+          {
+            "label": "Ground range detected",
+            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+            "collection": "sentinel-1-grd"
+          },
+          {
+            "label": "Single look complex",
+            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-slc",
+            "collection": "sentinel-1-slc"
+          }
+        ]
+      },
+      {
+        "key": "eopf",
+        "title": "EOPF Sentinel Zarr Samples",
+        "stac_endpoint": "https://stac.core.eopf.eodc.eu/",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-grd",
+            "collection": "sentinel-1-l1-grd"
+          },
+          {
+            "label": "Ground range detected",
+            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-grd",
+            "collection": "sentinel-1-l1-grd"
+          },
+          {
+            "label": "Single look complex",
+            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-slc",
+            "collection": "sentinel-1-l1-slc"
+          }
+        ]
+      }
+    ],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=939"
+      },
+      {
+        "label": "EarthData",
+        "url": "https://www.earthdata.nasa.gov/data/instruments/sentinel-1-c-sar"
+      }
+    ],
+    "related": [
+      {
+        "id": "CSAR_S1B",
+        "name": "C-band Synthetic Aperture Radar",
+        "platform": "Sentinel-1B",
+        "href": "/instruments/CSAR_S1B",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "CSAR_S1C",
+        "name": "C-band Synthetic Aperture Radar",
+        "platform": "Sentinel-1C",
+        "href": "/instruments/CSAR_S1C",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "CSAR_S1D",
+        "name": "C-band Synthetic Aperture Radar",
+        "platform": "Sentinel-1D",
+        "href": "/instruments/CSAR_S1D",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd"
+      },
+      {
+        "url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD"
+      },
+      {
+        "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://sentiwiki.copernicus.eu/web/s1-mission"
+      },
+      {
+        "url": "https://sentiwiki.copernicus.eu/web/s1-products"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.rse.2011.05.028"
+      },
+      {
+        "url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Time_to_say_goodbye_to_Sentinel-1A"
+      }
+    ]
+  },
+  "CSAR_S1B": {
+    "id": "CSAR_S1B",
+    "summary": "CSAR_S1B (C-band Synthetic Aperture Radar) is a retired radar instrument operated by ESA, Copernicus on Sentinel-1B. It is associated with a satellite platform and has public data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "CSAR_S1B"
+      },
+      {
+        "label": "Name",
+        "value": "C-band Synthetic Aperture Radar"
+      },
+      {
+        "label": "Acronym",
+        "value": "C-SAR"
+      },
+      {
+        "label": "Type",
+        "value": "radar"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "Sentinel-1B"
+      },
+      {
+        "label": "Operator",
+        "value": "ESA, Copernicus"
+      },
+      {
+        "label": "Start date",
+        "value": "2016-04-25"
+      },
+      {
+        "label": "End date",
+        "value": "2021-12-23"
+      },
+      {
+        "label": "Status",
+        "value": "retired"
+      },
+      {
+        "label": "Availability",
+        "value": "public"
+      }
+    ],
+    "timeline": {
+      "name": "C-band Synthetic Aperture Radar",
+      "acronym": "C-SAR",
+      "type": "radar",
+      "status": "retired",
+      "start_date": "2016-04-25",
+      "end_date": "2021-12-23"
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "0"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [],
+    "imaging": [],
+    "radar": {
+      "summary": [
+        {
+          "label": "Radar type",
+          "value": "Synthetic aperture radar (SAR)"
+        },
+        {
+          "label": "Look direction",
+          "value": "Right"
+        },
+        {
+          "label": "Antenna",
+          "value": "Phased array (12.3 x 0.821 m)"
+        },
+        {
+          "label": "Pulse repetition frequency",
+          "value": "1000-3000 Hz"
+        },
+        {
+          "label": "NESZ",
+          "value": "-22 dB"
+        },
+        {
+          "label": "Radiometric accuracy",
+          "value": "1 dB"
+        },
+        {
+          "label": "Radiometric stability",
+          "value": "0.5 dB"
+        }
+      ],
+      "frequencies": [
+        {
+          "id": "C",
+          "center_frequency": "5.405",
+          "wavelength": "5.55",
+          "band_designation": "C",
+          "bandwidth": "100",
+          "polarizations": "HH, HV, VH, VV"
+        }
+      ],
+      "modes": [
+        {
+          "id": "SM",
+          "name": "Stripmap",
+          "swath_width": "80",
+          "resolution": "5 x 5",
+          "incidence_angle": "18.3-46.8",
+          "polarizations": "HH+HV, VV+VH, HH, VV",
+          "sub_swaths": "",
+          "nesz": "",
+          "description": "One of six selectable elevation beams over a 375 km access range"
+        },
+        {
+          "id": "IW",
+          "name": "Interferometric Wide swath",
+          "swath_width": "250",
+          "resolution": "5 x 20",
+          "incidence_angle": "29.1-46",
+          "polarizations": "HH+HV, VV+VH, HH, VV",
+          "sub_swaths": "3",
+          "nesz": "",
+          "description": "TOPSAR acquisition over three sub-swaths; the default mode over land"
+        },
+        {
+          "id": "EW",
+          "name": "Extra Wide swath",
+          "swath_width": "400",
+          "resolution": "20 x 40",
+          "incidence_angle": "18.9-47",
+          "polarizations": "HH+HV, VV+VH, HH, VV",
+          "sub_swaths": "5",
+          "nesz": "",
+          "description": "TOPSAR acquisition over five sub-swaths for maritime, ice, and polar zones"
+        },
+        {
+          "id": "WV",
+          "name": "Wave",
+          "swath_width": "20",
+          "resolution": "5 x 5",
+          "incidence_angle": "21.6-25.1 / 34.8-38",
+          "polarizations": "HH, VV",
+          "sub_swaths": "",
+          "nesz": "",
+          "description": "20 km x 20 km vignettes every 100 km along the orbit, alternating between two incidence angles (WV1 and WV2)"
+        }
+      ]
+    },
+    "data_access": [
+      {
+        "key": "ee",
+        "title": "Google Earth Engine",
+        "stac_endpoint": "",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+            "collection": "COPERNICUS/S1_GRD"
+          },
+          {
+            "label": "Ground range detected",
+            "docs": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+            "collection": "COPERNICUS/S1_GRD"
+          }
+        ]
+      },
+      {
+        "key": "planetary_computer",
+        "title": "Microsoft Planetary Computer",
+        "stac_endpoint": "https://planetarycomputer.microsoft.com/api/stac/v1",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd",
+            "collection": "sentinel-1-grd"
+          },
+          {
+            "label": "Ground range detected",
+            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd",
+            "collection": "sentinel-1-grd"
+          },
+          {
+            "label": "Radiometrically terrain corrected",
+            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+            "collection": "sentinel-1-rtc"
+          }
+        ]
+      },
+      {
+        "key": "cdse",
+        "title": "Copernicus Data Space Ecosystem",
+        "stac_endpoint": "https://stac.dataspace.copernicus.eu/v1",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+            "collection": "sentinel-1-grd"
+          },
+          {
+            "label": "Ground range detected",
+            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+            "collection": "sentinel-1-grd"
+          },
+          {
+            "label": "Single look complex",
+            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-slc",
+            "collection": "sentinel-1-slc"
+          }
+        ]
+      },
+      {
+        "key": "eopf",
+        "title": "EOPF Sentinel Zarr Samples",
+        "stac_endpoint": "https://stac.core.eopf.eodc.eu/",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-grd",
+            "collection": "sentinel-1-l1-grd"
+          },
+          {
+            "label": "Ground range detected",
+            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-grd",
+            "collection": "sentinel-1-l1-grd"
+          },
+          {
+            "label": "Single look complex",
+            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-slc",
+            "collection": "sentinel-1-l1-slc"
+          }
+        ]
+      }
+    ],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=939"
+      },
+      {
+        "label": "EarthData",
+        "url": "https://www.earthdata.nasa.gov/data/instruments/sentinel-1-c-sar"
+      }
+    ],
+    "related": [
+      {
+        "id": "CSAR_S1A",
+        "name": "C-band Synthetic Aperture Radar",
+        "platform": "Sentinel-1A",
+        "href": "/instruments/CSAR_S1A",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "CSAR_S1C",
+        "name": "C-band Synthetic Aperture Radar",
+        "platform": "Sentinel-1C",
+        "href": "/instruments/CSAR_S1C",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "CSAR_S1D",
+        "name": "C-band Synthetic Aperture Radar",
+        "platform": "Sentinel-1D",
+        "href": "/instruments/CSAR_S1D",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd"
+      },
+      {
+        "url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD"
+      },
+      {
+        "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://sentiwiki.copernicus.eu/web/s1-mission"
+      },
+      {
+        "url": "https://sentiwiki.copernicus.eu/web/s1-products"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.rse.2011.05.028"
+      },
+      {
+        "url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Mission_ends_for_Copernicus_Sentinel-1B_satellite"
+      }
+    ]
+  },
+  "CSAR_S1C": {
+    "id": "CSAR_S1C",
+    "summary": "CSAR_S1C (C-band Synthetic Aperture Radar) is an operational radar instrument operated by ESA, Copernicus on Sentinel-1C. It is associated with a satellite platform and has public data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "CSAR_S1C"
+      },
+      {
+        "label": "Name",
+        "value": "C-band Synthetic Aperture Radar"
+      },
+      {
+        "label": "Acronym",
+        "value": "C-SAR"
+      },
+      {
+        "label": "Type",
+        "value": "radar"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "Sentinel-1C"
+      },
+      {
+        "label": "Operator",
+        "value": "ESA, Copernicus"
+      },
+      {
+        "label": "Start date",
+        "value": "2024-12-05"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "public"
+      }
+    ],
+    "timeline": {
+      "name": "C-band Synthetic Aperture Radar",
+      "acronym": "C-SAR",
+      "type": "radar",
+      "status": "operational",
+      "start_date": "2024-12-05",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "0"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [],
+    "imaging": [],
+    "radar": {
+      "summary": [
+        {
+          "label": "Radar type",
+          "value": "Synthetic aperture radar (SAR)"
+        },
+        {
+          "label": "Look direction",
+          "value": "Right"
+        },
+        {
+          "label": "Antenna",
+          "value": "Phased array (12.3 x 0.821 m)"
+        },
+        {
+          "label": "Pulse repetition frequency",
+          "value": "1000-3000 Hz"
+        },
+        {
+          "label": "NESZ",
+          "value": "-22 dB"
+        },
+        {
+          "label": "Radiometric accuracy",
+          "value": "1 dB"
+        },
+        {
+          "label": "Radiometric stability",
+          "value": "0.5 dB"
+        }
+      ],
+      "frequencies": [
+        {
+          "id": "C",
+          "center_frequency": "5.405",
+          "wavelength": "5.55",
+          "band_designation": "C",
+          "bandwidth": "100",
+          "polarizations": "HH, HV, VH, VV"
+        }
+      ],
+      "modes": [
+        {
+          "id": "SM",
+          "name": "Stripmap",
+          "swath_width": "80",
+          "resolution": "5 x 5",
+          "incidence_angle": "18.3-46.8",
+          "polarizations": "HH+HV, VV+VH, HH, VV",
+          "sub_swaths": "",
+          "nesz": "",
+          "description": "One of six selectable elevation beams over a 375 km access range"
+        },
+        {
+          "id": "IW",
+          "name": "Interferometric Wide swath",
+          "swath_width": "250",
+          "resolution": "5 x 20",
+          "incidence_angle": "29.1-46",
+          "polarizations": "HH+HV, VV+VH, HH, VV",
+          "sub_swaths": "3",
+          "nesz": "",
+          "description": "TOPSAR acquisition over three sub-swaths; the default mode over land"
+        },
+        {
+          "id": "EW",
+          "name": "Extra Wide swath",
+          "swath_width": "400",
+          "resolution": "20 x 40",
+          "incidence_angle": "18.9-47",
+          "polarizations": "HH+HV, VV+VH, HH, VV",
+          "sub_swaths": "5",
+          "nesz": "",
+          "description": "TOPSAR acquisition over five sub-swaths for maritime, ice, and polar zones"
+        },
+        {
+          "id": "WV",
+          "name": "Wave",
+          "swath_width": "20",
+          "resolution": "5 x 5",
+          "incidence_angle": "21.6-25.1 / 34.8-38",
+          "polarizations": "HH, VV",
+          "sub_swaths": "",
+          "nesz": "",
+          "description": "20 km x 20 km vignettes every 100 km along the orbit, alternating between two incidence angles (WV1 and WV2)"
+        }
+      ]
+    },
+    "data_access": [
+      {
+        "key": "ee",
+        "title": "Google Earth Engine",
+        "stac_endpoint": "",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+            "collection": "COPERNICUS/S1_GRD"
+          },
+          {
+            "label": "Ground range detected",
+            "docs": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+            "collection": "COPERNICUS/S1_GRD"
+          }
+        ]
+      },
+      {
+        "key": "planetary_computer",
+        "title": "Microsoft Planetary Computer",
+        "stac_endpoint": "https://planetarycomputer.microsoft.com/api/stac/v1",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd",
+            "collection": "sentinel-1-grd"
+          },
+          {
+            "label": "Ground range detected",
+            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd",
+            "collection": "sentinel-1-grd"
+          },
+          {
+            "label": "Radiometrically terrain corrected",
+            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+            "collection": "sentinel-1-rtc"
+          }
+        ]
+      },
+      {
+        "key": "cdse",
+        "title": "Copernicus Data Space Ecosystem",
+        "stac_endpoint": "https://stac.dataspace.copernicus.eu/v1",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+            "collection": "sentinel-1-grd"
+          },
+          {
+            "label": "Ground range detected",
+            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+            "collection": "sentinel-1-grd"
+          },
+          {
+            "label": "Single look complex",
+            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-slc",
+            "collection": "sentinel-1-slc"
+          }
+        ]
+      },
+      {
+        "key": "eopf",
+        "title": "EOPF Sentinel Zarr Samples",
+        "stac_endpoint": "https://stac.core.eopf.eodc.eu/",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-grd",
+            "collection": "sentinel-1-l1-grd"
+          },
+          {
+            "label": "Ground range detected",
+            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-grd",
+            "collection": "sentinel-1-l1-grd"
+          },
+          {
+            "label": "Single look complex",
+            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-slc",
+            "collection": "sentinel-1-l1-slc"
+          }
+        ]
+      }
+    ],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=939"
+      },
+      {
+        "label": "EarthData",
+        "url": "https://www.earthdata.nasa.gov/data/instruments/sentinel-1-c-sar"
+      }
+    ],
+    "related": [
+      {
+        "id": "CSAR_S1A",
+        "name": "C-band Synthetic Aperture Radar",
+        "platform": "Sentinel-1A",
+        "href": "/instruments/CSAR_S1A",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "CSAR_S1B",
+        "name": "C-band Synthetic Aperture Radar",
+        "platform": "Sentinel-1B",
+        "href": "/instruments/CSAR_S1B",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "CSAR_S1D",
+        "name": "C-band Synthetic Aperture Radar",
+        "platform": "Sentinel-1D",
+        "href": "/instruments/CSAR_S1D",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd"
+      },
+      {
+        "url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD"
+      },
+      {
+        "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://sentiwiki.copernicus.eu/web/s1-mission"
+      },
+      {
+        "url": "https://sentiwiki.copernicus.eu/web/s1-products"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.rse.2011.05.028"
+      },
+      {
+        "url": "https://sentinels.copernicus.eu/-/sentinel-1c-user-data-opening"
+      }
+    ]
+  },
+  "CSAR_S1D": {
+    "id": "CSAR_S1D",
+    "summary": "CSAR_S1D (C-band Synthetic Aperture Radar) is an operational radar instrument operated by ESA, Copernicus on Sentinel-1D. It is associated with a satellite platform and has public data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "CSAR_S1D"
+      },
+      {
+        "label": "Name",
+        "value": "C-band Synthetic Aperture Radar"
+      },
+      {
+        "label": "Acronym",
+        "value": "C-SAR"
+      },
+      {
+        "label": "Type",
+        "value": "radar"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "Sentinel-1D"
+      },
+      {
+        "label": "Operator",
+        "value": "ESA, Copernicus"
+      },
+      {
+        "label": "Start date",
+        "value": "2025-11-04"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "public"
+      }
+    ],
+    "timeline": {
+      "name": "C-band Synthetic Aperture Radar",
+      "acronym": "C-SAR",
+      "type": "radar",
+      "status": "operational",
+      "start_date": "2025-11-04",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "0"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [],
+    "imaging": [],
+    "radar": {
+      "summary": [
+        {
+          "label": "Radar type",
+          "value": "Synthetic aperture radar (SAR)"
+        },
+        {
+          "label": "Look direction",
+          "value": "Right"
+        },
+        {
+          "label": "Antenna",
+          "value": "Phased array (12.3 x 0.821 m)"
+        },
+        {
+          "label": "Pulse repetition frequency",
+          "value": "1000-3000 Hz"
+        },
+        {
+          "label": "NESZ",
+          "value": "-22 dB"
+        },
+        {
+          "label": "Radiometric accuracy",
+          "value": "1 dB"
+        },
+        {
+          "label": "Radiometric stability",
+          "value": "0.5 dB"
+        }
+      ],
+      "frequencies": [
+        {
+          "id": "C",
+          "center_frequency": "5.405",
+          "wavelength": "5.55",
+          "band_designation": "C",
+          "bandwidth": "100",
+          "polarizations": "HH, HV, VH, VV"
+        }
+      ],
+      "modes": [
+        {
+          "id": "SM",
+          "name": "Stripmap",
+          "swath_width": "80",
+          "resolution": "5 x 5",
+          "incidence_angle": "18.3-46.8",
+          "polarizations": "HH+HV, VV+VH, HH, VV",
+          "sub_swaths": "",
+          "nesz": "",
+          "description": "One of six selectable elevation beams over a 375 km access range"
+        },
+        {
+          "id": "IW",
+          "name": "Interferometric Wide swath",
+          "swath_width": "250",
+          "resolution": "5 x 20",
+          "incidence_angle": "29.1-46",
+          "polarizations": "HH+HV, VV+VH, HH, VV",
+          "sub_swaths": "3",
+          "nesz": "",
+          "description": "TOPSAR acquisition over three sub-swaths; the default mode over land"
+        },
+        {
+          "id": "EW",
+          "name": "Extra Wide swath",
+          "swath_width": "400",
+          "resolution": "20 x 40",
+          "incidence_angle": "18.9-47",
+          "polarizations": "HH+HV, VV+VH, HH, VV",
+          "sub_swaths": "5",
+          "nesz": "",
+          "description": "TOPSAR acquisition over five sub-swaths for maritime, ice, and polar zones"
+        },
+        {
+          "id": "WV",
+          "name": "Wave",
+          "swath_width": "20",
+          "resolution": "5 x 5",
+          "incidence_angle": "21.6-25.1 / 34.8-38",
+          "polarizations": "HH, VV",
+          "sub_swaths": "",
+          "nesz": "",
+          "description": "20 km x 20 km vignettes every 100 km along the orbit, alternating between two incidence angles (WV1 and WV2)"
+        }
+      ]
+    },
+    "data_access": [
+      {
+        "key": "ee",
+        "title": "Google Earth Engine",
+        "stac_endpoint": "",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+            "collection": "COPERNICUS/S1_GRD"
+          },
+          {
+            "label": "Ground range detected",
+            "docs": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD",
+            "collection": "COPERNICUS/S1_GRD"
+          }
+        ]
+      },
+      {
+        "key": "planetary_computer",
+        "title": "Microsoft Planetary Computer",
+        "stac_endpoint": "https://planetarycomputer.microsoft.com/api/stac/v1",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd",
+            "collection": "sentinel-1-grd"
+          },
+          {
+            "label": "Ground range detected",
+            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd",
+            "collection": "sentinel-1-grd"
+          },
+          {
+            "label": "Radiometrically terrain corrected",
+            "docs": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc",
+            "collection": "sentinel-1-rtc"
+          }
+        ]
+      },
+      {
+        "key": "cdse",
+        "title": "Copernicus Data Space Ecosystem",
+        "stac_endpoint": "https://stac.dataspace.copernicus.eu/v1",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+            "collection": "sentinel-1-grd"
+          },
+          {
+            "label": "Ground range detected",
+            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd",
+            "collection": "sentinel-1-grd"
+          },
+          {
+            "label": "Single look complex",
+            "docs": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-slc",
+            "collection": "sentinel-1-slc"
+          }
+        ]
+      },
+      {
+        "key": "eopf",
+        "title": "EOPF Sentinel Zarr Samples",
+        "stac_endpoint": "https://stac.core.eopf.eodc.eu/",
+        "products": [
+          {
+            "label": "Primary",
+            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-grd",
+            "collection": "sentinel-1-l1-grd"
+          },
+          {
+            "label": "Ground range detected",
+            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-grd",
+            "collection": "sentinel-1-l1-grd"
+          },
+          {
+            "label": "Single look complex",
+            "docs": "https://stac.browser.user.eopf.eodc.eu/collections/sentinel-1-l1-slc",
+            "collection": "sentinel-1-l1-slc"
+          }
+        ]
+      }
+    ],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=939"
+      },
+      {
+        "label": "EarthData",
+        "url": "https://www.earthdata.nasa.gov/data/instruments/sentinel-1-c-sar"
+      }
+    ],
+    "related": [
+      {
+        "id": "CSAR_S1A",
+        "name": "C-band Synthetic Aperture Radar",
+        "platform": "Sentinel-1A",
+        "href": "/instruments/CSAR_S1A",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "CSAR_S1B",
+        "name": "C-band Synthetic Aperture Radar",
+        "platform": "Sentinel-1B",
+        "href": "/instruments/CSAR_S1B",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "CSAR_S1C",
+        "name": "C-band Synthetic Aperture Radar",
+        "platform": "Sentinel-1C",
+        "href": "/instruments/CSAR_S1C",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://browser.stac.dataspace.copernicus.eu/collections/sentinel-1-grd"
+      },
+      {
+        "url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD"
+      },
+      {
+        "url": "https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://sentiwiki.copernicus.eu/web/s1-mission"
+      },
+      {
+        "url": "https://sentiwiki.copernicus.eu/web/s1-products"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.rse.2011.05.028"
+      },
+      {
+        "url": "https://sentinels.copernicus.eu/-/sentinel-1d-user-data-opening-from-17-april-2026"
       }
     ]
   },
@@ -4369,6 +5590,11 @@
         "value": "60"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -4605,6 +5831,11 @@
       }
     ],
     "imaging": [],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -4828,6 +6059,11 @@
         "value": "60"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -4985,6 +6221,11 @@
         "value": "120"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -5182,6 +6423,11 @@
         "value": "60"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -5365,6 +6611,11 @@
         "value": "60"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -5558,6 +6809,11 @@
         "value": "60"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -5748,6 +7004,11 @@
         "value": "60"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -6294,6 +7555,11 @@
         "value": "2330"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -6859,6 +8125,11 @@
         "value": "2330"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -7173,6 +8444,11 @@
       }
     ],
     "imaging": [],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -7543,6 +8819,11 @@
       }
     ],
     "imaging": [],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -7909,6 +9190,11 @@
       }
     ],
     "imaging": [],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -8180,6 +9466,11 @@
       }
     ],
     "imaging": [],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -8404,6 +9695,11 @@
       }
     ],
     "imaging": [],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -8628,6 +9924,11 @@
       }
     ],
     "imaging": [],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -8852,6 +10153,11 @@
       }
     ],
     "imaging": [],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -9083,6 +10389,11 @@
       }
     ],
     "imaging": [],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -9318,6 +10629,11 @@
         "value": "60"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -9512,6 +10828,11 @@
         "value": "60"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -9896,6 +11217,11 @@
         "value": "1270"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -10363,6 +11689,11 @@
         "value": "1270"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -10689,6 +12020,11 @@
       }
     ],
     "imaging": [],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -10977,6 +12313,11 @@
       }
     ],
     "imaging": [],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -11226,6 +12567,11 @@
         "value": "47.2"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [],
     "related": [
@@ -11417,6 +12763,11 @@
         "value": "35.4"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [],
     "related": [
@@ -11608,6 +12959,11 @@
         "value": "35.4"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [],
     "related": [
@@ -11795,6 +13151,11 @@
         "value": "46"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [],
     "related": [
@@ -11997,6 +13358,11 @@
         "value": "38.3"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [],
     "related": [
@@ -12166,6 +13532,11 @@
         "value": "0.148"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [],
     "related": [
@@ -12260,6 +13631,11 @@
         "value": "0.033"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [],
     "related": [
@@ -12496,6 +13872,11 @@
         "value": "1470"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "planetary_computer",
@@ -12854,6 +14235,11 @@
         "value": "1470"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "planetary_computer",
@@ -13142,6 +14528,11 @@
         "value": "13.2"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -13281,6 +14672,11 @@
       }
     ],
     "imaging": [],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -13495,6 +14891,11 @@
       }
     ],
     "imaging": [],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -13772,6 +15173,11 @@
       }
     ],
     "imaging": [],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -14032,6 +15438,11 @@
       }
     ],
     "imaging": [],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -14256,6 +15667,11 @@
         "value": "2250"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -14452,6 +15868,11 @@
         "value": "2250"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -14667,6 +16088,11 @@
         "value": "2250"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [
       {
         "key": "ee",
@@ -14935,6 +16361,11 @@
         "value": "16.4"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -15383,6 +16814,11 @@
         "value": "13.1"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -15529,6 +16965,11 @@
         "value": "17.7"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -15745,6 +17186,11 @@
         "value": "10"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -16003,6 +17449,11 @@
         "value": "10"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -16261,6 +17712,11 @@
         "value": "10"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -16519,6 +17975,11 @@
         "value": "10"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -16777,6 +18238,11 @@
         "value": "10"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
@@ -17035,6 +18501,11 @@
         "value": "10"
       }
     ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
     "data_access": [],
     "external_catalogues": [
       {
