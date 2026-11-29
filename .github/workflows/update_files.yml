@@ -24,7 +24,7 @@ jobs:
       - name: dependencies
         run: |
           python -m pip install --upgrade pip
-          python -m pip install .
+          python -m pip install ".[test]"
 
       - name: generate catalogue
         run: |
@@ -37,6 +37,11 @@ jobs:
       - name: generate vitepress site pages
         run: |
           python src/code/vitepress.py
+
+      # Commits pushed with GITHUB_TOKEN do not trigger the tests workflow.
+      - name: tests
+        run: |
+          python -m pytest tests
 
       - name: commit changes
         run: |
