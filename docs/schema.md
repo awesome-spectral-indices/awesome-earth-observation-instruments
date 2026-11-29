@@ -6,7 +6,7 @@ The tables below summarize the properties defined by the core schema and its ext
 
 | Property | Required | Type | Description |
 | --- | --- | --- | --- |
-| **id** | **Yes** | string | Alphanumerical identifier of the instrument |
+| **id** | **Yes** | string | Identifier of the instrument (letters, digits, and underscores, starting with a letter). It must match the source file name |
 | **name** | **Yes** | string | Full name of the instrument |
 | **acronym** | **Yes** | string | Instrument acronym |
 | **type** | **Yes** | string | Instrument sensing modality category |

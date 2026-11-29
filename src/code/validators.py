@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import datetime
+import functools
 from pathlib import Path
 from typing import Any
 
@@ -42,6 +43,7 @@ def _with_resource(registry: Registry, uri: str, schema: dict[str, Any]) -> Regi
     return registry.with_resource(uri, Resource.from_contents(schema))
 
 
+@functools.lru_cache(maxsize=1)
 def _schema_registry() -> tuple[Registry, dict[str, Any], dict[str, Any]]:
     registry = Registry()
 
@@ -87,15 +89,30 @@ class ValidationError(Exception):
 
 def validate_schema(instrument: str | Path) -> dict[str, Any]:
     registry, core_schema, _ = _schema_registry()
-    validator = Draft202012Validator(core_schema, registry=registry)
+    validator = Draft202012Validator(
+        core_schema,
+        registry=registry,
+        format_checker=Draft202012Validator.FORMAT_CHECKER,
+    )
 
     instrument_path = _resolve_instrument_path(instrument)
-    data = _normalize_dates(_load_yaml(instrument_path))
+    try:
+        data = _normalize_dates(_load_yaml(instrument_path))
+    except (yaml.YAMLError, ValueError) as error:
+        raise ValidationError(f"{instrument_path.name}: invalid YAML: {error}") from error
 
     errors = sorted(validator.iter_errors(data), key=lambda e: list(e.path))
     if errors:
         messages = [f"{_format_path(e.path)}: {e.message}" for e in errors]
         raise ValidationError("Schema validation failed:\n" + "\n".join(messages))
+
+    if data["id"] != instrument_path.stem:
+        raise ValidationError(
+            f"[{data['id']}] id must match the file name ({instrument_path.name})."
+        )
+    end_date = data.get("end_date")
+    if end_date is not None and end_date < data["start_date"]:
+        raise ValidationError(f"[{data['id']}] end_date is earlier than start_date.")
     return data
 
 

@@ -579,3 +579,40 @@ def test_invalid_range_generation_parameters_are_rejected(
 ) -> None:
     with pytest.raises(ValidationError):
         _validate_range(range_data, "TEST")
+
+
+@pytest.mark.parametrize(
+    ("changes", "filename"),
+    [
+        ({"id": "BAD-ID"}, "BAD-ID.yaml"),
+        ({}, "OTHER_NAME.yaml"),
+        ({"start_date": "2020-1-5"}, "TEST_CORE.yaml"),
+        ({"end_date": "2019-12-31"}, "TEST_CORE.yaml"),
+    ],
+)
+def test_invalid_core_records_are_rejected(
+    tmp_path: Path,
+    changes: dict[str, str],
+    filename: str,
+) -> None:
+    # ids are used as file names, xeo attributes, and page URLs.
+    instrument = {
+        "id": "TEST_CORE",
+        "name": "Core Test Instrument",
+        "acronym": "TEST",
+        "type": "other",
+        "platform_type": "satellite",
+        "platform": ["Test platform"],
+        "operator": ["Test operator"],
+        "contributors": ["https://github.com/davemlz"],
+        "start_date": "2020-01-01",
+        "status": "retired",
+        "availability": "public",
+        "references": ["https://example.com"],
+        **changes,
+    }
+    instrument_path = tmp_path / filename
+    instrument_path.write_text(yaml.safe_dump(instrument), encoding="utf-8")
+
+    with pytest.raises(ValidationError):
+        validate_instrument(instrument_path)
