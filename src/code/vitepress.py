@@ -489,6 +489,7 @@ def render_instrument_details(instruments: dict[str, dict[str, Any]]) -> str:
             "spectral_summary": spectral_summary(instrument),
             "bands": band_records(instrument),
             "imaging": imaging_records(instrument),
+            "radar": radar_details(instrument),
             "data_access": data_access_records(instrument),
             "external_catalogues": external_catalogue_records(instrument),
             "related": related_instruments(instrument_id, instrument, instruments),
@@ -772,6 +773,129 @@ def imaging_records(instrument: dict[str, Any]) -> list[dict[str, str]]:
         for key, value in sorted(imaging.items())
         if text_value(value)
     ]
+
+
+SPEED_OF_LIGHT = 299_792_458.0  # m/s
+RADAR_TYPE_LABELS = {"sar": "Synthetic aperture radar (SAR)"}
+
+
+def _label(value: Any) -> str:
+    return heading_text(value) if text_value(value) else ""
+
+
+def _number_text(value: Any) -> str:
+    number = number_value(value)
+    return "" if number is None else f"{number:g}"
+
+
+def _interval_text(interval: Any, unit: str) -> str:
+    intervals = interval if isinstance(interval, list) else [interval]
+    parts = [
+        f"{_number_text(item.get('min'))}-{_number_text(item.get('max'))}"
+        for item in intervals
+        if isinstance(item, dict)
+    ]
+    return f"{' / '.join(parts)} {unit}".strip() if parts else ""
+
+
+def radar_details(instrument: dict[str, Any]) -> dict[str, list[dict[str, str]]]:
+    """Return radar extension summary facts, frequency rows, and mode rows."""
+
+    extensions = instrument.get("extensions", {})
+    radar = extensions.get("radar", {}) if isinstance(extensions, dict) else {}
+    if not isinstance(radar, dict) or not radar:
+        return {"summary": [], "frequencies": [], "modes": []}
+
+    antenna = radar.get("antenna", {})
+    antenna_size = " x ".join(
+        _number_text(antenna[key]) for key in ("length", "width") if key in antenna
+    )
+    if "diameter" in antenna:
+        antenna_size = f"{_number_text(antenna['diameter'])} diameter"
+    antenna_text = " ".join(
+        part
+        for part in (
+            _label(antenna.get("type")).replace("Phased Array", "Phased array"),
+            f"({antenna_size} m)" if antenna_size else "",
+        )
+        if part
+    )
+
+    summary = [
+        (
+            "Radar type",
+            RADAR_TYPE_LABELS.get(radar.get("radar_type"), _label(radar.get("radar_type"))),
+        ),
+        ("Look direction", _label(radar.get("look_direction"))),
+        ("Antenna", antenna_text),
+        (
+            "Pulse repetition frequency",
+            _interval_text(radar.get("pulse_repetition_frequency"), "Hz")
+            if radar.get("pulse_repetition_frequency")
+            else "",
+        ),
+        ("NESZ", f"{_number_text(radar['nesz'])} dB" if "nesz" in radar else ""),
+        (
+            "Radiometric accuracy",
+            f"{_number_text(radar['radiometric_accuracy'])} dB"
+            if "radiometric_accuracy" in radar
+            else "",
+        ),
+        (
+            "Radiometric stability",
+            f"{_number_text(radar['radiometric_stability'])} dB"
+            if "radiometric_stability" in radar
+            else "",
+        ),
+    ]
+
+    frequencies = []
+    for frequency_id, frequency in radar.get("frequencies", {}).items():
+        center = number_value(frequency.get("center_frequency"))
+        wavelength = (
+            f"{SPEED_OF_LIGHT / (center * 1e9) * 100:.2f}" if center else ""
+        )
+        frequencies.append(
+            {
+                "id": text_value(frequency_id),
+                "center_frequency": _number_text(center),
+                "wavelength": wavelength,
+                "band_designation": text_value(frequency.get("band_designation")),
+                "bandwidth": _number_text(frequency.get("bandwidth")),
+                "polarizations": ", ".join(frequency.get("polarizations", [])),
+            }
+        )
+
+    modes = []
+    for mode_id, mode in radar.get("modes", {}).items():
+        resolution = mode.get("resolution", {})
+        modes.append(
+            {
+                "id": text_value(mode_id),
+                "name": text_value(mode.get("name")),
+                "swath_width": _number_text(mode.get("swath_width")),
+                "resolution": " x ".join(
+                    _number_text(resolution[key])
+                    for key in ("range", "azimuth")
+                    if key in resolution
+                ),
+                "incidence_angle": _interval_text(mode.get("incidence_angle"), "")
+                if mode.get("incidence_angle")
+                else "",
+                "polarizations": ", ".join(
+                    "+".join(combination) for combination in mode.get("polarizations", [])
+                ),
+                "sub_swaths": _number_text(mode.get("sub_swaths")),
+                "nesz": _number_text(mode.get("nesz")),
+                "description": text_value(mode.get("description")),
+            }
+        )
+
+    return {
+        "summary": [{"label": label, "value": value} for label, value in summary if value],
+        "frequencies": frequencies,
+        "modes": modes,
+    }
 
 
 def data_access_records(instrument: dict[str, Any]) -> list[dict[str, Any]]:

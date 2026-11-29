@@ -1,0 +1,208 @@
+$schema: https://json-schema.org/draft/2020-12/schema
+$id: https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/main/schema/extensions/radar.yaml
+title: Radar Extension
+type: object
+description: Characteristics of active microwave instruments, such as synthetic aperture radars (SAR), altimeters, scatterometers, and precipitation or cloud radars
+
+$defs:
+
+  polarization:
+    type: string
+    description: Transmit and receive polarization (H horizontal, V vertical, R right-hand circular, L left-hand circular)
+    enum:
+      - HH
+      - HV
+      - VH
+      - VV
+      - RH
+      - RV
+      - LH
+      - LV
+
+  interval:
+    type: object
+    additionalProperties: false
+    required:
+      - min
+      - max
+    properties:
+      min:
+        type: number
+      max:
+        type: number
+
+required:
+  - radar_type
+  - frequencies
+
+properties:
+
+  radar_type:
+    type: string
+    description: Radar instrument category
+    enum:
+      - sar
+      - altimeter
+      - scatterometer
+      - precipitation_radar
+      - cloud_radar
+      - sounder
+      - other
+
+  look_direction:
+    type: string
+    description: Side of the ground track that is imaged
+    enum:
+      - left
+      - right
+      - both
+      - nadir
+
+  frequencies:
+    type: object
+    description: Operating frequencies keyed by identifier (e.g., C, L, S), analogous to spectral bands
+    minProperties: 1
+    additionalProperties:
+      type: object
+      additionalProperties: false
+      required:
+        - center_frequency
+      properties:
+        center_frequency:
+          type: number
+          exclusiveMinimum: 0
+          description: Center frequency (GHz)
+        bandwidth:
+          type: number
+          exclusiveMinimum: 0
+          description: Maximum transmitted (range) bandwidth (MHz)
+        band_designation:
+          type: string
+          description: Radar frequency band letter designation
+          enum:
+            - P
+            - L
+            - S
+            - C
+            - X
+            - Ku
+            - K
+            - Ka
+            - W
+        polarizations:
+          type: array
+          description: Polarization channels the instrument can acquire at this frequency
+          uniqueItems: true
+          items:
+            $ref: "#/$defs/polarization"
+
+  antenna:
+    type: object
+    description: Antenna characteristics
+    additionalProperties: false
+    properties:
+      type:
+        type: string
+        description: Antenna technology
+        enum:
+          - phased_array
+          - reflector
+          - slotted_waveguide
+          - horn
+          - other
+      length:
+        type: number
+        exclusiveMinimum: 0
+        description: Antenna length along the flight direction (m)
+      width:
+        type: number
+        exclusiveMinimum: 0
+        description: Antenna width or height (m)
+      diameter:
+        type: number
+        exclusiveMinimum: 0
+        description: Diameter of a circular reflector (m)
+
+  pulse_repetition_frequency:
+    $ref: "#/$defs/interval"
+    description: Range of the pulse repetition frequency (Hz)
+
+  nesz:
+    type: number
+    description: Noise-equivalent sigma zero (NESZ) for the instrument, typically the worst case over its modes (dB)
+
+  radiometric_accuracy:
+    type: number
+    exclusiveMinimum: 0
+    description: Absolute radiometric accuracy (dB)
+
+  radiometric_stability:
+    type: number
+    exclusiveMinimum: 0
+    description: Radiometric stability (dB)
+
+  modes:
+    type: object
+    description: Acquisition modes keyed by identifier (e.g., IW, EW)
+    additionalProperties:
+      type: object
+      additionalProperties: false
+      required:
+        - name
+      properties:
+        name:
+          type: string
+          description: Full name of the acquisition mode
+        description:
+          type: string
+          description: Description of the acquisition mode
+        frequencies:
+          type: array
+          description: Identifiers of the frequencies used by the mode (defaults to all)
+          uniqueItems: true
+          items:
+            type: string
+        polarizations:
+          type: array
+          description: Polarization combinations that can be acquired together (e.g., [[VV, VH], [VV]])
+          minItems: 1
+          items:
+            type: array
+            minItems: 1
+            uniqueItems: true
+            items:
+              $ref: "#/$defs/polarization"
+        swath_width:
+          type: number
+          exclusiveMinimum: 0
+          description: Swath width (km)
+        resolution:
+          type: object
+          description: Single-look spatial resolution (m)
+          additionalProperties: false
+          properties:
+            range:
+              type: number
+              exclusiveMinimum: 0
+              description: Resolution in the range (across-track) direction (m)
+            azimuth:
+              type: number
+              exclusiveMinimum: 0
+              description: Resolution in the azimuth (along-track) direction (m)
+        incidence_angle:
+          description: Incidence angle range across the swath (degrees), or a list of ranges for modes that alternate between separate ranges (e.g., Sentinel-1 Wave mode)
+          oneOf:
+            - $ref: "#/$defs/interval"
+            - type: array
+              minItems: 2
+              items:
+                $ref: "#/$defs/interval"
+        sub_swaths:
+          type: integer
+          minimum: 1
+          description: Number of sub-swaths
+        nesz:
+          type: number
+          description: Noise-equivalent sigma zero (NESZ) of the mode (dB)
+
+additionalProperties: false

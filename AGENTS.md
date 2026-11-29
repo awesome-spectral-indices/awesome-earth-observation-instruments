@@ -8,7 +8,7 @@ machine-readable catalogue of Earth Observation (EO) instruments.
 | Path | Purpose |
 | --- | --- |
 | `schema/core/core.yaml` | Core instrument schema |
-| `schema/extensions/*.yaml` | Spectral, imaging, data access, and cross-link extensions |
+| `schema/extensions/*.yaml` | Spectral, imaging, radar, data access, and cross-link extensions |
 | `schema/extensions/data_access_points/*.yaml` | Provider-specific data access schemas |
 | `src/instruments/*.yaml` | One source record per instrument |
 | `src/bands/*.csv` | Optional external spectral-band definitions |
@@ -54,6 +54,10 @@ It must provide:
      columns, and its band columns must match the spectral bands.
    - `spectral_response_function_source` documents the original SRF data and
      requires `spectral_response_function`.
+3. Radar extension validation, when present: the record `type` must be
+   `radar`, `band_designation` must match `center_frequency`, modes may only use
+   declared frequencies and polarizations, and interval `min` must be lower than
+   `max` (incidence angles within 0-90 degrees).
 
 ## Catalogue Generation
 

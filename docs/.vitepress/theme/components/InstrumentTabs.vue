@@ -1,5 +1,6 @@
 <script setup lang="ts">
-import { ref } from 'vue'
+import { computed, ref } from 'vue'
+import instrumentDetails from '../../data/instrument-details.json'
 
 const props = defineProps<{
   instrumentId: string
@@ -15,6 +16,21 @@ const tabs = [
   { id: 'related-instruments', label: 'Related Instruments' },
   { id: 'references', label: 'References' }
 ] as const
+
+type SectionData = {
+  bands: unknown[]
+  radar?: { summary: unknown[]; frequencies: unknown[]; modes: unknown[] }
+}
+
+const details = instrumentDetails as Record<string, SectionData>
+const hasRadar = computed(() => {
+  const radar = details[props.instrumentId]?.radar
+  return Boolean(radar && (radar.summary.length || radar.frequencies.length || radar.modes.length))
+})
+// Radar-only instruments have no spectral data, so that section is omitted.
+const showSpectral = computed(
+  () => !hasRadar.value || Boolean(details[props.instrumentId]?.bands.length)
+)
 
 const activeTab = ref<(typeof tabs)[number]['id']>('characteristics')
 const tabButtons = ref<HTMLButtonElement[]>([])
@@ -73,8 +89,15 @@ function handleKeydown(event: KeyboardEvent, index: number) {
       <h2>Quick Facts</h2>
       <InstrumentSection :instrument-id="props.instrumentId" section="quick-facts" />
 
-      <h2>Spectral Characteristics</h2>
-      <InstrumentSection :instrument-id="props.instrumentId" section="spectral-summary" />
+      <template v-if="showSpectral">
+        <h2>Spectral Characteristics</h2>
+        <InstrumentSection :instrument-id="props.instrumentId" section="spectral-summary" />
+      </template>
+
+      <template v-if="hasRadar">
+        <h2>Radar Characteristics</h2>
+        <InstrumentSection :instrument-id="props.instrumentId" section="radar" />
+      </template>
 
       <h2>Imaging</h2>
       <InstrumentSection :instrument-id="props.instrumentId" section="imaging" />

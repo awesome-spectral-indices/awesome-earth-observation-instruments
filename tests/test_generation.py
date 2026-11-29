@@ -335,3 +335,63 @@ def test_updated_changes_only_with_content(tmp_path: Path) -> None:
     output_path.write_text(json.dumps(data), encoding="utf-8")
     assert generate_catalogue(output_path=output_path)["updated"] > stale
     assert first > stale
+
+
+RADAR = {
+    "radar_type": "sar",
+    "frequencies": {
+        "C": {"center_frequency": 5.405, "band_designation": "C", "polarizations": ["VV", "VH"]}
+    },
+    "pulse_repetition_frequency": {"min": 1000, "max": 3000},
+    "modes": {
+        "IW": {
+            "name": "Interferometric Wide swath",
+            "polarizations": [["VV", "VH"], ["VV"]],
+            "incidence_angle": {"min": 29.1, "max": 46.0},
+        },
+        "WV": {
+            "name": "Wave",
+            "incidence_angle": [{"min": 21.6, "max": 25.1}, {"min": 34.8, "max": 38.0}],
+        },
+    },
+}
+
+
+def _radar(**changes) -> dict:
+    radar = json.loads(json.dumps(RADAR))
+    for path, value in changes.items():
+        target = radar
+        *parents, key = path.split(".")
+        for parent in parents:
+            target = target[parent]
+        target[key] = value
+    return {"type": "radar", "extensions": {"radar": radar}}
+
+
+def test_radar_extension_is_valid(tmp_path: Path) -> None:
+    validate_instrument(write_instrument(tmp_path, **_radar()))
+
+
+@pytest.mark.parametrize(
+    "changes",
+    [
+        pytest.param(
+            {"type": "multispectral", "extensions": {"radar": RADAR}}, id="non-radar-type"
+        ),
+        pytest.param(_radar(**{"frequencies.C.band_designation": "X"}), id="band-letter-mismatch"),
+        pytest.param(_radar(**{"modes.IW.frequencies": ["L"]}), id="unknown-mode-frequency"),
+        pytest.param(_radar(**{"modes.IW.polarizations": [["HH"]]}), id="undeclared-polarization"),
+        pytest.param(
+            _radar(**{"modes.IW.incidence_angle": {"min": 46.0, "max": 29.1}}),
+            id="incidence-min-above-max",
+        ),
+        pytest.param(
+            _radar(**{"pulse_repetition_frequency": {"min": 3000, "max": 1000}}),
+            id="prf-min-above-max",
+        ),
+        pytest.param(_radar(**{"radar_type": "lidar"}), id="unknown-radar-type"),
+    ],
+)
+def test_invalid_radar_extensions_are_rejected(tmp_path: Path, changes: dict) -> None:
+    with pytest.raises(ValidationError):
+        validate_instrument(write_instrument(tmp_path, **changes))

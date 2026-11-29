@@ -22,6 +22,33 @@ type Band = {
   search_text: string
 }
 
+type RadarFrequency = {
+  id: string
+  center_frequency: string
+  wavelength: string
+  band_designation: string
+  bandwidth: string
+  polarizations: string
+}
+
+type RadarMode = {
+  id: string
+  name: string
+  swath_width: string
+  resolution: string
+  incidence_angle: string
+  polarizations: string
+  sub_swaths: string
+  nesz: string
+  description: string
+}
+
+type RadarDetails = {
+  summary: Fact[]
+  frequencies: RadarFrequency[]
+  modes: RadarMode[]
+}
+
 type DataAccessProduct = {
   label: string
   docs: string
@@ -52,6 +79,7 @@ type InstrumentDetails = {
   spectral_summary: Fact[]
   bands: Band[]
   imaging: Fact[]
+  radar: RadarDetails
   data_access: DataAccessProvider[]
   external_catalogues: LinkRecord[]
   related: LinkRecord[]
@@ -201,6 +229,75 @@ function valueClass(prefix: string, value: string) {
           <span class="fact-label">{{ fact.label }}</span>
           <span class="fact-value">{{ fact.value }}</span>
         </div>
+      </div>
+    </div>
+
+    <div v-else-if="section === 'radar'" class="radar-section">
+      <div v-if="instrument.radar.summary.length" class="fact-grid">
+        <div
+          v-for="fact in instrument.radar.summary"
+          :key="fact.label"
+          class="fact-card"
+        >
+          <span class="fact-label">{{ fact.label }}</span>
+          <span class="fact-value">{{ fact.value }}</span>
+        </div>
+      </div>
+
+      <h3 v-if="instrument.radar.frequencies.length">Frequencies</h3>
+      <div v-if="instrument.radar.frequencies.length" class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Id</th>
+              <th>Band</th>
+              <th>Center frequency (GHz)</th>
+              <th>Wavelength (cm)</th>
+              <th>Bandwidth (MHz)</th>
+              <th>Polarizations</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr v-for="frequency in instrument.radar.frequencies" :key="frequency.id">
+              <td>{{ frequency.id }}</td>
+              <td>{{ frequency.band_designation || '-' }}</td>
+              <td>{{ frequency.center_frequency }}</td>
+              <td>{{ frequency.wavelength || '-' }}</td>
+              <td>{{ frequency.bandwidth || '-' }}</td>
+              <td>{{ frequency.polarizations || '-' }}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 v-if="instrument.radar.modes.length">Acquisition modes</h3>
+      <div v-if="instrument.radar.modes.length" class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Mode</th>
+              <th>Name</th>
+              <th>Swath (km)</th>
+              <th>Resolution, range x azimuth (m)</th>
+              <th>Incidence angle (°)</th>
+              <th>Polarizations</th>
+              <th>Sub-swaths</th>
+              <th>NESZ (dB)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr v-for="mode in instrument.radar.modes" :key="mode.id">
+              <td>{{ mode.id }}</td>
+              <td :title="mode.description">{{ mode.name }}</td>
+              <td>{{ mode.swath_width || '-' }}</td>
+              <td>{{ mode.resolution || '-' }}</td>
+              <td>{{ mode.incidence_angle || '-' }}</td>
+              <td>{{ mode.polarizations || '-' }}</td>
+              <td>{{ mode.sub_swaths || '-' }}</td>
+              <td>{{ mode.nesz || '-' }}</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </div>
 

@@ -56,6 +56,7 @@ def _schema_registry() -> tuple[Registry, dict[str, Any], dict[str, Any]]:
     extension_files = [
         "extensions/spectral.yaml",
         "extensions/imaging.yaml",
+        "extensions/radar.yaml",
         "extensions/data-access.yaml",
         "extensions/cross-links.yaml",
         "extensions/data_access_points/earth-engine.yaml",
@@ -278,9 +279,89 @@ def validate_spectral_extension(instrument_data: dict[str, Any]) -> None:
         )
 
 
+# Frequency limits (GHz) of radar band letter designations (IEEE Std 521).
+# P band follows common SAR usage, since IEEE 521 calls it UHF.
+RADAR_BAND_LIMITS = {
+    "P": (0.2, 1.0),
+    "L": (1.0, 2.0),
+    "S": (2.0, 4.0),
+    "C": (4.0, 8.0),
+    "X": (8.0, 12.0),
+    "Ku": (12.0, 18.0),
+    "K": (18.0, 27.0),
+    "Ka": (27.0, 40.0),
+    "W": (75.0, 110.0),
+}
+
+
+def _check_interval(interval: dict[str, Any], label: str, instrument_id: str) -> None:
+    if interval["min"] >= interval["max"]:
+        raise ValidationError(f"[{instrument_id}] {label}.min must be lower than max.")
+
+
+def validate_radar_extension(instrument_data: dict[str, Any]) -> None:
+    """Check radar extension rules that the JSON schema cannot express."""
+
+    instrument_id = str(instrument_data.get("id", "<unknown>"))
+    radar = instrument_data.get("extensions", {}).get("radar")
+    if not radar:
+        return
+
+    if instrument_data.get("type") != "radar":
+        raise ValidationError(
+            f"[{instrument_id}] the radar extension requires type: radar."
+        )
+
+    frequencies = radar["frequencies"]
+    for frequency_id, frequency in frequencies.items():
+        designation = frequency.get("band_designation")
+        if designation is not None:
+            low, high = RADAR_BAND_LIMITS[designation]
+            if not low <= frequency["center_frequency"] <= high:
+                raise ValidationError(
+                    f"[{instrument_id}] radar frequency {frequency_id}: "
+                    f"{frequency['center_frequency']} GHz is outside {designation} band "
+                    f"({low}-{high} GHz)."
+                )
+
+    if "pulse_repetition_frequency" in radar:
+        _check_interval(
+            radar["pulse_repetition_frequency"], "pulse_repetition_frequency", instrument_id
+        )
+
+    for mode_id, mode in radar.get("modes", {}).items():
+        label = f"radar mode {mode_id}"
+        mode_frequencies = mode.get("frequencies", list(frequencies))
+        unknown = [f for f in mode_frequencies if f not in frequencies]
+        if unknown:
+            raise ValidationError(
+                f"[{instrument_id}] {label} uses unknown frequencies: {', '.join(unknown)}."
+            )
+
+        declared = [frequencies[f].get("polarizations") for f in mode_frequencies]
+        if all(channels is not None for channels in declared):
+            available = {channel for channels in declared for channel in channels}
+            used = {channel for combo in mode.get("polarizations", []) for channel in combo}
+            if not used <= available:
+                missing = ", ".join(sorted(used - available))
+                raise ValidationError(
+                    f"[{instrument_id}] {label} uses polarizations not declared for its "
+                    f"frequencies: {missing}."
+                )
+
+        angles = mode.get("incidence_angle")
+        for interval in angles if isinstance(angles, list) else [angles] if angles else []:
+            _check_interval(interval, f"{label} incidence_angle", instrument_id)
+            if interval["min"] < 0 or interval["max"] > 90:
+                raise ValidationError(
+                    f"[{instrument_id}] {label} incidence angles must be within 0-90 degrees."
+                )
+
+
 def validate_instrument(instrument: str | Path) -> dict[str, Any]:
     data = validate_schema(instrument)
     validate_spectral_extension(data)
+    validate_radar_extension(data)
     return data
 
 

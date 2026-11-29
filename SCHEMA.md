@@ -49,6 +49,20 @@ The tables below summarize the properties defined by the core schema and its ext
 | fnumber | No | number | F-number |
 | gsd | No | number | Ground Sampling Distance (m). If GSD varies by band, define per-band values in the spectral bands data |
 
+## Radar Extension ([`schema/extensions/radar.yaml`](schema/extensions/radar.yaml))
+
+| Property | Required | Type | Description |
+| --- | --- | --- | --- |
+| **radar_type** | **Yes** | string | Radar instrument category |
+| look_direction | No | string | Side of the ground track that is imaged |
+| **frequencies** | **Yes** | object | Operating frequencies keyed by identifier (e.g., C, L, S), analogous to spectral bands |
+| antenna | No | object | Antenna characteristics |
+| pulse_repetition_frequency | No | ref: #/$defs/interval | Range of the pulse repetition frequency (Hz) |
+| nesz | No | number | Noise-equivalent sigma zero (NESZ) for the instrument, typically the worst case over its modes (dB) |
+| radiometric_accuracy | No | number | Absolute radiometric accuracy (dB) |
+| radiometric_stability | No | number | Radiometric stability (dB) |
+| modes | No | object | Acquisition modes keyed by identifier (e.g., IW, EW) |
+
 ## Data Access Extension ([`schema/extensions/data-access.yaml`](schema/extensions/data-access.yaml))
 
 | Property | Required | Type | Description |

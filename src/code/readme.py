@@ -19,6 +19,7 @@ SCHEMA_TABLES = [
     ("Core Schema", REPO_ROOT / "schema" / "core" / "core.yaml"),
     ("Spectral Extension", REPO_ROOT / "schema" / "extensions" / "spectral.yaml"),
     ("Imaging Extension", REPO_ROOT / "schema" / "extensions" / "imaging.yaml"),
+    ("Radar Extension", REPO_ROOT / "schema" / "extensions" / "radar.yaml"),
     ("Data Access Extension", REPO_ROOT / "schema" / "extensions" / "data-access.yaml"),
     ("Cross Links Extension", REPO_ROOT / "schema" / "extensions" / "cross-links.yaml"),
     (

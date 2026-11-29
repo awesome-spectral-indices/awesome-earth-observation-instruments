@@ -19,6 +19,7 @@ In practical terms, the core schema makes data exchange more reliable:
 Additionally, we added some extensions to the core schema. They add domain-specific details without changing the core model:
 - `spectral` for band and wavelength information,
 - `imaging` for optical and geometric parameters,
+- `radar` for active microwave instruments (SAR, altimeters, scatterometers): frequencies, polarizations, antenna, and acquisition modes,
 - `data_access` for data access metadata, with access points such as Google Earth Engine and Microsoft Planetary Computer.
 - `cross_links` for links to matching instrument records in external catalogues and indexes.
 
