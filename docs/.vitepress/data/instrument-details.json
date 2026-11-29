@@ -4386,7 +4386,7 @@
   },
   "ETM_L7": {
     "id": "ETM_L7",
-    "summary": "ETM_L7 (Enhanced Thematic Mapper Plus) is an operational multispectral instrument operated by NASA, USGS on Landsat 7. It is associated with a satellite platform and has public data availability.",
+    "summary": "ETM_L7 (Enhanced Thematic Mapper Plus) is a retired multispectral instrument operated by NASA, USGS on Landsat 7. It is associated with a satellite platform and has public data availability.",
     "quick_facts": [
       {
         "label": "Instrument id",
@@ -4421,8 +4421,12 @@
         "value": "1999-04-15"
       },
       {
+        "label": "End date",
+        "value": "2024-01-19"
+      },
+      {
         "label": "Status",
-        "value": "operational"
+        "value": "retired"
       },
       {
         "label": "Availability",
@@ -4433,9 +4437,9 @@
       "name": "Enhanced Thematic Mapper Plus",
       "acronym": "ETM+",
       "type": "multispectral",
-      "status": "operational",
+      "status": "retired",
       "start_date": "1999-04-15",
-      "end_date": ""
+      "end_date": "2024-01-19"
     },
     "spectral_summary": [
       {
@@ -4633,6 +4637,9 @@
       },
       {
         "url": "https://ntrs.nasa.gov/api/citations/20090027884/downloads/20090027884.pdf"
+      },
+      {
+        "url": "https://www.usgs.gov/landsat-missions/landsat-7"
       }
     ]
   },

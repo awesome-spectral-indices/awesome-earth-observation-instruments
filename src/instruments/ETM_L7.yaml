@@ -9,16 +9,19 @@ operator:
   - NASA
   - USGS
 start_date: 1999-04-15
-status: operational
+end_date: 2024-01-19
+status: retired
 availability: public
 contributors:
   - "https://github.com/davemlz"
 references:
   - "https://science.nasa.gov/mission/landsat/etm-plus/"
   - "https://ntrs.nasa.gov/api/citations/20090027884/downloads/20090027884.pdf"
+  - "https://www.usgs.gov/landsat-missions/landsat-7"
 notes: >-
   The thermal band's NE(Δ)T value is specified for the high-gain acquisition
-  at 280 K. The corresponding low-gain NE(Δ)T is 0.28 K.
+  at 280 K. The corresponding low-gain NE(Δ)T is 0.28 K. Landsat 7 acquired
+  science data until 2024-01-19 and was decommissioned on 2025-06-04.
 
 data_links:
   - "https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/landsat-7/data-access-tools"

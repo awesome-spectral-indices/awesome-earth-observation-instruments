@@ -224,14 +224,15 @@
       "USGS"
     ],
     "start_date": "1999-04-15",
-    "status": "operational",
+    "status": "retired",
     "availability": "public",
     "contributors": [
       "https://github.com/davemlz"
     ],
     "references": [
       "https://science.nasa.gov/mission/landsat/etm-plus/",
-      "https://ntrs.nasa.gov/api/citations/20090027884/downloads/20090027884.pdf"
+      "https://ntrs.nasa.gov/api/citations/20090027884/downloads/20090027884.pdf",
+      "https://www.usgs.gov/landsat-missions/landsat-7"
     ],
     "has_bands": true,
     "has_srf": true,
@@ -245,7 +246,7 @@
       "idb"
     ],
     "href": "/instruments/ETM_L7",
-    "search_text": "etm_l7 enhanced thematic mapper plus etm+ landsat 7 satellite multispectral nasa usgs 1999-04-15 operational public https://github.com/davemlz https://science.nasa.gov/mission/landsat/etm-plus/ https://ntrs.nasa.gov/api/citations/20090027884/downloads/20090027884.pdf"
+    "search_text": "etm_l7 enhanced thematic mapper plus etm+ landsat 7 satellite multispectral nasa usgs 1999-04-15 retired public https://github.com/davemlz https://science.nasa.gov/mission/landsat/etm-plus/ https://ntrs.nasa.gov/api/citations/20090027884/downloads/20090027884.pdf https://www.usgs.gov/landsat-missions/landsat-7"
   },
   {
     "id": "HRG_SPOT5",

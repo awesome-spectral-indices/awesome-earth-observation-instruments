@@ -24,7 +24,7 @@ hero:
 <InstrumentSection instrument-id="ETM_L7" section="summary" />
 
 > [!NOTE]
-> The thermal band's NE(Δ)T value is specified for the high-gain acquisition at 280 K. The corresponding low-gain NE(Δ)T is 0.28 K.
+> The thermal band's NE(Δ)T value is specified for the high-gain acquisition at 280 K. The corresponding low-gain NE(Δ)T is 0.28 K. Landsat 7 acquired science data until 2024-01-19 and was decommissioned on 2025-06-04.
 
 <InstrumentTabs instrument-id="ETM_L7" />
 
