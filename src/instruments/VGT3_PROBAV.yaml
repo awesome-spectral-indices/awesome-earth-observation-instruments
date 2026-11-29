@@ -1,6 +1,7 @@
 id: VGT3_PROBAV
 name: Vegetation
 acronym: VGT-3
+family: VGT
 type: multispectral
 platform_type: satellite
 platform:

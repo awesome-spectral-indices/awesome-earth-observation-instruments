@@ -172,6 +172,13 @@
         "platform": "UAV",
         "href": "/instruments/ALTUMAL06_gte_MICASENSE",
         "reason": "same instrument family"
+      },
+      {
+        "id": "ALTUMPT_MICASENSE",
+        "name": "Altum-PT",
+        "platform": "UAV",
+        "href": "/instruments/ALTUMPT_MICASENSE",
+        "reason": "same instrument family"
       }
     ],
     "data_links": [],
@@ -359,6 +366,13 @@
         "name": "Altum AL06 (or greater) Series",
         "platform": "UAV",
         "href": "/instruments/ALTUMAL06_gte_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "ALTUMPT_MICASENSE",
+        "name": "Altum-PT",
+        "platform": "UAV",
+        "href": "/instruments/ALTUMPT_MICASENSE",
         "reason": "same instrument family"
       }
     ],
@@ -548,6 +562,13 @@
         "platform": "UAV",
         "href": "/instruments/ALTUMAL05_MICASENSE",
         "reason": "same instrument family"
+      },
+      {
+        "id": "ALTUMPT_MICASENSE",
+        "name": "Altum-PT",
+        "platform": "UAV",
+        "href": "/instruments/ALTUMPT_MICASENSE",
+        "reason": "same instrument family"
       }
     ],
     "data_links": [],
@@ -733,7 +754,29 @@
     ],
     "data_access": [],
     "external_catalogues": [],
-    "related": [],
+    "related": [
+      {
+        "id": "ALTUMAL04_lte_MICASENSE",
+        "name": "Altum AL04 (or lower) Series",
+        "platform": "UAV",
+        "href": "/instruments/ALTUMAL04_lte_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "ALTUMAL05_MICASENSE",
+        "name": "Altum AL05 Series",
+        "platform": "UAV",
+        "href": "/instruments/ALTUMAL05_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "ALTUMAL06_gte_MICASENSE",
+        "name": "Altum AL06 (or greater) Series",
+        "platform": "UAV",
+        "href": "/instruments/ALTUMAL06_gte_MICASENSE",
+        "reason": "same instrument family"
+      }
+    ],
     "data_links": [],
     "references": [
       {
@@ -10721,6 +10764,13 @@
     ],
     "related": [
       {
+        "id": "OLI_L8",
+        "name": "Operational Land Imager",
+        "platform": "Landsat 8",
+        "href": "/instruments/OLI_L8",
+        "reason": "same instrument family"
+      },
+      {
         "id": "TIRS2_L9",
         "name": "Thermal Infrared Sensor 2",
         "platform": "Landsat 9",
@@ -11006,6 +11056,13 @@
     ],
     "related": [
       {
+        "id": "OLI2_L9",
+        "name": "Operational Land Imager 2",
+        "platform": "Landsat 9",
+        "href": "/instruments/OLI2_L9",
+        "reason": "same instrument family"
+      },
+      {
         "id": "TIRS_L8",
         "name": "Thermal Infrared Sensor",
         "platform": "Landsat 8",
@@ -11171,7 +11228,36 @@
     ],
     "data_access": [],
     "external_catalogues": [],
-    "related": [],
+    "related": [
+      {
+        "id": "REDEDGEMX_RX01_MICASENSE",
+        "name": "RedEdge-MX RX01 Series",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGEMX_RX01_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "REDEDGEMX_RX02_gte_MICASENSE",
+        "name": "RedEdge-MX RX02 (or greater) Series",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGEMX_RX02_gte_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "REDEDGEM_MICASENSE",
+        "name": "RedEdge-M",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGEM_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "REDEDGEP_MICASENSE",
+        "name": "RedEdge-P",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGEP_MICASENSE",
+        "reason": "same instrument family"
+      }
+    ],
     "data_links": [],
     "references": [
       {
@@ -11335,10 +11421,31 @@
     "external_catalogues": [],
     "related": [
       {
+        "id": "REDEDGE3_MICASENSE",
+        "name": "RedEdge-3",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGE3_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
         "id": "REDEDGEMX_RX02_gte_MICASENSE",
         "name": "RedEdge-MX RX02 (or greater) Series",
         "platform": "UAV",
         "href": "/instruments/REDEDGEMX_RX02_gte_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "REDEDGEM_MICASENSE",
+        "name": "RedEdge-M",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGEM_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "REDEDGEP_MICASENSE",
+        "name": "RedEdge-P",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGEP_MICASENSE",
         "reason": "same instrument family"
       }
     ],
@@ -11505,10 +11612,31 @@
     "external_catalogues": [],
     "related": [
       {
+        "id": "REDEDGE3_MICASENSE",
+        "name": "RedEdge-3",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGE3_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
         "id": "REDEDGEMX_RX01_MICASENSE",
         "name": "RedEdge-MX RX01 Series",
         "platform": "UAV",
         "href": "/instruments/REDEDGEMX_RX01_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "REDEDGEM_MICASENSE",
+        "name": "RedEdge-M",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGEM_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "REDEDGEP_MICASENSE",
+        "name": "RedEdge-P",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGEP_MICASENSE",
         "reason": "same instrument family"
       }
     ],
@@ -11669,7 +11797,36 @@
     ],
     "data_access": [],
     "external_catalogues": [],
-    "related": [],
+    "related": [
+      {
+        "id": "REDEDGE3_MICASENSE",
+        "name": "RedEdge-3",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGE3_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "REDEDGEMX_RX01_MICASENSE",
+        "name": "RedEdge-MX RX01 Series",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGEMX_RX01_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "REDEDGEMX_RX02_gte_MICASENSE",
+        "name": "RedEdge-MX RX02 (or greater) Series",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGEMX_RX02_gte_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "REDEDGEP_MICASENSE",
+        "name": "RedEdge-P",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGEP_MICASENSE",
+        "reason": "same instrument family"
+      }
+    ],
     "data_links": [],
     "references": [
       {
@@ -11842,7 +11999,36 @@
     ],
     "data_access": [],
     "external_catalogues": [],
-    "related": [],
+    "related": [
+      {
+        "id": "REDEDGE3_MICASENSE",
+        "name": "RedEdge-3",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGE3_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "REDEDGEMX_RX01_MICASENSE",
+        "name": "RedEdge-MX RX01 Series",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGEMX_RX01_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "REDEDGEMX_RX02_gte_MICASENSE",
+        "name": "RedEdge-MX RX02 (or greater) Series",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGEMX_RX02_gte_MICASENSE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "REDEDGEM_MICASENSE",
+        "name": "RedEdge-M",
+        "platform": "UAV",
+        "href": "/instruments/REDEDGEM_MICASENSE",
+        "reason": "same instrument family"
+      }
+    ],
     "data_links": [],
     "references": [
       {
@@ -13170,6 +13356,13 @@
     ],
     "related": [
       {
+        "id": "TIRS_L8",
+        "name": "Thermal Infrared Sensor",
+        "platform": "Landsat 8",
+        "href": "/instruments/TIRS_L8",
+        "reason": "same instrument family"
+      },
+      {
         "id": "OLI2_L9",
         "name": "Operational Land Imager 2",
         "platform": "Landsat 9",
@@ -13380,6 +13573,13 @@
       }
     ],
     "related": [
+      {
+        "id": "TIRS2_L9",
+        "name": "Thermal Infrared Sensor 2",
+        "platform": "Landsat 9",
+        "href": "/instruments/TIRS2_L9",
+        "reason": "same instrument family"
+      },
       {
         "id": "OLI_L8",
         "name": "Operational Land Imager",

@@ -1,6 +1,7 @@
 id: REDEDGEMX_RX02_gte_MICASENSE
 name: RedEdge-MX RX02 (or greater) Series
 acronym: RedEdge-MX
+family: RedEdge
 type: multispectral
 platform_type: uav
 platform:

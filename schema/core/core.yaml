@@ -32,6 +32,10 @@ properties:
     type: string
     description: Instrument acronym
 
+  family:
+    type: string
+    description: Family shared by successive or closely related versions of an instrument (e.g., OLI for OLI and OLI-2). Defaults to the acronym
+
   type:
     type: string
     description: Instrument sensing modality category

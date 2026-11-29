@@ -1,6 +1,7 @@
 id: REDEDGEP_MICASENSE
 name: RedEdge-P
 acronym: RedEdge-P
+family: RedEdge
 type: multispectral
 platform_type: uav
 platform:

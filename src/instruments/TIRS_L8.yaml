@@ -1,6 +1,7 @@
 id: TIRS_L8
 name: Thermal Infrared Sensor
 acronym: TIRS
+family: TIRS
 type: multispectral
 platform_type: satellite
 platform:

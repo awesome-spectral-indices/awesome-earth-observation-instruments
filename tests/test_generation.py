@@ -302,3 +302,18 @@ def test_srf_wavelengths_must_be_unique_and_increasing(
     else:
         with pytest.raises(ValidationError):
             validate_instrument(path)
+
+
+def test_family_defaults_to_acronym_and_groups_members(catalogue: dict) -> None:
+    instruments = catalogue["instruments"]
+
+    # Explicit family groups versions with different acronyms.
+    assert instruments["OLI_L8"]["family"] == instruments["OLI2_L9"]["family"] == "OLI"
+    assert "OLI2_L9" in instruments["OLI_L8"]["family_members"]
+    # Without an explicit family, the acronym is used.
+    assert instruments["MSI_S2A"]["family"] == "MSI"
+    for instrument_id, instrument in instruments.items():
+        assert instrument_id not in instrument["family_members"]
+        assert set(instrument["family_members"]).isdisjoint(
+            instrument["platform_companions"]
+        )

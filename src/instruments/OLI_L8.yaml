@@ -1,6 +1,7 @@
 id: OLI_L8
 name: Operational Land Imager
 acronym: OLI
+family: OLI
 type: multispectral
 platform_type: satellite
 platform:

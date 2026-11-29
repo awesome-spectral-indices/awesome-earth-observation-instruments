@@ -27,6 +27,8 @@ Each instrument should include:
 
 - Stable instrument `id`.
 - Full `name` and `acronym`.
+- Optional `family` when successive versions use different acronyms (e.g.,
+  `family: OLI` for both OLI and OLI2). It defaults to the acronym.
 - Instrument `type` and `platform_type`.
 - Platform, operator, lifecycle status, and availability.
 - References and data links.

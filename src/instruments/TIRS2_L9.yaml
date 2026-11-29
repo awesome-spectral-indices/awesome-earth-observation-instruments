@@ -1,6 +1,7 @@
 id: TIRS2_L9
 name: Thermal Infrared Sensor 2
 acronym: TIRS2
+family: TIRS
 type: multispectral
 platform_type: satellite
 platform:

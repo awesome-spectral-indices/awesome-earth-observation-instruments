@@ -9,6 +9,7 @@ The tables below summarize the properties defined by the core schema and its ext
 | **id** | **Yes** | string | Identifier of the instrument (letters, digits, and underscores, starting with a letter). It must match the source file name |
 | **name** | **Yes** | string | Full name of the instrument |
 | **acronym** | **Yes** | string | Instrument acronym |
+| family | No | string | Family shared by successive or closely related versions of an instrument (e.g., OLI for OLI and OLI-2). Defaults to the acronym |
 | **type** | **Yes** | string | Instrument sensing modality category |
 | **platform_type** | **Yes** | string | Platform class carrying the instrument |
 | **platform** | **Yes** | array | Satellite name, UAV model, aircraft, or terrestrial platform |

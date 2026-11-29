@@ -76,9 +76,11 @@
                     "gsd": 0.052
                 }
             },
-            "family": [
+            "family": "Altum",
+            "family_members": [
                 "ALTUMAL05_MICASENSE",
-                "ALTUMAL06_gte_MICASENSE"
+                "ALTUMAL06_gte_MICASENSE",
+                "ALTUMPT_MICASENSE"
             ],
             "platform_companions": []
         },
@@ -155,9 +157,11 @@
                     "gsd": 0.052
                 }
             },
-            "family": [
+            "family": "Altum",
+            "family_members": [
                 "ALTUMAL04_lte_MICASENSE",
-                "ALTUMAL06_gte_MICASENSE"
+                "ALTUMAL06_gte_MICASENSE",
+                "ALTUMPT_MICASENSE"
             ],
             "platform_companions": []
         },
@@ -234,9 +238,11 @@
                     "gsd": 0.0528
                 }
             },
-            "family": [
+            "family": "Altum",
+            "family_members": [
                 "ALTUMAL04_lte_MICASENSE",
-                "ALTUMAL05_MICASENSE"
+                "ALTUMAL05_MICASENSE",
+                "ALTUMPT_MICASENSE"
             ],
             "platform_companions": []
         },
@@ -244,6 +250,7 @@
             "id": "ALTUMPT_MICASENSE",
             "name": "Altum-PT",
             "acronym": "Altum-PT",
+            "family": "Altum",
             "type": "multispectral",
             "platform_type": "uav",
             "platform": [
@@ -324,7 +331,11 @@
                     "focal_length": 8
                 }
             },
-            "family": [],
+            "family_members": [
+                "ALTUMAL04_lte_MICASENSE",
+                "ALTUMAL05_MICASENSE",
+                "ALTUMAL06_gte_MICASENSE"
+            ],
             "platform_companions": []
         },
         "ASTER": {
@@ -508,7 +519,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/aster"
                 }
             },
-            "family": [],
+            "family": "ASTER",
+            "family_members": [],
             "platform_companions": [
                 "MODIS_TERRA"
             ]
@@ -1721,7 +1733,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/emit-imaging-spectrometer"
                 }
             },
-            "family": [],
+            "family": "EMIT",
+            "family_members": [],
             "platform_companions": []
         },
         "ETM_L7": {
@@ -1860,7 +1873,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/etm"
                 }
             },
-            "family": [],
+            "family": "ETM+",
+            "family_members": [],
             "platform_companions": []
         },
         "HRG_SPOT5": {
@@ -1944,7 +1958,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=183"
                 }
             },
-            "family": [],
+            "family": "HRG",
+            "family_members": [],
             "platform_companions": [
                 "HRS_SPOT5",
                 "VGT2_SPOT5"
@@ -2002,7 +2017,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=759"
                 }
             },
-            "family": [],
+            "family": "HRS",
+            "family_members": [],
             "platform_companions": [
                 "HRG_SPOT5",
                 "VGT2_SPOT5"
@@ -2089,7 +2105,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=26"
                 }
             },
-            "family": [],
+            "family": "HRVIR",
+            "family_members": [],
             "platform_companions": [
                 "VGT1_SPOT4"
             ]
@@ -2169,7 +2186,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=19"
                 }
             },
-            "family": [
+            "family": "HRV",
+            "family_members": [
                 "HRV_SPOT2",
                 "HRV_SPOT3"
             ],
@@ -2249,7 +2267,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=19"
                 }
             },
-            "family": [
+            "family": "HRV",
+            "family_members": [
                 "HRV_SPOT1",
                 "HRV_SPOT3"
             ],
@@ -2329,7 +2348,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=19"
                 }
             },
-            "family": [
+            "family": "HRV",
+            "family_members": [
                 "HRV_SPOT1",
                 "HRV_SPOT2"
             ],
@@ -2681,7 +2701,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/modis"
                 }
             },
-            "family": [
+            "family": "MODIS",
+            "family_members": [
                 "MODIS_TERRA"
             ],
             "platform_companions": []
@@ -3032,7 +3053,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/modis"
                 }
             },
-            "family": [
+            "family": "MODIS",
+            "family_members": [
                 "MODIS_AQUA"
             ],
             "platform_companions": [
@@ -3249,7 +3271,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/sentinel-2-msi"
                 }
             },
-            "family": [
+            "family": "MSI",
+            "family_members": [
                 "MSI_S2B",
                 "MSI_S2C"
             ],
@@ -3464,7 +3487,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/sentinel-2-msi"
                 }
             },
-            "family": [
+            "family": "MSI",
+            "family_members": [
                 "MSI_S2A",
                 "MSI_S2C"
             ],
@@ -3679,7 +3703,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/sentinel-2-msi"
                 }
             },
-            "family": [
+            "family": "MSI",
+            "family_members": [
                 "MSI_S2A",
                 "MSI_S2B"
             ],
@@ -3775,7 +3800,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/mss"
                 }
             },
-            "family": [
+            "family": "MSS",
+            "family_members": [
                 "MSS_L2",
                 "MSS_L3",
                 "MSS_L4",
@@ -3874,7 +3900,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/mss"
                 }
             },
-            "family": [
+            "family": "MSS",
+            "family_members": [
                 "MSS_L1",
                 "MSS_L3",
                 "MSS_L4",
@@ -3972,7 +3999,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/mss"
                 }
             },
-            "family": [
+            "family": "MSS",
+            "family_members": [
                 "MSS_L1",
                 "MSS_L2",
                 "MSS_L4",
@@ -4071,7 +4099,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/mss"
                 }
             },
-            "family": [
+            "family": "MSS",
+            "family_members": [
                 "MSS_L1",
                 "MSS_L2",
                 "MSS_L3",
@@ -4172,7 +4201,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/mss"
                 }
             },
-            "family": [
+            "family": "MSS",
+            "family_members": [
                 "MSS_L1",
                 "MSS_L2",
                 "MSS_L3",
@@ -4262,7 +4292,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1765"
                 }
             },
-            "family": [
+            "family": "NAOMI",
+            "family_members": [
                 "NAOMI_SPOT7"
             ],
             "platform_companions": []
@@ -4350,7 +4381,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1765"
                 }
             },
-            "family": [
+            "family": "NAOMI",
+            "family_members": [
                 "NAOMI_SPOT6"
             ],
             "platform_companions": []
@@ -4630,7 +4662,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/olci"
                 }
             },
-            "family": [
+            "family": "OLCI",
+            "family_members": [
                 "OLCI_S3B"
             ],
             "platform_companions": [
@@ -4912,7 +4945,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/olci"
                 }
             },
-            "family": [
+            "family": "OLCI",
+            "family_members": [
                 "OLCI_S3A"
             ],
             "platform_companions": [
@@ -4923,6 +4957,7 @@
             "id": "OLI2_L9",
             "name": "Operational Land Imager 2",
             "acronym": "OLI2",
+            "family": "OLI",
             "type": "multispectral",
             "platform_type": "satellite",
             "platform": [
@@ -5068,7 +5103,9 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/oli"
                 }
             },
-            "family": [],
+            "family_members": [
+                "OLI_L8"
+            ],
             "platform_companions": [
                 "TIRS2_L9"
             ]
@@ -5077,6 +5114,7 @@
             "id": "OLI_L8",
             "name": "Operational Land Imager",
             "acronym": "OLI",
+            "family": "OLI",
             "type": "multispectral",
             "platform_type": "satellite",
             "platform": [
@@ -5223,7 +5261,9 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/oli"
                 }
             },
-            "family": [],
+            "family_members": [
+                "OLI2_L9"
+            ],
             "platform_companions": [
                 "TIRS_L8"
             ]
@@ -5232,6 +5272,7 @@
             "id": "REDEDGE3_MICASENSE",
             "name": "RedEdge-3",
             "acronym": "RedEdge-3",
+            "family": "RedEdge",
             "type": "multispectral",
             "platform_type": "uav",
             "platform": [
@@ -5293,13 +5334,19 @@
                     "gsd": 0.082
                 }
             },
-            "family": [],
+            "family_members": [
+                "REDEDGEMX_RX01_MICASENSE",
+                "REDEDGEMX_RX02_gte_MICASENSE",
+                "REDEDGEM_MICASENSE",
+                "REDEDGEP_MICASENSE"
+            ],
             "platform_companions": []
         },
         "REDEDGEMX_RX01_MICASENSE": {
             "id": "REDEDGEMX_RX01_MICASENSE",
             "name": "RedEdge-MX RX01 Series",
             "acronym": "RedEdge-MX",
+            "family": "RedEdge",
             "type": "multispectral",
             "platform_type": "uav",
             "platform": [
@@ -5362,8 +5409,11 @@
                     "gsd": 0.08
                 }
             },
-            "family": [
-                "REDEDGEMX_RX02_gte_MICASENSE"
+            "family_members": [
+                "REDEDGE3_MICASENSE",
+                "REDEDGEMX_RX02_gte_MICASENSE",
+                "REDEDGEM_MICASENSE",
+                "REDEDGEP_MICASENSE"
             ],
             "platform_companions": []
         },
@@ -5371,6 +5421,7 @@
             "id": "REDEDGEMX_RX02_gte_MICASENSE",
             "name": "RedEdge-MX RX02 (or greater) Series",
             "acronym": "RedEdge-MX",
+            "family": "RedEdge",
             "type": "multispectral",
             "platform_type": "uav",
             "platform": [
@@ -5433,8 +5484,11 @@
                     "gsd": 0.08
                 }
             },
-            "family": [
-                "REDEDGEMX_RX01_MICASENSE"
+            "family_members": [
+                "REDEDGE3_MICASENSE",
+                "REDEDGEMX_RX01_MICASENSE",
+                "REDEDGEM_MICASENSE",
+                "REDEDGEP_MICASENSE"
             ],
             "platform_companions": []
         },
@@ -5442,6 +5496,7 @@
             "id": "REDEDGEM_MICASENSE",
             "name": "RedEdge-M",
             "acronym": "RedEdge-M",
+            "family": "RedEdge",
             "type": "multispectral",
             "platform_type": "uav",
             "platform": [
@@ -5503,13 +5558,19 @@
                     "gsd": 0.082
                 }
             },
-            "family": [],
+            "family_members": [
+                "REDEDGE3_MICASENSE",
+                "REDEDGEMX_RX01_MICASENSE",
+                "REDEDGEMX_RX02_gte_MICASENSE",
+                "REDEDGEP_MICASENSE"
+            ],
             "platform_companions": []
         },
         "REDEDGEP_MICASENSE": {
             "id": "REDEDGEP_MICASENSE",
             "name": "RedEdge-P",
             "acronym": "RedEdge-P",
+            "family": "RedEdge",
             "type": "multispectral",
             "platform_type": "uav",
             "platform": [
@@ -5582,7 +5643,12 @@
                     "focal_length": 5.5
                 }
             },
-            "family": [],
+            "family_members": [
+                "REDEDGE3_MICASENSE",
+                "REDEDGEMX_RX01_MICASENSE",
+                "REDEDGEMX_RX02_gte_MICASENSE",
+                "REDEDGEM_MICASENSE"
+            ],
             "platform_companions": []
         },
         "SEQUOIA_MULTISPECTRAL_PARROT": {
@@ -5646,7 +5712,8 @@
                     "gsd": 0.148
                 }
             },
-            "family": [
+            "family": "Sequoia",
+            "family_members": [
                 "SEQUOIA_RGB_PARROT"
             ],
             "platform_companions": []
@@ -5680,7 +5747,8 @@
                     "gsd": 0.033
                 }
             },
-            "family": [
+            "family": "Sequoia",
+            "family_members": [
                 "SEQUOIA_MULTISPECTRAL_PARROT"
             ],
             "platform_companions": []
@@ -5882,7 +5950,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/slstr"
                 }
             },
-            "family": [
+            "family": "SLSTR",
+            "family_members": [
                 "SLSTR_S3B"
             ],
             "platform_companions": [
@@ -6086,7 +6155,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/slstr"
                 }
             },
-            "family": [
+            "family": "SLSTR",
+            "family_members": [
                 "SLSTR_S3A"
             ],
             "platform_companions": [
@@ -6170,13 +6240,15 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1976"
                 }
             },
-            "family": [],
+            "family": "SpaceView-110",
+            "family_members": [],
             "platform_companions": []
         },
         "TIRS2_L9": {
             "id": "TIRS2_L9",
             "name": "Thermal Infrared Sensor 2",
             "acronym": "TIRS2",
+            "family": "TIRS",
             "type": "multispectral",
             "platform_type": "satellite",
             "platform": [
@@ -6275,7 +6347,9 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/tirs-2"
                 }
             },
-            "family": [],
+            "family_members": [
+                "TIRS_L8"
+            ],
             "platform_companions": [
                 "OLI2_L9"
             ]
@@ -6284,6 +6358,7 @@
             "id": "TIRS_L8",
             "name": "Thermal Infrared Sensor",
             "acronym": "TIRS",
+            "family": "TIRS",
             "type": "multispectral",
             "platform_type": "satellite",
             "platform": [
@@ -6383,7 +6458,9 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/tirs"
                 }
             },
-            "family": [],
+            "family_members": [
+                "TIRS2_L9"
+            ],
             "platform_companions": [
                 "OLI_L8"
             ]
@@ -6515,7 +6592,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/thematic-mapper"
                 }
             },
-            "family": [
+            "family": "TM",
+            "family_members": [
                 "TM_L5"
             ],
             "platform_companions": [
@@ -6649,7 +6727,8 @@
                     "earthdata": "https://www.earthdata.nasa.gov/data/instruments/thematic-mapper"
                 }
             },
-            "family": [
+            "family": "TM",
+            "family_members": [
                 "TM_L4"
             ],
             "platform_companions": [
@@ -6660,6 +6739,7 @@
             "id": "VGT1_SPOT4",
             "name": "Vegetation",
             "acronym": "VGT-1",
+            "family": "VGT",
             "type": "multispectral",
             "platform_type": "satellite",
             "platform": [
@@ -6730,7 +6810,7 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=404"
                 }
             },
-            "family": [
+            "family_members": [
                 "VGT2_SPOT5",
                 "VGT3_PROBAV"
             ],
@@ -6742,6 +6822,7 @@
             "id": "VGT2_SPOT5",
             "name": "Vegetation",
             "acronym": "VGT-2",
+            "family": "VGT",
             "type": "multispectral",
             "platform_type": "satellite",
             "platform": [
@@ -6812,7 +6893,7 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=404"
                 }
             },
-            "family": [
+            "family_members": [
                 "VGT1_SPOT4",
                 "VGT3_PROBAV"
             ],
@@ -6825,6 +6906,7 @@
             "id": "VGT3_PROBAV",
             "name": "Vegetation",
             "acronym": "VGT-3",
+            "family": "VGT",
             "type": "multispectral",
             "platform_type": "satellite",
             "platform": [
@@ -6919,7 +7001,7 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1664"
                 }
             },
-            "family": [
+            "family_members": [
                 "VGT1_SPOT4",
                 "VGT2_SPOT5"
             ],
@@ -7031,7 +7113,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1766"
                 }
             },
-            "family": [
+            "family": "WV110",
+            "family_members": [
                 "WV110_WV3"
             ],
             "platform_companions": []
@@ -7267,7 +7350,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1977"
                 }
             },
-            "family": [
+            "family": "WV110",
+            "family_members": [
                 "WV110_WV2"
             ],
             "platform_companions": []
@@ -7321,7 +7405,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1969"
                 }
             },
-            "family": [],
+            "family": "WV60",
+            "family_members": [],
             "platform_companions": []
         },
         "WVL1": {
@@ -7431,7 +7516,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
                 }
             },
-            "family": [
+            "family": "WVL",
+            "family_members": [
                 "WVL2",
                 "WVL3",
                 "WVL4",
@@ -7547,7 +7633,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
                 }
             },
-            "family": [
+            "family": "WVL",
+            "family_members": [
                 "WVL1",
                 "WVL3",
                 "WVL4",
@@ -7663,7 +7750,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
                 }
             },
-            "family": [
+            "family": "WVL",
+            "family_members": [
                 "WVL1",
                 "WVL2",
                 "WVL4",
@@ -7779,7 +7867,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
                 }
             },
-            "family": [
+            "family": "WVL",
+            "family_members": [
                 "WVL1",
                 "WVL2",
                 "WVL3",
@@ -7895,7 +7984,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
                 }
             },
-            "family": [
+            "family": "WVL",
+            "family_members": [
                 "WVL1",
                 "WVL2",
                 "WVL3",
@@ -8011,7 +8101,8 @@
                     "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1984"
                 }
             },
-            "family": [
+            "family": "WVL",
+            "family_members": [
                 "WVL1",
                 "WVL2",
                 "WVL3",

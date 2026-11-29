@@ -1,6 +1,7 @@
 id: VGT2_SPOT5
 name: Vegetation
 acronym: VGT-2
+family: VGT
 type: multispectral
 platform_type: satellite
 platform:

@@ -1,6 +1,7 @@
 id: REDEDGE3_MICASENSE
 name: RedEdge-3
 acronym: RedEdge-3
+family: RedEdge
 type: multispectral
 platform_type: uav
 platform:

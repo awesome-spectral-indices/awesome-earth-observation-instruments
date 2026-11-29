@@ -850,7 +850,7 @@ def related_instruments(
     seen = set()
 
     relationship_groups = [
-        ("family", "same instrument family"),
+        ("family_members", "same instrument family"),
         ("platform_companions", "same platform"),
     ]
 

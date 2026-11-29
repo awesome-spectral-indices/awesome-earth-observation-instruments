@@ -1,6 +1,7 @@
 id: VGT1_SPOT4
 name: Vegetation
 acronym: VGT-1
+family: VGT
 type: multispectral
 platform_type: satellite
 platform:

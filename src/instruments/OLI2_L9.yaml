@@ -1,6 +1,7 @@
 id: OLI2_L9
 name: Operational Land Imager 2
 acronym: OLI2
+family: OLI
 type: multispectral
 platform_type: satellite
 platform:

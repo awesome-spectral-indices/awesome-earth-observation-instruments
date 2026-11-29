@@ -88,10 +88,12 @@ Transformation rules:
   either `total_bands` or `sampling`. Use the optional
   range `bandwidth` for every band; otherwise derive it from the generation
   interval.
-- Add generated relationship fields to each catalogue instrument:
-  `family` contains instruments with the same name or acronym, and
+- Set `family` to the source value, or to the acronym when it is absent, and
+  add generated relationship fields to each catalogue instrument:
+  `family_members` contains the other instruments with the same `family`, and
   `platform_companions` contains instruments on the same platform excluding
-  family matches.
+  family members. Platforms named after the platform type (e.g., "UAV") do
+  not make instruments companions.
 - Serialize the catalogue as valid JSON with four-space indentation.
 
 ## Documentation Generation

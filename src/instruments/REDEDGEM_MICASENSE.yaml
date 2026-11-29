@@ -1,6 +1,7 @@
 id: REDEDGEM_MICASENSE
 name: RedEdge-M
 acronym: RedEdge-M
+family: RedEdge
 type: multispectral
 platform_type: uav
 platform:

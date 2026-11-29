@@ -1,6 +1,7 @@
 id: ALTUMPT_MICASENSE
 name: Altum-PT
 acronym: Altum-PT
+family: Altum
 type: multispectral
 platform_type: uav
 platform:
