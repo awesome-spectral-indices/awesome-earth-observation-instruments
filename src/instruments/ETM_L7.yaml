@@ -33,9 +33,8 @@ extensions:
     bands: ETM_L7_BANDS.csv
     spectral_response_function: ETM_L7_SRF.csv
     spectral_response_function_source:
-      url: "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L7_ETM_RSR.xlsx"
-      page: "https://landsat.usgs.gov/spectral-characteristics-viewer"
-      notes: "B6 is taken from https://landsat.usgs.gov/landsat/spectral_viewer/bands/HANDBOOK_LandsatThermalRSRs.spectral.dat.xlsx (Landsat 7 Science Data Users Handbook). That file lists 12540 nm twice for B6 (0.149 and 0.126); the two values were averaged (0.1375)."
+      url: "https://web.archive.org/web/20220117222706/https://landsat.gsfc.nasa.gov/article/spectral-characterization/"
+      notes: "NASA Landsat Science 2017 spectral characterization files (originally under https://landsat.gsfc.nasa.gov/wp-content/uploads/2017/03/): spectral_b1-b4.dat, Band-5-RSR-cleaned.xlsx, spectral_b6.dat, Band-7-RSR-cleaned.xlsx, and spectral_b8.dat; L7 ETM+ columns. B6 wavelengths converted from micrometers to nanometers."
     
   data_access:
     ee:

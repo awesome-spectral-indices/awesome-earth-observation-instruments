@@ -28,9 +28,8 @@ extensions:
     bands: TM45_BANDS.csv
     spectral_response_function: TM_L5_SRF.csv
     spectral_response_function_source:
-      url: "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L5_TM_RSR.xlsx"
-      page: "https://landsat.usgs.gov/spectral-characteristics-viewer"
-      notes: "B6 is taken from https://landsat.usgs.gov/landsat/spectral_viewer/bands/HANDBOOK_LandsatThermalRSRs.spectral.dat.xlsx, with its duplicated 12540 nm row removed (identical values)."
+      url: "https://web.archive.org/web/20220117222706/https://landsat.gsfc.nasa.gov/article/spectral-characterization/"
+      notes: "NASA Landsat Science 2017 spectral characterization files (originally under https://landsat.gsfc.nasa.gov/wp-content/uploads/2017/03/): spectral_b1-b4.dat, Band-5-RSR-cleaned.xlsx, spectral_b6.dat, Band-7-RSR-cleaned.xlsx; L5 TM columns. B6 wavelengths converted from micrometers to nanometers; B6 lists 12890 nm twice (0.006 and 0.005), averaged to 0.0055."
     
   data_access:
     ee:

@@ -4467,7 +4467,7 @@
       {
         "label": "SRF source",
         "value": "Original data",
-        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+        "url": "https://web.archive.org/web/20220117222706/https://landsat.gsfc.nasa.gov/article/spectral-characterization/",
         "link_text": "Open source"
       }
     ],
@@ -13488,7 +13488,7 @@
       {
         "label": "SRF source",
         "value": "Original data",
-        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+        "url": "https://web.archive.org/web/20220117222706/https://landsat.gsfc.nasa.gov/article/spectral-characterization/",
         "link_text": "Open source"
       }
     ],
@@ -13748,7 +13748,7 @@
       {
         "label": "SRF source",
         "value": "Original data",
-        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+        "url": "https://web.archive.org/web/20220117222706/https://landsat.gsfc.nasa.gov/article/spectral-characterization/",
         "link_text": "Open source"
       }
     ],
