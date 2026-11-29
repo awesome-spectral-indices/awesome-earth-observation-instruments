@@ -10583,7 +10583,7 @@
       {
         "label": "SRF source",
         "value": "Original data",
-        "url": "https://landsat.usgs.gov/spectral-characteristics-viewer",
+        "url": "https://web.archive.org/web/20241224022549/https://landsat.gsfc.nasa.gov/satellites/landsat-9/landsat-9-instruments/oli-2-design/oli-2-relative-spectral-response/",
         "link_text": "Open source"
       }
     ],

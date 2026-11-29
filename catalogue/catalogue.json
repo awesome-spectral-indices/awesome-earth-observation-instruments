@@ -3201,12 +3201,12 @@
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSI_S2A_SRF.csv",
                     "spectral_response_function_source": {
-                        "url": "https://sentiwiki.copernicus.eu/__attachments/a_ece6183b6698587e7ecd9804974bece3d82e39e151aa5aeca9d8fd95e1f1558c/COPE-GSEG-EOPG-TN-15-0007%20-%20Sentinel-2%20Spectral%20Response%20Functions%202024%20-%204.0.xlsx",
+                        "url": "https://sentiwiki.copernicus.eu/__attachments/a_ad595cc9fa0018a4e9eb28e1e234124a751149b5933b0b8b1f6b80612eaab586/sentinel-2-spectral-response-functions-v5.xlsx?cb=0735bcc384fde7424ba8d58a19c4a9dd",
                         "page": "https://sentiwiki.copernicus.eu/web/s2-documents",
-                        "notes": "Sentinel-2A sheet of the Sentinel-2 Spectral Response Functions document, version 4.0 (2024)."
+                        "notes": "Spectral Responses (S2A) sheet of the Sentinel-2 Spectral Response Functions document, version 5.0 (2026-08-04)."
                     },
                     "spectral_response_function_file": "MSI_S2A_SRF.csv",
-                    "spectral_response_function_sha256": "cdb1c17a672d41119850aa9041e5e725f99a4124abb81fa24ac217c0ca0ed0eb"
+                    "spectral_response_function_sha256": "8c22f1c6c847091289b401af618791deaa6ae45b8f57ee6598eb8b83919015a3"
                 },
                 "data_access": {
                     "ee": {
@@ -3418,12 +3418,12 @@
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSI_S2B_SRF.csv",
                     "spectral_response_function_source": {
-                        "url": "https://sentiwiki.copernicus.eu/__attachments/a_ece6183b6698587e7ecd9804974bece3d82e39e151aa5aeca9d8fd95e1f1558c/COPE-GSEG-EOPG-TN-15-0007%20-%20Sentinel-2%20Spectral%20Response%20Functions%202024%20-%204.0.xlsx",
+                        "url": "https://sentiwiki.copernicus.eu/__attachments/a_ad595cc9fa0018a4e9eb28e1e234124a751149b5933b0b8b1f6b80612eaab586/sentinel-2-spectral-response-functions-v5.xlsx?cb=0735bcc384fde7424ba8d58a19c4a9dd",
                         "page": "https://sentiwiki.copernicus.eu/web/s2-documents",
-                        "notes": "Sentinel-2B sheet of the Sentinel-2 Spectral Response Functions document, version 4.0 (2024)."
+                        "notes": "Spectral Responses (S2B) sheet of the Sentinel-2 Spectral Response Functions document, version 5.0 (2026-08-04)."
                     },
                     "spectral_response_function_file": "MSI_S2B_SRF.csv",
-                    "spectral_response_function_sha256": "7ff7be6627542736370e1887ce2bb74beb3fd36f6a7ea5df1a3edb1625ea8252"
+                    "spectral_response_function_sha256": "0f5a68e2c1835f9c595b689ec31fe4bd9992bb8efd1cd60153ab631f0c7be4ed"
                 },
                 "data_access": {
                     "ee": {
@@ -3634,12 +3634,12 @@
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/MSI_S2C_SRF.csv",
                     "spectral_response_function_source": {
-                        "url": "https://sentiwiki.copernicus.eu/__attachments/a_ece6183b6698587e7ecd9804974bece3d82e39e151aa5aeca9d8fd95e1f1558c/COPE-GSEG-EOPG-TN-15-0007%20-%20Sentinel-2%20Spectral%20Response%20Functions%202024%20-%204.0.xlsx",
+                        "url": "https://sentiwiki.copernicus.eu/__attachments/a_ad595cc9fa0018a4e9eb28e1e234124a751149b5933b0b8b1f6b80612eaab586/sentinel-2-spectral-response-functions-v5.xlsx?cb=0735bcc384fde7424ba8d58a19c4a9dd",
                         "page": "https://sentiwiki.copernicus.eu/web/s2-documents",
-                        "notes": "Sentinel-2C sheet of the Sentinel-2 Spectral Response Functions document, version 4.0 (2024)."
+                        "notes": "Spectral Responses (S2C) sheet of the Sentinel-2 Spectral Response Functions document, version 5.0 (2026-08-04)."
                     },
                     "spectral_response_function_file": "MSI_S2C_SRF.csv",
-                    "spectral_response_function_sha256": "0520faa45bfb2aa44ed4d5ca061930f7594c230ca2de35ebe5e9f7763a87519a"
+                    "spectral_response_function_sha256": "0e2bea5286e633e21fe08889f4c95f2893b21029954764779c69585efc3e32c5"
                 },
                 "data_access": {
                     "ee": {
@@ -5049,12 +5049,12 @@
                     },
                     "spectral_response_function": "https://raw.githubusercontent.com/awesome-spectral-indices/awesome-earth-observation-instruments/refs/heads/main/src/srf/OLI2_L9_SRF.csv",
                     "spectral_response_function_source": {
-                        "url": "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L9_OLI2_RSR.xlsx",
-                        "page": "https://landsat.usgs.gov/spectral-characteristics-viewer",
-                        "notes": "Identical to the Ball BA RSR v1.0 file published by NASA."
+                        "url": "https://web.archive.org/web/20250824191802id_/https://landsat.gsfc.nasa.gov/wp-content/uploads/2024/03/L9_OLI2_Ball_BA_RSR.v2-1.xlsx",
+                        "page": "https://web.archive.org/web/20241224022549/https://landsat.gsfc.nasa.gov/satellites/landsat-9/landsat-9-instruments/oli-2-design/oli-2-relative-spectral-response/",
+                        "notes": "Ball band-average RSR v2.1 (in-band and out-of-band), one sheet per band; archived copy because the NASA page is offline."
                     },
                     "spectral_response_function_file": "OLI2_L9_SRF.csv",
-                    "spectral_response_function_sha256": "f07a1d00641d0ab22a15008d24aa3c44b27993883e40e71854479fe2047c48f7"
+                    "spectral_response_function_sha256": "d10c749413dbd3f7f16ce0052cd07e6fd586827d5efe6e9b08ff138b97280666"
                 },
                 "data_access": {
                     "ee": {

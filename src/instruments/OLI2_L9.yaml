@@ -27,9 +27,9 @@ extensions:
     bands: OLI89_BANDS.csv
     spectral_response_function: OLI2_L9_SRF.csv
     spectral_response_function_source:
-      url: "https://landsat.usgs.gov/landsat/spectral_viewer/bands/L9_OLI2_RSR.xlsx"
-      page: "https://landsat.usgs.gov/spectral-characteristics-viewer"
-      notes: "Identical to the Ball BA RSR v1.0 file published by NASA."
+      url: "https://web.archive.org/web/20250824191802id_/https://landsat.gsfc.nasa.gov/wp-content/uploads/2024/03/L9_OLI2_Ball_BA_RSR.v2-1.xlsx"
+      page: "https://web.archive.org/web/20241224022549/https://landsat.gsfc.nasa.gov/satellites/landsat-9/landsat-9-instruments/oli-2-design/oli-2-relative-spectral-response/"
+      notes: "Ball band-average RSR v2.1 (in-band and out-of-band), one sheet per band; archived copy because the NASA page is offline."
     
   data_access:
     ee:
