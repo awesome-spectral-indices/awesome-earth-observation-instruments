@@ -66,6 +66,7 @@ The output structure is:
 {
   "name": "Awesome Earth Observation Instruments",
   "version": "<version from pyproject.toml>",
+  "updated": "<UTC time the content last changed, YYYY-MM-DDTHH:MM:SSZ>",
   "link": "<URL to catalogue/catalogue.json>",
   "instruments": {
     "<instrument id>": "<complete transformed instrument object>"

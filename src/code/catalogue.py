@@ -3,6 +3,7 @@ from __future__ import annotations
 import hashlib
 import json
 import math
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote
@@ -189,6 +190,32 @@ def _add_generated_relationships(instruments: dict[str, dict[str, Any]]) -> None
         instrument["platform_companions"] = sorted(platform_companions)
 
 
+def _updated_timestamp(
+    output_path: Path,
+    version: str,
+    instruments: dict[str, dict[str, Any]],
+) -> str:
+    """Return when the catalogue content last changed (UTC, ISO 8601).
+
+    The previous timestamp is kept when the version and instruments are
+    unchanged, so regenerating an unchanged catalogue does not modify it.
+    Clients compare this value to pick the newest catalogue copy.
+    """
+
+    if output_path.exists():
+        try:
+            previous = json.loads(output_path.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            previous = {}
+        if (
+            previous.get("updated")
+            and previous.get("version") == version
+            and previous.get("instruments") == instruments
+        ):
+            return previous["updated"]
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
 def generate_catalogue(
     instruments_dir: Path = INSTRUMENTS_DIR,
     output_path: Path = CATALOGUE_PATH,
@@ -201,9 +228,11 @@ def generate_catalogue(
 
     _add_generated_relationships(instruments)
 
+    version = _project_version()
     catalogue = {
         "name": CATALOGUE_NAME,
-        "version": _project_version(),
+        "version": version,
+        "updated": _updated_timestamp(output_path, version, instruments),
         "link": CATALOGUE_LINK,
         "instruments": instruments,
     }

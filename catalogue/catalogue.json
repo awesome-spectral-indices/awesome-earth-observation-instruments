@@ -1,6 +1,7 @@
 {
     "name": "Awesome Earth Observation Instruments",
     "version": "0.4.0",
+    "updated": "2026-11-29T21:11:05Z",
     "link": "https://github.com/awesome-spectral-indices/awesome-earth-observation-instruments/raw/refs/heads/main/catalogue/catalogue.json",
     "instruments": {
         "ALTUMAL04_lte_MICASENSE": {

@@ -166,7 +166,7 @@ def test_bands_csv_rows_use_the_band_schema(
 
 
 def test_catalogue_structure(catalogue: dict) -> None:
-    assert list(catalogue) == ["name", "version", "link", "instruments"]
+    assert list(catalogue) == ["name", "version", "updated", "link", "instruments"]
     assert catalogue["name"] == CATALOGUE_NAME
     assert catalogue["version"]
     assert catalogue["link"].endswith("/catalogue/catalogue.json")
@@ -317,3 +317,21 @@ def test_family_defaults_to_acronym_and_groups_members(catalogue: dict) -> None:
         assert set(instrument["family_members"]).isdisjoint(
             instrument["platform_companions"]
         )
+
+
+def test_updated_changes_only_with_content(tmp_path: Path) -> None:
+    output_path = tmp_path / "catalogue.json"
+    first = generate_catalogue(output_path=output_path)["updated"]
+    stale = "2000-01-01T00:00:00Z"
+    data = json.loads(output_path.read_text(encoding="utf-8"))
+    data["updated"] = stale
+    output_path.write_text(json.dumps(data), encoding="utf-8")
+
+    # Same content keeps the stored timestamp.
+    assert generate_catalogue(output_path=output_path)["updated"] == stale
+
+    # Changed content gets a new one.
+    data["instruments"]["EMIT"]["name"] = "Changed"
+    output_path.write_text(json.dumps(data), encoding="utf-8")
+    assert generate_catalogue(output_path=output_path)["updated"] > stale
+    assert first > stale
