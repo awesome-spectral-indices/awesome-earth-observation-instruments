@@ -12701,7 +12701,7 @@
   },
   "SPACEVIEW110_WV4": {
     "id": "SPACEVIEW110_WV4",
-    "summary": "SPACEVIEW110_WV4 (SpaceView-110 Imaging System) is a retired multispectral instrument operated by Maxar on WorldView-4. It is associated with a satellite platform and has private data availability.",
+    "summary": "SPACEVIEW110_WV4 (SpaceView-110 Imaging System) is a retired multispectral instrument operated by Vantor on WorldView-4. It is associated with a satellite platform and has private data availability.",
     "quick_facts": [
       {
         "label": "Instrument id",
@@ -12729,7 +12729,7 @@
       },
       {
         "label": "Operator",
-        "value": "Maxar"
+        "value": "Vantor"
       },
       {
         "label": "Start date",

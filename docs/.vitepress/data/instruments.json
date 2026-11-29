@@ -1434,9 +1434,9 @@
     ],
     "platform_type": "satellite",
     "type": "multispectral",
-    "operator": "Maxar",
+    "operator": "Vantor",
     "operators": [
-      "Maxar"
+      "Vantor"
     ],
     "start_date": "2016-11-11",
     "status": "retired",
@@ -1457,7 +1457,7 @@
       "ceos"
     ],
     "href": "/instruments/SPACEVIEW110_WV4",
-    "search_text": "spaceview110_wv4 spaceview-110 imaging system spaceview-110 worldview-4 satellite multispectral maxar 2016-11-11 retired private https://github.com/davemlz https://vantor.com/resources/worldview-4-datasheet/ https://space.oscar.wmo.int/instruments/view/spaceview_110 https://space.oscar.wmo.int/satellites/view/worldview_4 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1976"
+    "search_text": "spaceview110_wv4 spaceview-110 imaging system spaceview-110 worldview-4 satellite multispectral vantor 2016-11-11 retired private https://github.com/davemlz https://vantor.com/resources/worldview-4-datasheet/ https://space.oscar.wmo.int/instruments/view/spaceview_110 https://space.oscar.wmo.int/satellites/view/worldview_4 https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1976"
   },
   {
     "id": "TIRS2_L9",
