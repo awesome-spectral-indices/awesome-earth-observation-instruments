@@ -1,7 +1,7 @@
 {
     "name": "Awesome Earth Observation Instruments",
     "version": "0.4.0",
-    "updated": "2026-11-29T21:24:30Z",
+    "updated": "2026-11-29T21:25:12Z",
     "link": "https://github.com/awesome-spectral-indices/awesome-earth-observation-instruments/raw/refs/heads/main/catalogue/catalogue.json",
     "instruments": {
         "ALTUMAL04_lte_MICASENSE": {
@@ -6940,7 +6940,7 @@
             "notes": "VGT-3 was a miniaturized successor to the SPOT-VEGETATION instruments. Its three telescopes provided a continent-scale swath. Native nadir sampling was 100 m for the VNIR channels and 200 m for SWIR, degrading toward the swath edges; commonly distributed synthesis products use 100 m, approximately 300/333 m, or 1 km grids. The included spectral response functions are the measured central-camera responses published by VITO. Global operations ended on 2020-06-30, followed by experimental observations over Europe and Africa through 2021-10-31.",
             "data_links": [
                 "https://proba-v.vgt.vito.be/en/proba-v-collection-2-data-access",
-                "https://documentation.dataspace.copernicus.eu/APIs/openEO/openeo-community-examples/python/AccessPROBA-V/PROBA_V.html",
+                "https://dataspace.copernicus.eu/proba-v",
                 "https://developers.google.com/earth-engine/datasets/catalog/VITO_PROBAV_C1_S1_TOC_333M"
             ],
             "extensions": {
