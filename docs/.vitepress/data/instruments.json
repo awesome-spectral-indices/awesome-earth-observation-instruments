@@ -688,6 +688,42 @@
     "search_text": "hsi_enmap hyperspectral imager hsi enmap satellite hyperspectral dlr 2022-04-01 operational public https://github.com/davemlz https://www.enmap.org/mission/ https://www.enmap.org/data/doc/enmap_specs.pdf https://www.enmap.org/data/doc/enmap_spectral_bands_update.xlsx https://www.enmap.org/data/doc/en-pcv-icd-2009-2_hsi_product_specification_level1_level2.pdf https://doi.org/10.1016/j.rse.2024.114379 https://doi.org/10.1016/j.rse.2023.113632"
   },
   {
+    "id": "HYC_PRISMA",
+    "name": "Hyperspectral Camera",
+    "acronym": "HYC",
+    "platform": "PRISMA",
+    "platforms": [
+      "PRISMA"
+    ],
+    "platform_type": "satellite",
+    "type": "hyperspectral",
+    "operator": "ASI",
+    "operators": [
+      "ASI"
+    ],
+    "start_date": "2019-03-22",
+    "status": "operational",
+    "availability": "public",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://www.asi.it/en/earth-science/prisma/",
+      "https://www.asi.it/wp-content/uploads/2025/06/Sacco_ASI_PRISMA.pdf",
+      "https://www.asi.it/wp-content/uploads/2021/02/PRISMA-Mission-Status-v1f-1.pdf",
+      "https://earth.esa.int/eogateway/documents/20142/2982981/9_LopintoE_v1.pdf/f78ba4ef-28c5-7d0e-85c9-642f72d6fdbe",
+      "https://doi.org/10.1016/j.rse.2021.112499"
+    ],
+    "has_bands": false,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [
+      "ceos"
+    ],
+    "href": "/instruments/HYC_PRISMA",
+    "search_text": "hyc_prisma hyperspectral camera hyc prisma satellite hyperspectral asi 2019-03-22 operational public https://github.com/davemlz https://www.asi.it/en/earth-science/prisma/ https://www.asi.it/wp-content/uploads/2025/06/sacco_asi_prisma.pdf https://www.asi.it/wp-content/uploads/2021/02/prisma-mission-status-v1f-1.pdf https://earth.esa.int/eogateway/documents/20142/2982981/9_lopintoe_v1.pdf/f78ba4ef-28c5-7d0e-85c9-642f72d6fdbe https://doi.org/10.1016/j.rse.2021.112499"
+  },
+  {
     "id": "MODIS_AQUA",
     "name": "Moderate Resolution Imaging Spectroradiometer",
     "acronym": "MODIS",
@@ -1318,6 +1354,42 @@
     ],
     "href": "/instruments/OLI_L8",
     "search_text": "oli_l8 operational land imager oli landsat 8 satellite multispectral nasa usgs 2013-02-11 operational public https://github.com/davemlz https://science.nasa.gov/mission/landsat/oli/"
+  },
+  {
+    "id": "PAN_PRISMA",
+    "name": "Panchromatic Camera",
+    "acronym": "PAN",
+    "platform": "PRISMA",
+    "platforms": [
+      "PRISMA"
+    ],
+    "platform_type": "satellite",
+    "type": "other",
+    "operator": "ASI",
+    "operators": [
+      "ASI"
+    ],
+    "start_date": "2019-03-22",
+    "status": "operational",
+    "availability": "public",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://www.asi.it/en/earth-science/prisma/",
+      "https://www.asi.it/wp-content/uploads/2025/06/Sacco_ASI_PRISMA.pdf",
+      "https://www.asi.it/wp-content/uploads/2021/02/PRISMA-Mission-Status-v1f-1.pdf",
+      "https://earth.esa.int/eogateway/documents/20142/2982981/9_LopintoE_v1.pdf/f78ba4ef-28c5-7d0e-85c9-642f72d6fdbe",
+      "https://doi.org/10.1016/j.rse.2021.112499"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [
+      "ceos"
+    ],
+    "href": "/instruments/PAN_PRISMA",
+    "search_text": "pan_prisma panchromatic camera pan prisma satellite other asi 2019-03-22 operational public https://github.com/davemlz https://www.asi.it/en/earth-science/prisma/ https://www.asi.it/wp-content/uploads/2025/06/sacco_asi_prisma.pdf https://www.asi.it/wp-content/uploads/2021/02/prisma-mission-status-v1f-1.pdf https://earth.esa.int/eogateway/documents/20142/2982981/9_lopintoe_v1.pdf/f78ba4ef-28c5-7d0e-85c9-642f72d6fdbe https://doi.org/10.1016/j.rse.2021.112499"
   },
   {
     "id": "REDEDGE3_MICASENSE",

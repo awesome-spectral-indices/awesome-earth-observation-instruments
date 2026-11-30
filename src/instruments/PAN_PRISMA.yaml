@@ -1,0 +1,44 @@
+id: PAN_PRISMA
+name: Panchromatic Camera
+acronym: PAN
+type: other
+platform_type: satellite
+platform:
+  - PRISMA
+operator:
+  - ASI
+start_date: 2019-03-22
+status: operational
+availability: public
+contributors:
+  - "https://github.com/davemlz"
+references:
+  - "https://www.asi.it/en/earth-science/prisma/"
+  - "https://www.asi.it/wp-content/uploads/2025/06/Sacco_ASI_PRISMA.pdf"
+  - "https://www.asi.it/wp-content/uploads/2021/02/PRISMA-Mission-Status-v1f-1.pdf"
+  - "https://earth.esa.int/eogateway/documents/20142/2982981/9_LopintoE_v1.pdf/f78ba4ef-28c5-7d0e-85c9-642f72d6fdbe"
+  - "https://doi.org/10.1016/j.rse.2021.112499"
+notes: >-
+  The PRISMA panchromatic camera shares its telescope with the hyperspectral
+  camera (HYC_PRISMA) and images the same scene at 5 m. Its nominal band
+  interval (400-700 nm) follows the ASI mission presentation. PAN images are
+  delivered in the same products as the hyperspectral cube. Data access opened
+  to users on 2020-05-21. Products are free of charge for registered users
+  under the PRISMA data licence, which does not allow redistribution of
+  original products.
+
+data_links:
+  - "https://prisma.asi.it/"
+  - "https://prismauserregistration.asi.it/"
+
+extensions:
+
+  spectral:
+    bands: PAN_PRISMA_BANDS.csv
+
+  imaging:
+    swath_width: 30
+    gsd: 5
+
+  cross_links:
+    ceos: "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=832"

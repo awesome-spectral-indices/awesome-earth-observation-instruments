@@ -139,6 +139,7 @@ Use the table of contents below to jump directly to available categories and sub
 | --- | --- | --- | --- | --- | --- |
 | [EMIT](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/EMIT) | Earth Surface Mineral Dust Source Investigation | ISS | **operational :white_check_mark:** | [:link: link](https://developers.google.com/earth-engine/datasets/catalog/NASA_EMIT_L2A_RFL) |  |
 | [HSI_ENMAP](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/HSI_ENMAP) | Hyperspectral Imager | EnMAP | **operational :white_check_mark:** |  |  |
+| [HYC_PRISMA](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/HYC_PRISMA) | Hyperspectral Camera | PRISMA | **operational :white_check_mark:** |  |  |
 
 <a id="catalogue-satellite-radar"></a>
 
@@ -158,6 +159,7 @@ Use the table of contents below to jump directly to available categories and sub
 | Id | Name | Platforms | Status | Earth Engine | Planetary Computer |
 | --- | --- | --- | --- | --- | --- |
 | [HRS_SPOT5](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/HRS_SPOT5) | High Resolution Stereoscopic | SPOT-5 | **retired :no_entry:** |  |  |
+| [PAN_PRISMA](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/PAN_PRISMA) | Panchromatic Camera | PRISMA | **operational :white_check_mark:** |  |  |
 | [WV60_WV1](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/WV60_WV1) | WorldView-60 Camera | WorldView-1 | **operational :white_check_mark:** |  |  |
 
 <a id="catalogue-uav-instruments"></a>

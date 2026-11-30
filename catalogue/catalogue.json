@@ -1,7 +1,7 @@
 {
     "name": "Awesome Earth Observation Instruments",
     "version": "0.4.0",
-    "updated": "2026-11-30T15:22:14Z",
+    "updated": "2026-11-30T15:26:37Z",
     "link": "https://github.com/awesome-spectral-indices/awesome-earth-observation-instruments/raw/refs/heads/main/catalogue/catalogue.json",
     "instruments": {
         "ALTUMAL04_lte_MICASENSE": {
@@ -4529,6 +4529,51 @@
             "family_members": [],
             "platform_companions": []
         },
+        "HYC_PRISMA": {
+            "id": "HYC_PRISMA",
+            "name": "Hyperspectral Camera",
+            "acronym": "HYC",
+            "type": "hyperspectral",
+            "platform_type": "satellite",
+            "platform": [
+                "PRISMA"
+            ],
+            "operator": [
+                "ASI"
+            ],
+            "start_date": "2019-03-22",
+            "status": "operational",
+            "availability": "public",
+            "contributors": [
+                "https://github.com/davemlz"
+            ],
+            "references": [
+                "https://www.asi.it/en/earth-science/prisma/",
+                "https://www.asi.it/wp-content/uploads/2025/06/Sacco_ASI_PRISMA.pdf",
+                "https://www.asi.it/wp-content/uploads/2021/02/PRISMA-Mission-Status-v1f-1.pdf",
+                "https://earth.esa.int/eogateway/documents/20142/2982981/9_LopintoE_v1.pdf/f78ba4ef-28c5-7d0e-85c9-642f72d6fdbe",
+                "https://doi.org/10.1016/j.rse.2021.112499"
+            ],
+            "notes": "PRISMA (PRecursore IperSpettrale della Missione Applicativa) is a mission of the Italian Space Agency (ASI). The hyperspectral camera shares its telescope with a 5 m panchromatic camera (PAN_PRISMA) that images the same scene. ASI gives 240 bands with partial spectral overlap: 66 VNIR bands (400-1010 nm) and 174 SWIR bands (920-2505 nm), with a spectral resolution better than 14 nm. Band center wavelengths and FWHM are only provided in the metadata of each product, so no band table is included. Data access opened to users on 2020-05-21. Products are free of charge for registered users under the PRISMA data licence, which does not allow redistribution of original products.",
+            "data_links": [
+                "https://prisma.asi.it/",
+                "https://prismauserregistration.asi.it/"
+            ],
+            "extensions": {
+                "imaging": {
+                    "swath_width": 30,
+                    "gsd": 30
+                },
+                "cross_links": {
+                    "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=705"
+                }
+            },
+            "family": "HYC",
+            "family_members": [],
+            "platform_companions": [
+                "PAN_PRISMA"
+            ]
+        },
         "MODIS_AQUA": {
             "id": "MODIS_AQUA",
             "name": "Moderate Resolution Imaging Spectroradiometer",
@@ -7440,6 +7485,62 @@
             ],
             "platform_companions": [
                 "TIRS_L8"
+            ]
+        },
+        "PAN_PRISMA": {
+            "id": "PAN_PRISMA",
+            "name": "Panchromatic Camera",
+            "acronym": "PAN",
+            "type": "other",
+            "platform_type": "satellite",
+            "platform": [
+                "PRISMA"
+            ],
+            "operator": [
+                "ASI"
+            ],
+            "start_date": "2019-03-22",
+            "status": "operational",
+            "availability": "public",
+            "contributors": [
+                "https://github.com/davemlz"
+            ],
+            "references": [
+                "https://www.asi.it/en/earth-science/prisma/",
+                "https://www.asi.it/wp-content/uploads/2025/06/Sacco_ASI_PRISMA.pdf",
+                "https://www.asi.it/wp-content/uploads/2021/02/PRISMA-Mission-Status-v1f-1.pdf",
+                "https://earth.esa.int/eogateway/documents/20142/2982981/9_LopintoE_v1.pdf/f78ba4ef-28c5-7d0e-85c9-642f72d6fdbe",
+                "https://doi.org/10.1016/j.rse.2021.112499"
+            ],
+            "notes": "The PRISMA panchromatic camera shares its telescope with the hyperspectral camera (HYC_PRISMA) and images the same scene at 5 m. Its nominal band interval (400-700 nm) follows the ASI mission presentation. PAN images are delivered in the same products as the hyperspectral cube. Data access opened to users on 2020-05-21. Products are free of charge for registered users under the PRISMA data licence, which does not allow redistribution of original products.",
+            "data_links": [
+                "https://prisma.asi.it/",
+                "https://prismauserregistration.asi.it/"
+            ],
+            "extensions": {
+                "spectral": {
+                    "bands": {
+                        "PAN": {
+                            "center_wavelength": 550,
+                            "bandwidth": 300,
+                            "band_description": "Panchromatic",
+                            "common_name": "pan",
+                            "gsd": 5
+                        }
+                    }
+                },
+                "imaging": {
+                    "swath_width": 30,
+                    "gsd": 5
+                },
+                "cross_links": {
+                    "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=832"
+                }
+            },
+            "family": "PAN",
+            "family_members": [],
+            "platform_companions": [
+                "HYC_PRISMA"
             ]
         },
         "REDEDGE3_MICASENSE": {

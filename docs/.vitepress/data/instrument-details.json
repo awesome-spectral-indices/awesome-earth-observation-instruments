@@ -9680,6 +9680,127 @@
       }
     ]
   },
+  "HYC_PRISMA": {
+    "id": "HYC_PRISMA",
+    "summary": "HYC_PRISMA (Hyperspectral Camera) is an operational hyperspectral instrument operated by ASI on PRISMA. It is associated with a satellite platform and has public data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "HYC_PRISMA"
+      },
+      {
+        "label": "Name",
+        "value": "Hyperspectral Camera"
+      },
+      {
+        "label": "Acronym",
+        "value": "HYC"
+      },
+      {
+        "label": "Type",
+        "value": "hyperspectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "PRISMA"
+      },
+      {
+        "label": "Operator",
+        "value": "ASI"
+      },
+      {
+        "label": "Start date",
+        "value": "2019-03-22"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "public"
+      }
+    ],
+    "timeline": {
+      "name": "Hyperspectral Camera",
+      "acronym": "HYC",
+      "type": "hyperspectral",
+      "status": "operational",
+      "start_date": "2019-03-22",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "0"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [],
+    "imaging": [
+      {
+        "label": "Gsd",
+        "value": "30"
+      },
+      {
+        "label": "Swath Width",
+        "value": "30"
+      }
+    ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=705"
+      }
+    ],
+    "related": [
+      {
+        "id": "PAN_PRISMA",
+        "name": "Panchromatic Camera",
+        "platform": "PRISMA",
+        "href": "/instruments/PAN_PRISMA",
+        "reason": "same platform"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://prisma.asi.it/"
+      },
+      {
+        "url": "https://prismauserregistration.asi.it/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.asi.it/en/earth-science/prisma/"
+      },
+      {
+        "url": "https://www.asi.it/wp-content/uploads/2025/06/Sacco_ASI_PRISMA.pdf"
+      },
+      {
+        "url": "https://www.asi.it/wp-content/uploads/2021/02/PRISMA-Mission-Status-v1f-1.pdf"
+      },
+      {
+        "url": "https://earth.esa.int/eogateway/documents/20142/2982981/9_LopintoE_v1.pdf/f78ba4ef-28c5-7d0e-85c9-642f72d6fdbe"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.rse.2021.112499"
+      }
+    ]
+  },
   "MODIS_AQUA": {
     "id": "MODIS_AQUA",
     "summary": "MODIS_AQUA (Moderate Resolution Imaging Spectroradiometer) is an operational multispectral instrument operated by NASA on Aqua. It is associated with a satellite platform and has public data availability.",
@@ -15034,6 +15155,151 @@
     "references": [
       {
         "url": "https://science.nasa.gov/mission/landsat/oli/"
+      }
+    ]
+  },
+  "PAN_PRISMA": {
+    "id": "PAN_PRISMA",
+    "summary": "PAN_PRISMA (Panchromatic Camera) is an operational other instrument operated by ASI on PRISMA. It is associated with a satellite platform and has public data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "PAN_PRISMA"
+      },
+      {
+        "label": "Name",
+        "value": "Panchromatic Camera"
+      },
+      {
+        "label": "Acronym",
+        "value": "PAN"
+      },
+      {
+        "label": "Type",
+        "value": "other"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "PRISMA"
+      },
+      {
+        "label": "Operator",
+        "value": "ASI"
+      },
+      {
+        "label": "Start date",
+        "value": "2019-03-22"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "public"
+      }
+    ],
+    "timeline": {
+      "name": "Panchromatic Camera",
+      "acronym": "PAN",
+      "type": "other",
+      "status": "operational",
+      "start_date": "2019-03-22",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "1"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "550 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "300 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "5 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "550",
+        "bandwidth": "300",
+        "common_name": "pan",
+        "gsd": "5",
+        "description": "Panchromatic",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 550 300 pan 5 panchromatic  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Gsd",
+        "value": "5"
+      },
+      {
+        "label": "Swath Width",
+        "value": "30"
+      }
+    ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=832"
+      }
+    ],
+    "related": [
+      {
+        "id": "HYC_PRISMA",
+        "name": "Hyperspectral Camera",
+        "platform": "PRISMA",
+        "href": "/instruments/HYC_PRISMA",
+        "reason": "same platform"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://prisma.asi.it/"
+      },
+      {
+        "url": "https://prismauserregistration.asi.it/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.asi.it/en/earth-science/prisma/"
+      },
+      {
+        "url": "https://www.asi.it/wp-content/uploads/2025/06/Sacco_ASI_PRISMA.pdf"
+      },
+      {
+        "url": "https://www.asi.it/wp-content/uploads/2021/02/PRISMA-Mission-Status-v1f-1.pdf"
+      },
+      {
+        "url": "https://earth.esa.int/eogateway/documents/20142/2982981/9_LopintoE_v1.pdf/f78ba4ef-28c5-7d0e-85c9-642f72d6fdbe"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.rse.2021.112499"
       }
     ]
   },
