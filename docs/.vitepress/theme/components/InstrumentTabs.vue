@@ -27,10 +27,9 @@ const hasRadar = computed(() => {
   const radar = details[props.instrumentId]?.radar
   return Boolean(radar && (radar.summary.length || radar.frequencies.length || radar.modes.length))
 })
-// Radar-only instruments have no spectral data, so that section is omitted.
-const showSpectral = computed(
-  () => !hasRadar.value || Boolean(details[props.instrumentId]?.bands.length)
-)
+// Instruments without band data (radar-only, or bands only given per product)
+// omit the spectral section and tabs.
+const showSpectral = computed(() => Boolean(details[props.instrumentId]?.bands.length))
 
 const SPECTRAL_TABS = new Set(['spectral-comparison', 'bands'])
 const visibleTabs = computed(() =>
