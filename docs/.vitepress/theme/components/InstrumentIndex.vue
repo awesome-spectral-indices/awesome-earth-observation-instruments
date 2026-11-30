@@ -1,6 +1,7 @@
 <script setup lang="ts">
-import { computed, reactive, ref } from 'vue'
+import { computed, onBeforeUnmount, reactive, ref, watch } from 'vue'
 import { withBase } from 'vitepress'
+import { instrumentIndexOutline } from '../instrumentIndexOutline'
 import instrumentData from '../../data/instruments.json'
 
 type PresenceFilter = 'any' | 'yes' | 'no'
@@ -31,15 +32,20 @@ type InstrumentRecord = {
 
 type InstrumentTypeGroup = {
   key: string
+  id: string
   label: string
   instruments: InstrumentRecord[]
 }
 
 type PlatformTypeGroup = {
   key: string
+  id: string
   label: string
   types: InstrumentTypeGroup[]
 }
+
+// Same display names as the README tables.
+const DISPLAY_NAMES: Record<string, string> = { uav: 'UAV', rgb: 'RGB' }
 
 const instruments = instrumentData as InstrumentRecord[]
 const query = ref('')
@@ -192,11 +198,13 @@ const groupedInstruments = computed<PlatformTypeGroup[]>(() => {
     .sort(([left], [right]) => left.localeCompare(right))
     .map(([platformType, typeGroups]) => ({
       key: platformType,
+      id: headingId(platformType),
       label: headingText(platformType),
       types: Array.from(typeGroups.entries())
         .sort(([left], [right]) => left.localeCompare(right))
         .map(([instrumentType, instrumentsForType]) => ({
           key: instrumentType,
+          id: headingId(platformType, instrumentType),
           label: headingText(instrumentType),
           instruments: instrumentsForType.sort((left, right) =>
             left.id.localeCompare(right.id)
@@ -205,10 +213,39 @@ const groupedInstruments = computed<PlatformTypeGroup[]>(() => {
     }))
 })
 
+// Feed the aside outline with the groups currently shown.
+watch(
+  groupedInstruments,
+  (groups) => {
+    instrumentIndexOutline.value = groups.map((group) => ({
+      id: group.id,
+      label: group.label,
+      children: group.types.map((type) => ({
+        id: type.id,
+        label: type.label,
+        children: []
+      }))
+    }))
+  },
+  { immediate: true }
+)
+
+onBeforeUnmount(() => {
+  instrumentIndexOutline.value = []
+})
+
+function headingId(...parts: string[]) {
+  return parts
+    .map((part) => part.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''))
+    .join('-')
+}
+
 function headingText(value: string) {
   return value
-    .replace(/[-_]+/g, ' ')
-    .replace(/\b\w/g, (character) => character.toUpperCase())
+    .split(/[-_\s]+/)
+    .filter(Boolean)
+    .map((word) => DISPLAY_NAMES[word.toLowerCase()] ?? word[0].toUpperCase() + word.slice(1))
+    .join(' ')
 }
 
 function sortedUnique(values: string[]) {
@@ -553,14 +590,14 @@ function valueClass(prefix: string, value: string) {
       :key="platformGroup.key"
       class="platform-group"
     >
-      <h2>{{ platformGroup.label }}</h2>
+      <h2 :id="platformGroup.id">{{ platformGroup.label }}</h2>
 
       <section
         v-for="typeGroup in platformGroup.types"
         :key="typeGroup.key"
         class="type-group"
       >
-        <h3>{{ typeGroup.label }}</h3>
+        <h3 :id="typeGroup.id">{{ typeGroup.label }}</h3>
 
         <ul class="instrument-list">
           <li

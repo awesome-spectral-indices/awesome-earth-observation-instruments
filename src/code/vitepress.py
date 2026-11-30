@@ -400,6 +400,12 @@ def render_index(instruments: dict[str, dict[str, Any]]) -> str:
     """Render the VitePress instrument index page."""
 
     lines = [
+        # The groups shown depend on the search, so the page uses its own
+        # outline (InstrumentIndexOutline) instead of the built-in one.
+        "---",
+        "outline: false",
+        "---",
+        "",
         "# Search Instruments",
         "",
         "Browse the instruments currently available in the Awesome Earth Observation Instruments catalogue.",

@@ -4,6 +4,7 @@ import { useData, type Theme } from 'vitepress'
 import CatalogueDashboard from './components/CatalogueDashboard.vue'
 import InstrumentHeroIdentity from './components/InstrumentHeroIdentity.vue'
 import InstrumentIndex from './components/InstrumentIndex.vue'
+import InstrumentIndexOutline from './components/InstrumentIndexOutline.vue'
 import InstrumentSection from './components/InstrumentSection.vue'
 import InstrumentTabs from './components/InstrumentTabs.vue'
 import InstrumentTimeline from './components/InstrumentTimeline.vue'
@@ -15,7 +16,7 @@ import './custom.css'
 const Layout = defineComponent({
   name: 'AeoiLayout',
   setup() {
-    const { frontmatter } = useData()
+    const { frontmatter, page } = useData()
 
     return () =>
       h(DefaultTheme.Layout, null, {
@@ -24,7 +25,11 @@ const Layout = defineComponent({
           return typeof instrumentId === 'string'
             ? h(InstrumentHeroIdentity, { instrumentId })
             : null
-        }
+        },
+        'aside-outline-after': () =>
+          page.value.relativePath === 'instruments/index.md'
+            ? h(InstrumentIndexOutline)
+            : null
       })
   }
 })
