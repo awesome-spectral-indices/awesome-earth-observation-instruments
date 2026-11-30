@@ -1,7 +1,7 @@
 {
     "name": "Awesome Earth Observation Instruments",
     "version": "0.4.0",
-    "updated": "2026-11-29T21:36:10Z",
+    "updated": "2026-11-30T15:22:14Z",
     "link": "https://github.com/awesome-spectral-indices/awesome-earth-observation-instruments/raw/refs/heads/main/catalogue/catalogue.json",
     "instruments": {
         "ALTUMAL04_lte_MICASENSE": {
@@ -3353,6 +3353,1180 @@
                 "HRV_SPOT1",
                 "HRV_SPOT2"
             ],
+            "platform_companions": []
+        },
+        "HSI_ENMAP": {
+            "id": "HSI_ENMAP",
+            "name": "Hyperspectral Imager",
+            "acronym": "HSI",
+            "type": "hyperspectral",
+            "platform_type": "satellite",
+            "platform": [
+                "EnMAP"
+            ],
+            "operator": [
+                "DLR"
+            ],
+            "start_date": "2022-04-01",
+            "status": "operational",
+            "availability": "public",
+            "contributors": [
+                "https://github.com/davemlz"
+            ],
+            "references": [
+                "https://www.enmap.org/mission/",
+                "https://www.enmap.org/data/doc/EnMAP_Specs.pdf",
+                "https://www.enmap.org/data/doc/EnMAP_Spectral_Bands_update.xlsx",
+                "https://www.enmap.org/data/doc/EN-PCV-ICD-2009-2_HSI_Product_Specification_Level1_Level2.pdf",
+                "https://doi.org/10.1016/j.rse.2024.114379",
+                "https://doi.org/10.1016/j.rse.2023.113632"
+            ],
+            "notes": "The Environmental Mapping and Analysis Program (EnMAP) is a German mission managed by the DLR Space Agency, with GFZ Potsdam as science lead. The HSI is a pushbroom imager with a VNIR and a SWIR prism spectrometer. Routine operations started on 2022-11-02. Band center wavelengths and FWHM come from the official EnMAP spectral bands table (band averages representative of L1B data from March 2023); the values of a specific product are given in its metadata. Data are free of charge for registered users under the EnMAP data license. The IFOV is the official 9.5 arcsec converted to microradians.",
+            "data_links": [
+                "https://planning.enmap.org/",
+                "https://eoweb.dlr.de/",
+                "https://geoservice.dlr.de/web/datasets/enmap"
+            ],
+            "extensions": {
+                "spectral": {
+                    "bands": {
+                        "B1": {
+                            "center_wavelength": 418.416,
+                            "bandwidth": 6.99561,
+                            "band_description": "VNIR 1"
+                        },
+                        "B2": {
+                            "center_wavelength": 424.043,
+                            "bandwidth": 6.6675,
+                            "band_description": "VNIR 2"
+                        },
+                        "B3": {
+                            "center_wavelength": 429.457,
+                            "bandwidth": 6.42408,
+                            "band_description": "VNIR 3"
+                        },
+                        "B4": {
+                            "center_wavelength": 434.686,
+                            "bandwidth": 6.25124,
+                            "band_description": "VNIR 4"
+                        },
+                        "B5": {
+                            "center_wavelength": 439.758,
+                            "bandwidth": 6.13485,
+                            "band_description": "VNIR 5"
+                        },
+                        "B6": {
+                            "center_wavelength": 444.699,
+                            "bandwidth": 6.06076,
+                            "band_description": "VNIR 6"
+                        },
+                        "B7": {
+                            "center_wavelength": 449.539,
+                            "bandwidth": 6.01486,
+                            "band_description": "VNIR 7"
+                        },
+                        "B8": {
+                            "center_wavelength": 454.306,
+                            "bandwidth": 5.98302,
+                            "band_description": "VNIR 8"
+                        },
+                        "B9": {
+                            "center_wavelength": 459.031,
+                            "bandwidth": 5.95232,
+                            "band_description": "VNIR 9"
+                        },
+                        "B10": {
+                            "center_wavelength": 463.73,
+                            "bandwidth": 5.9199,
+                            "band_description": "VNIR 10"
+                        },
+                        "B11": {
+                            "center_wavelength": 468.411,
+                            "bandwidth": 5.88775,
+                            "band_description": "VNIR 11"
+                        },
+                        "B12": {
+                            "center_wavelength": 473.08,
+                            "bandwidth": 5.8579,
+                            "band_description": "VNIR 12"
+                        },
+                        "B13": {
+                            "center_wavelength": 477.744,
+                            "bandwidth": 5.83239,
+                            "band_description": "VNIR 13"
+                        },
+                        "B14": {
+                            "center_wavelength": 482.411,
+                            "bandwidth": 5.81325,
+                            "band_description": "VNIR 14"
+                        },
+                        "B15": {
+                            "center_wavelength": 487.087,
+                            "bandwidth": 5.8025,
+                            "band_description": "VNIR 15"
+                        },
+                        "B16": {
+                            "center_wavelength": 491.78,
+                            "bandwidth": 5.8022,
+                            "band_description": "VNIR 16"
+                        },
+                        "B17": {
+                            "center_wavelength": 496.497,
+                            "bandwidth": 5.81407,
+                            "band_description": "VNIR 17"
+                        },
+                        "B18": {
+                            "center_wavelength": 501.243,
+                            "bandwidth": 5.83751,
+                            "band_description": "VNIR 18"
+                        },
+                        "B19": {
+                            "center_wavelength": 506.02,
+                            "bandwidth": 5.87076,
+                            "band_description": "VNIR 19"
+                        },
+                        "B20": {
+                            "center_wavelength": 510.829,
+                            "bandwidth": 5.91208,
+                            "band_description": "VNIR 20"
+                        },
+                        "B21": {
+                            "center_wavelength": 515.672,
+                            "bandwidth": 5.95969,
+                            "band_description": "VNIR 21"
+                        },
+                        "B22": {
+                            "center_wavelength": 520.551,
+                            "bandwidth": 6.01183,
+                            "band_description": "VNIR 22"
+                        },
+                        "B23": {
+                            "center_wavelength": 525.467,
+                            "bandwidth": 6.06674,
+                            "band_description": "VNIR 23"
+                        },
+                        "B24": {
+                            "center_wavelength": 530.424,
+                            "bandwidth": 6.12279,
+                            "band_description": "VNIR 24"
+                        },
+                        "B25": {
+                            "center_wavelength": 535.422,
+                            "bandwidth": 6.1794,
+                            "band_description": "VNIR 25"
+                        },
+                        "B26": {
+                            "center_wavelength": 540.463,
+                            "bandwidth": 6.23648,
+                            "band_description": "VNIR 26"
+                        },
+                        "B27": {
+                            "center_wavelength": 545.551,
+                            "bandwidth": 6.29397,
+                            "band_description": "VNIR 27"
+                        },
+                        "B28": {
+                            "center_wavelength": 550.687,
+                            "bandwidth": 6.35179,
+                            "band_description": "VNIR 28"
+                        },
+                        "B29": {
+                            "center_wavelength": 555.873,
+                            "bandwidth": 6.40987,
+                            "band_description": "VNIR 29"
+                        },
+                        "B30": {
+                            "center_wavelength": 561.112,
+                            "bandwidth": 6.46815,
+                            "band_description": "VNIR 30"
+                        },
+                        "B31": {
+                            "center_wavelength": 566.405,
+                            "bandwidth": 6.52654,
+                            "band_description": "VNIR 31"
+                        },
+                        "B32": {
+                            "center_wavelength": 571.756,
+                            "bandwidth": 6.58497,
+                            "band_description": "VNIR 32"
+                        },
+                        "B33": {
+                            "center_wavelength": 577.166,
+                            "bandwidth": 6.64338,
+                            "band_description": "VNIR 33"
+                        },
+                        "B34": {
+                            "center_wavelength": 582.636,
+                            "bandwidth": 6.70177,
+                            "band_description": "VNIR 34"
+                        },
+                        "B35": {
+                            "center_wavelength": 588.171,
+                            "bandwidth": 6.76072,
+                            "band_description": "VNIR 35"
+                        },
+                        "B36": {
+                            "center_wavelength": 593.773,
+                            "bandwidth": 6.82113,
+                            "band_description": "VNIR 36"
+                        },
+                        "B37": {
+                            "center_wavelength": 599.446,
+                            "bandwidth": 6.88388,
+                            "band_description": "VNIR 37"
+                        },
+                        "B38": {
+                            "center_wavelength": 605.193,
+                            "bandwidth": 6.94987,
+                            "band_description": "VNIR 38"
+                        },
+                        "B39": {
+                            "center_wavelength": 611.017,
+                            "bandwidth": 7.01999,
+                            "band_description": "VNIR 39"
+                        },
+                        "B40": {
+                            "center_wavelength": 616.923,
+                            "bandwidth": 7.09511,
+                            "band_description": "VNIR 40"
+                        },
+                        "B41": {
+                            "center_wavelength": 622.921,
+                            "bandwidth": 7.17533,
+                            "band_description": "VNIR 41"
+                        },
+                        "B42": {
+                            "center_wavelength": 628.987,
+                            "bandwidth": 7.25495,
+                            "band_description": "VNIR 42"
+                        },
+                        "B43": {
+                            "center_wavelength": 635.112,
+                            "bandwidth": 7.33145,
+                            "band_description": "VNIR 43"
+                        },
+                        "B44": {
+                            "center_wavelength": 641.294,
+                            "bandwidth": 7.40537,
+                            "band_description": "VNIR 44"
+                        },
+                        "B45": {
+                            "center_wavelength": 647.537,
+                            "bandwidth": 7.47729,
+                            "band_description": "VNIR 45"
+                        },
+                        "B46": {
+                            "center_wavelength": 653.841,
+                            "bandwidth": 7.54777,
+                            "band_description": "VNIR 46"
+                        },
+                        "B47": {
+                            "center_wavelength": 660.207,
+                            "bandwidth": 7.61738,
+                            "band_description": "VNIR 47"
+                        },
+                        "B48": {
+                            "center_wavelength": 666.637,
+                            "bandwidth": 7.68669,
+                            "band_description": "VNIR 48"
+                        },
+                        "B49": {
+                            "center_wavelength": 673.131,
+                            "bandwidth": 7.75628,
+                            "band_description": "VNIR 49"
+                        },
+                        "B50": {
+                            "center_wavelength": 679.691,
+                            "bandwidth": 7.8267,
+                            "band_description": "VNIR 50"
+                        },
+                        "B51": {
+                            "center_wavelength": 686.319,
+                            "bandwidth": 7.89853,
+                            "band_description": "VNIR 51"
+                        },
+                        "B52": {
+                            "center_wavelength": 693.014,
+                            "bandwidth": 7.97235,
+                            "band_description": "VNIR 52"
+                        },
+                        "B53": {
+                            "center_wavelength": 699.78,
+                            "bandwidth": 8.04871,
+                            "band_description": "VNIR 53"
+                        },
+                        "B54": {
+                            "center_wavelength": 706.617,
+                            "bandwidth": 8.1281,
+                            "band_description": "VNIR 54"
+                        },
+                        "B55": {
+                            "center_wavelength": 713.524,
+                            "bandwidth": 8.2102,
+                            "band_description": "VNIR 55"
+                        },
+                        "B56": {
+                            "center_wavelength": 720.501,
+                            "bandwidth": 8.29433,
+                            "band_description": "VNIR 56"
+                        },
+                        "B57": {
+                            "center_wavelength": 727.545,
+                            "bandwidth": 8.3798,
+                            "band_description": "VNIR 57"
+                        },
+                        "B58": {
+                            "center_wavelength": 734.654,
+                            "bandwidth": 8.46592,
+                            "band_description": "VNIR 58"
+                        },
+                        "B59": {
+                            "center_wavelength": 741.826,
+                            "bandwidth": 8.552,
+                            "band_description": "VNIR 59"
+                        },
+                        "B60": {
+                            "center_wavelength": 749.06,
+                            "bandwidth": 8.63735,
+                            "band_description": "VNIR 60"
+                        },
+                        "B61": {
+                            "center_wavelength": 756.353,
+                            "bandwidth": 8.72128,
+                            "band_description": "VNIR 61"
+                        },
+                        "B62": {
+                            "center_wavelength": 763.703,
+                            "bandwidth": 8.80311,
+                            "band_description": "VNIR 62"
+                        },
+                        "B63": {
+                            "center_wavelength": 771.108,
+                            "bandwidth": 8.88214,
+                            "band_description": "VNIR 63"
+                        },
+                        "B64": {
+                            "center_wavelength": 778.567,
+                            "bandwidth": 8.95779,
+                            "band_description": "VNIR 64"
+                        },
+                        "B65": {
+                            "center_wavelength": 786.078,
+                            "bandwidth": 9.03034,
+                            "band_description": "VNIR 65"
+                        },
+                        "B66": {
+                            "center_wavelength": 793.639,
+                            "bandwidth": 9.1005,
+                            "band_description": "VNIR 66"
+                        },
+                        "B67": {
+                            "center_wavelength": 801.249,
+                            "bandwidth": 9.16897,
+                            "band_description": "VNIR 67"
+                        },
+                        "B68": {
+                            "center_wavelength": 808.905,
+                            "bandwidth": 9.23646,
+                            "band_description": "VNIR 68"
+                        },
+                        "B69": {
+                            "center_wavelength": 816.608,
+                            "bandwidth": 9.30368,
+                            "band_description": "VNIR 69"
+                        },
+                        "B70": {
+                            "center_wavelength": 824.355,
+                            "bandwidth": 9.37133,
+                            "band_description": "VNIR 70"
+                        },
+                        "B71": {
+                            "center_wavelength": 832.145,
+                            "bandwidth": 9.44012,
+                            "band_description": "VNIR 71"
+                        },
+                        "B72": {
+                            "center_wavelength": 839.976,
+                            "bandwidth": 9.51076,
+                            "band_description": "VNIR 72"
+                        },
+                        "B73": {
+                            "center_wavelength": 847.847,
+                            "bandwidth": 9.58396,
+                            "band_description": "VNIR 73"
+                        },
+                        "B74": {
+                            "center_wavelength": 855.757,
+                            "bandwidth": 9.66032,
+                            "band_description": "VNIR 74"
+                        },
+                        "B75": {
+                            "center_wavelength": 863.703,
+                            "bandwidth": 9.73971,
+                            "band_description": "VNIR 75"
+                        },
+                        "B76": {
+                            "center_wavelength": 871.683,
+                            "bandwidth": 9.82161,
+                            "band_description": "VNIR 76"
+                        },
+                        "B77": {
+                            "center_wavelength": 879.693,
+                            "bandwidth": 9.90551,
+                            "band_description": "VNIR 77"
+                        },
+                        "B78": {
+                            "center_wavelength": 887.729,
+                            "bandwidth": 9.99089,
+                            "band_description": "VNIR 78"
+                        },
+                        "B79": {
+                            "center_wavelength": 895.789,
+                            "bandwidth": 10.0772,
+                            "band_description": "VNIR 79"
+                        },
+                        "B80": {
+                            "center_wavelength": 903.87,
+                            "bandwidth": 10.164,
+                            "band_description": "VNIR 80"
+                        },
+                        "B81": {
+                            "center_wavelength": 911.968,
+                            "bandwidth": 10.2508,
+                            "band_description": "VNIR 81"
+                        },
+                        "B82": {
+                            "center_wavelength": 920.081,
+                            "bandwidth": 10.3369,
+                            "band_description": "VNIR 82"
+                        },
+                        "B83": {
+                            "center_wavelength": 928.204,
+                            "bandwidth": 10.422,
+                            "band_description": "VNIR 83"
+                        },
+                        "B84": {
+                            "center_wavelength": 936.335,
+                            "bandwidth": 10.5054,
+                            "band_description": "VNIR 84"
+                        },
+                        "B85": {
+                            "center_wavelength": 944.47,
+                            "bandwidth": 10.5862,
+                            "band_description": "VNIR 85"
+                        },
+                        "B86": {
+                            "center_wavelength": 952.608,
+                            "bandwidth": 10.6589,
+                            "band_description": "VNIR 86"
+                        },
+                        "B87": {
+                            "center_wavelength": 960.748,
+                            "bandwidth": 10.716,
+                            "band_description": "VNIR 87"
+                        },
+                        "B88": {
+                            "center_wavelength": 968.892,
+                            "bandwidth": 10.75,
+                            "band_description": "VNIR 88"
+                        },
+                        "B89": {
+                            "center_wavelength": 977.037,
+                            "bandwidth": 10.7533,
+                            "band_description": "VNIR 89"
+                        },
+                        "B90": {
+                            "center_wavelength": 985.186,
+                            "bandwidth": 10.7183,
+                            "band_description": "VNIR 90"
+                        },
+                        "B91": {
+                            "center_wavelength": 993.338,
+                            "bandwidth": 10.6375,
+                            "band_description": "VNIR 91"
+                        },
+                        "B92": {
+                            "center_wavelength": 901.961,
+                            "bandwidth": 9.17725,
+                            "band_description": "SWIR 1"
+                        },
+                        "B93": {
+                            "center_wavelength": 911.571,
+                            "bandwidth": 9.31901,
+                            "band_description": "SWIR 2"
+                        },
+                        "B94": {
+                            "center_wavelength": 921.32,
+                            "bandwidth": 9.45441,
+                            "band_description": "SWIR 3"
+                        },
+                        "B95": {
+                            "center_wavelength": 931.203,
+                            "bandwidth": 9.58399,
+                            "band_description": "SWIR 4"
+                        },
+                        "B96": {
+                            "center_wavelength": 941.218,
+                            "bandwidth": 9.7083,
+                            "band_description": "SWIR 5"
+                        },
+                        "B97": {
+                            "center_wavelength": 951.36,
+                            "bandwidth": 9.82789,
+                            "band_description": "SWIR 6"
+                        },
+                        "B98": {
+                            "center_wavelength": 961.628,
+                            "bandwidth": 9.94331,
+                            "band_description": "SWIR 7"
+                        },
+                        "B99": {
+                            "center_wavelength": 972.016,
+                            "bandwidth": 10.0551,
+                            "band_description": "SWIR 8"
+                        },
+                        "B100": {
+                            "center_wavelength": 982.523,
+                            "bandwidth": 10.1638,
+                            "band_description": "SWIR 9"
+                        },
+                        "B101": {
+                            "center_wavelength": 993.144,
+                            "bandwidth": 10.27,
+                            "band_description": "SWIR 10"
+                        },
+                        "B102": {
+                            "center_wavelength": 1003.88,
+                            "bandwidth": 10.3742,
+                            "band_description": "SWIR 11"
+                        },
+                        "B103": {
+                            "center_wavelength": 1014.72,
+                            "bandwidth": 10.4768,
+                            "band_description": "SWIR 12"
+                        },
+                        "B104": {
+                            "center_wavelength": 1025.66,
+                            "bandwidth": 10.5775,
+                            "band_description": "SWIR 13"
+                        },
+                        "B105": {
+                            "center_wavelength": 1036.7,
+                            "bandwidth": 10.6753,
+                            "band_description": "SWIR 14"
+                        },
+                        "B106": {
+                            "center_wavelength": 1047.84,
+                            "bandwidth": 10.769,
+                            "band_description": "SWIR 15"
+                        },
+                        "B107": {
+                            "center_wavelength": 1059.07,
+                            "bandwidth": 10.8578,
+                            "band_description": "SWIR 16"
+                        },
+                        "B108": {
+                            "center_wavelength": 1070.39,
+                            "bandwidth": 10.9405,
+                            "band_description": "SWIR 17"
+                        },
+                        "B109": {
+                            "center_wavelength": 1081.78,
+                            "bandwidth": 11.0162,
+                            "band_description": "SWIR 18"
+                        },
+                        "B110": {
+                            "center_wavelength": 1093.26,
+                            "bandwidth": 11.0839,
+                            "band_description": "SWIR 19"
+                        },
+                        "B111": {
+                            "center_wavelength": 1104.81,
+                            "bandwidth": 11.1437,
+                            "band_description": "SWIR 20"
+                        },
+                        "B112": {
+                            "center_wavelength": 1116.43,
+                            "bandwidth": 11.196,
+                            "band_description": "SWIR 21"
+                        },
+                        "B113": {
+                            "center_wavelength": 1128.1,
+                            "bandwidth": 11.2414,
+                            "band_description": "SWIR 22"
+                        },
+                        "B114": {
+                            "center_wavelength": 1139.84,
+                            "bandwidth": 11.2806,
+                            "band_description": "SWIR 23"
+                        },
+                        "B115": {
+                            "center_wavelength": 1151.62,
+                            "bandwidth": 11.3139,
+                            "band_description": "SWIR 24"
+                        },
+                        "B116": {
+                            "center_wavelength": 1163.44,
+                            "bandwidth": 11.3421,
+                            "band_description": "SWIR 25"
+                        },
+                        "B117": {
+                            "center_wavelength": 1175.3,
+                            "bandwidth": 11.3656,
+                            "band_description": "SWIR 26"
+                        },
+                        "B118": {
+                            "center_wavelength": 1187.2,
+                            "bandwidth": 11.385,
+                            "band_description": "SWIR 27"
+                        },
+                        "B119": {
+                            "center_wavelength": 1199.11,
+                            "bandwidth": 11.4009,
+                            "band_description": "SWIR 28"
+                        },
+                        "B120": {
+                            "center_wavelength": 1211.05,
+                            "bandwidth": 11.4135,
+                            "band_description": "SWIR 29"
+                        },
+                        "B121": {
+                            "center_wavelength": 1223.0,
+                            "bandwidth": 11.4229,
+                            "band_description": "SWIR 30"
+                        },
+                        "B122": {
+                            "center_wavelength": 1234.97,
+                            "bandwidth": 11.4292,
+                            "band_description": "SWIR 31"
+                        },
+                        "B123": {
+                            "center_wavelength": 1246.94,
+                            "bandwidth": 11.4325,
+                            "band_description": "SWIR 32"
+                        },
+                        "B124": {
+                            "center_wavelength": 1258.93,
+                            "bandwidth": 11.4329,
+                            "band_description": "SWIR 33"
+                        },
+                        "B125": {
+                            "center_wavelength": 1270.92,
+                            "bandwidth": 11.4305,
+                            "band_description": "SWIR 34"
+                        },
+                        "B126": {
+                            "center_wavelength": 1282.92,
+                            "bandwidth": 11.4253,
+                            "band_description": "SWIR 35"
+                        },
+                        "B127": {
+                            "center_wavelength": 1294.91,
+                            "bandwidth": 11.4176,
+                            "band_description": "SWIR 36"
+                        },
+                        "B128": {
+                            "center_wavelength": 1306.9,
+                            "bandwidth": 11.4073,
+                            "band_description": "SWIR 37"
+                        },
+                        "B129": {
+                            "center_wavelength": 1318.88,
+                            "bandwidth": 11.3946,
+                            "band_description": "SWIR 38"
+                        },
+                        "B130": {
+                            "center_wavelength": 1330.85,
+                            "bandwidth": 11.3796,
+                            "band_description": "SWIR 39"
+                        },
+                        "B131": {
+                            "center_wavelength": 1342.82,
+                            "bandwidth": 11.3624,
+                            "band_description": "SWIR 40"
+                        },
+                        "B132": {
+                            "center_wavelength": 1354.76,
+                            "bandwidth": 11.343,
+                            "band_description": "SWIR 41"
+                        },
+                        "B133": {
+                            "center_wavelength": 1366.69,
+                            "bandwidth": 11.3215,
+                            "band_description": "SWIR 42"
+                        },
+                        "B134": {
+                            "center_wavelength": 1378.6,
+                            "bandwidth": 11.2981,
+                            "band_description": "SWIR 43"
+                        },
+                        "B135": {
+                            "center_wavelength": 1390.48,
+                            "bandwidth": 11.2728,
+                            "band_description": "SWIR 44"
+                        },
+                        "B136": {
+                            "center_wavelength": 1461.1,
+                            "bandwidth": 11.0876,
+                            "band_description": "SWIR 45"
+                        },
+                        "B137": {
+                            "center_wavelength": 1472.74,
+                            "bandwidth": 11.052,
+                            "band_description": "SWIR 46"
+                        },
+                        "B138": {
+                            "center_wavelength": 1484.34,
+                            "bandwidth": 11.0151,
+                            "band_description": "SWIR 47"
+                        },
+                        "B139": {
+                            "center_wavelength": 1495.89,
+                            "bandwidth": 10.9772,
+                            "band_description": "SWIR 48"
+                        },
+                        "B140": {
+                            "center_wavelength": 1507.4,
+                            "bandwidth": 10.9383,
+                            "band_description": "SWIR 49"
+                        },
+                        "B141": {
+                            "center_wavelength": 1518.87,
+                            "bandwidth": 10.8984,
+                            "band_description": "SWIR 50"
+                        },
+                        "B142": {
+                            "center_wavelength": 1530.29,
+                            "bandwidth": 10.8577,
+                            "band_description": "SWIR 51"
+                        },
+                        "B143": {
+                            "center_wavelength": 1541.67,
+                            "bandwidth": 10.8161,
+                            "band_description": "SWIR 52"
+                        },
+                        "B144": {
+                            "center_wavelength": 1553.01,
+                            "bandwidth": 10.7738,
+                            "band_description": "SWIR 53"
+                        },
+                        "B145": {
+                            "center_wavelength": 1564.3,
+                            "bandwidth": 10.7308,
+                            "band_description": "SWIR 54"
+                        },
+                        "B146": {
+                            "center_wavelength": 1575.55,
+                            "bandwidth": 10.6872,
+                            "band_description": "SWIR 55"
+                        },
+                        "B147": {
+                            "center_wavelength": 1586.76,
+                            "bandwidth": 10.643,
+                            "band_description": "SWIR 56"
+                        },
+                        "B148": {
+                            "center_wavelength": 1597.91,
+                            "bandwidth": 10.5985,
+                            "band_description": "SWIR 57"
+                        },
+                        "B149": {
+                            "center_wavelength": 1609.02,
+                            "bandwidth": 10.5535,
+                            "band_description": "SWIR 58"
+                        },
+                        "B150": {
+                            "center_wavelength": 1620.09,
+                            "bandwidth": 10.5082,
+                            "band_description": "SWIR 59"
+                        },
+                        "B151": {
+                            "center_wavelength": 1631.11,
+                            "bandwidth": 10.4626,
+                            "band_description": "SWIR 60"
+                        },
+                        "B152": {
+                            "center_wavelength": 1642.07,
+                            "bandwidth": 10.4169,
+                            "band_description": "SWIR 61"
+                        },
+                        "B153": {
+                            "center_wavelength": 1653.0,
+                            "bandwidth": 10.371,
+                            "band_description": "SWIR 62"
+                        },
+                        "B154": {
+                            "center_wavelength": 1663.87,
+                            "bandwidth": 10.3251,
+                            "band_description": "SWIR 63"
+                        },
+                        "B155": {
+                            "center_wavelength": 1674.7,
+                            "bandwidth": 10.2793,
+                            "band_description": "SWIR 64"
+                        },
+                        "B156": {
+                            "center_wavelength": 1685.47,
+                            "bandwidth": 10.2335,
+                            "band_description": "SWIR 65"
+                        },
+                        "B157": {
+                            "center_wavelength": 1696.2,
+                            "bandwidth": 10.1879,
+                            "band_description": "SWIR 66"
+                        },
+                        "B158": {
+                            "center_wavelength": 1706.87,
+                            "bandwidth": 10.1425,
+                            "band_description": "SWIR 67"
+                        },
+                        "B159": {
+                            "center_wavelength": 1717.5,
+                            "bandwidth": 10.0974,
+                            "band_description": "SWIR 68"
+                        },
+                        "B160": {
+                            "center_wavelength": 1728.08,
+                            "bandwidth": 10.0525,
+                            "band_description": "SWIR 69"
+                        },
+                        "B161": {
+                            "center_wavelength": 1738.6,
+                            "bandwidth": 10.0079,
+                            "band_description": "SWIR 70"
+                        },
+                        "B162": {
+                            "center_wavelength": 1749.08,
+                            "bandwidth": 9.96359,
+                            "band_description": "SWIR 71"
+                        },
+                        "B163": {
+                            "center_wavelength": 1759.51,
+                            "bandwidth": 9.91949,
+                            "band_description": "SWIR 72"
+                        },
+                        "B164": {
+                            "center_wavelength": 1939.14,
+                            "bandwidth": 9.16572,
+                            "band_description": "SWIR 73"
+                        },
+                        "B165": {
+                            "center_wavelength": 1948.69,
+                            "bandwidth": 9.12592,
+                            "band_description": "SWIR 74"
+                        },
+                        "B166": {
+                            "center_wavelength": 1958.2,
+                            "bandwidth": 9.08633,
+                            "band_description": "SWIR 75"
+                        },
+                        "B167": {
+                            "center_wavelength": 1967.66,
+                            "bandwidth": 9.04694,
+                            "band_description": "SWIR 76"
+                        },
+                        "B168": {
+                            "center_wavelength": 1977.08,
+                            "bandwidth": 9.00775,
+                            "band_description": "SWIR 77"
+                        },
+                        "B169": {
+                            "center_wavelength": 1986.45,
+                            "bandwidth": 8.96875,
+                            "band_description": "SWIR 78"
+                        },
+                        "B170": {
+                            "center_wavelength": 1995.79,
+                            "bandwidth": 8.92995,
+                            "band_description": "SWIR 79"
+                        },
+                        "B171": {
+                            "center_wavelength": 2005.08,
+                            "bandwidth": 8.89134,
+                            "band_description": "SWIR 80"
+                        },
+                        "B172": {
+                            "center_wavelength": 2014.33,
+                            "bandwidth": 8.85292,
+                            "band_description": "SWIR 81"
+                        },
+                        "B173": {
+                            "center_wavelength": 2023.54,
+                            "bandwidth": 8.81469,
+                            "band_description": "SWIR 82"
+                        },
+                        "B174": {
+                            "center_wavelength": 2032.7,
+                            "bandwidth": 8.77665,
+                            "band_description": "SWIR 83"
+                        },
+                        "B175": {
+                            "center_wavelength": 2041.83,
+                            "bandwidth": 8.73878,
+                            "band_description": "SWIR 84"
+                        },
+                        "B176": {
+                            "center_wavelength": 2050.92,
+                            "bandwidth": 8.70111,
+                            "band_description": "SWIR 85"
+                        },
+                        "B177": {
+                            "center_wavelength": 2059.96,
+                            "bandwidth": 8.66361,
+                            "band_description": "SWIR 86"
+                        },
+                        "B178": {
+                            "center_wavelength": 2068.97,
+                            "bandwidth": 8.62632,
+                            "band_description": "SWIR 87"
+                        },
+                        "B179": {
+                            "center_wavelength": 2077.93,
+                            "bandwidth": 8.58923,
+                            "band_description": "SWIR 88"
+                        },
+                        "B180": {
+                            "center_wavelength": 2086.86,
+                            "bandwidth": 8.55236,
+                            "band_description": "SWIR 89"
+                        },
+                        "B181": {
+                            "center_wavelength": 2095.74,
+                            "bandwidth": 8.51572,
+                            "band_description": "SWIR 90"
+                        },
+                        "B182": {
+                            "center_wavelength": 2104.59,
+                            "bandwidth": 8.47932,
+                            "band_description": "SWIR 91"
+                        },
+                        "B183": {
+                            "center_wavelength": 2113.4,
+                            "bandwidth": 8.44317,
+                            "band_description": "SWIR 92"
+                        },
+                        "B184": {
+                            "center_wavelength": 2122.17,
+                            "bandwidth": 8.40728,
+                            "band_description": "SWIR 93"
+                        },
+                        "B185": {
+                            "center_wavelength": 2130.9,
+                            "bandwidth": 8.37166,
+                            "band_description": "SWIR 94"
+                        },
+                        "B186": {
+                            "center_wavelength": 2139.6,
+                            "bandwidth": 8.33632,
+                            "band_description": "SWIR 95"
+                        },
+                        "B187": {
+                            "center_wavelength": 2148.26,
+                            "bandwidth": 8.30128,
+                            "band_description": "SWIR 96"
+                        },
+                        "B188": {
+                            "center_wavelength": 2156.88,
+                            "bandwidth": 8.26653,
+                            "band_description": "SWIR 97"
+                        },
+                        "B189": {
+                            "center_wavelength": 2165.47,
+                            "bandwidth": 8.2321,
+                            "band_description": "SWIR 98"
+                        },
+                        "B190": {
+                            "center_wavelength": 2174.02,
+                            "bandwidth": 8.198,
+                            "band_description": "SWIR 99"
+                        },
+                        "B191": {
+                            "center_wavelength": 2182.53,
+                            "bandwidth": 8.16422,
+                            "band_description": "SWIR 100"
+                        },
+                        "B192": {
+                            "center_wavelength": 2191.01,
+                            "bandwidth": 8.13079,
+                            "band_description": "SWIR 101"
+                        },
+                        "B193": {
+                            "center_wavelength": 2199.45,
+                            "bandwidth": 8.09771,
+                            "band_description": "SWIR 102"
+                        },
+                        "B194": {
+                            "center_wavelength": 2207.86,
+                            "bandwidth": 8.065,
+                            "band_description": "SWIR 103"
+                        },
+                        "B195": {
+                            "center_wavelength": 2216.24,
+                            "bandwidth": 8.03267,
+                            "band_description": "SWIR 104"
+                        },
+                        "B196": {
+                            "center_wavelength": 2224.58,
+                            "bandwidth": 8.00072,
+                            "band_description": "SWIR 105"
+                        },
+                        "B197": {
+                            "center_wavelength": 2232.89,
+                            "bandwidth": 7.96916,
+                            "band_description": "SWIR 106"
+                        },
+                        "B198": {
+                            "center_wavelength": 2241.16,
+                            "bandwidth": 7.93802,
+                            "band_description": "SWIR 107"
+                        },
+                        "B199": {
+                            "center_wavelength": 2249.4,
+                            "bandwidth": 7.90728,
+                            "band_description": "SWIR 108"
+                        },
+                        "B200": {
+                            "center_wavelength": 2257.61,
+                            "bandwidth": 7.87694,
+                            "band_description": "SWIR 109"
+                        },
+                        "B201": {
+                            "center_wavelength": 2265.79,
+                            "bandwidth": 7.84695,
+                            "band_description": "SWIR 110"
+                        },
+                        "B202": {
+                            "center_wavelength": 2273.93,
+                            "bandwidth": 7.81727,
+                            "band_description": "SWIR 111"
+                        },
+                        "B203": {
+                            "center_wavelength": 2282.04,
+                            "bandwidth": 7.78785,
+                            "band_description": "SWIR 112"
+                        },
+                        "B204": {
+                            "center_wavelength": 2290.12,
+                            "bandwidth": 7.75866,
+                            "band_description": "SWIR 113"
+                        },
+                        "B205": {
+                            "center_wavelength": 2298.17,
+                            "bandwidth": 7.72966,
+                            "band_description": "SWIR 114"
+                        },
+                        "B206": {
+                            "center_wavelength": 2306.19,
+                            "bandwidth": 7.70079,
+                            "band_description": "SWIR 115"
+                        },
+                        "B207": {
+                            "center_wavelength": 2314.17,
+                            "bandwidth": 7.67203,
+                            "band_description": "SWIR 116"
+                        },
+                        "B208": {
+                            "center_wavelength": 2322.13,
+                            "bandwidth": 7.64333,
+                            "band_description": "SWIR 117"
+                        },
+                        "B209": {
+                            "center_wavelength": 2330.05,
+                            "bandwidth": 7.61464,
+                            "band_description": "SWIR 118"
+                        },
+                        "B210": {
+                            "center_wavelength": 2337.94,
+                            "bandwidth": 7.58593,
+                            "band_description": "SWIR 119"
+                        },
+                        "B211": {
+                            "center_wavelength": 2345.81,
+                            "bandwidth": 7.55715,
+                            "band_description": "SWIR 120"
+                        },
+                        "B212": {
+                            "center_wavelength": 2353.64,
+                            "bandwidth": 7.52827,
+                            "band_description": "SWIR 121"
+                        },
+                        "B213": {
+                            "center_wavelength": 2361.44,
+                            "bandwidth": 7.49924,
+                            "band_description": "SWIR 122"
+                        },
+                        "B214": {
+                            "center_wavelength": 2369.21,
+                            "bandwidth": 7.47001,
+                            "band_description": "SWIR 123"
+                        },
+                        "B215": {
+                            "center_wavelength": 2376.95,
+                            "bandwidth": 7.44055,
+                            "band_description": "SWIR 124"
+                        },
+                        "B216": {
+                            "center_wavelength": 2384.66,
+                            "bandwidth": 7.41082,
+                            "band_description": "SWIR 125"
+                        },
+                        "B217": {
+                            "center_wavelength": 2392.34,
+                            "bandwidth": 7.38077,
+                            "band_description": "SWIR 126"
+                        },
+                        "B218": {
+                            "center_wavelength": 2400.0,
+                            "bandwidth": 7.35037,
+                            "band_description": "SWIR 127"
+                        },
+                        "B219": {
+                            "center_wavelength": 2407.62,
+                            "bandwidth": 7.31957,
+                            "band_description": "SWIR 128"
+                        },
+                        "B220": {
+                            "center_wavelength": 2415.21,
+                            "bandwidth": 7.28832,
+                            "band_description": "SWIR 129"
+                        },
+                        "B221": {
+                            "center_wavelength": 2422.78,
+                            "bandwidth": 7.25659,
+                            "band_description": "SWIR 130"
+                        },
+                        "B222": {
+                            "center_wavelength": 2430.32,
+                            "bandwidth": 7.22434,
+                            "band_description": "SWIR 131"
+                        },
+                        "B223": {
+                            "center_wavelength": 2437.82,
+                            "bandwidth": 7.19152,
+                            "band_description": "SWIR 132"
+                        },
+                        "B224": {
+                            "center_wavelength": 2445.3,
+                            "bandwidth": 7.1581,
+                            "band_description": "SWIR 133"
+                        }
+                    }
+                },
+                "imaging": {
+                    "swath_width": 30,
+                    "across_fov": 2.63,
+                    "across_ifov": 46.1,
+                    "focal_length": 522.4,
+                    "entrance_pupil": 174,
+                    "fnumber": 3.0,
+                    "gsd": 30
+                },
+                "cross_links": {
+                    "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=964"
+                }
+            },
+            "family": "HSI",
+            "family_members": [],
             "platform_companions": []
         },
         "MODIS_AQUA": {

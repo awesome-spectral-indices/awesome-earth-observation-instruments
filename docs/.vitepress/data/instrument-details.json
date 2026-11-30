@@ -7068,6 +7068,2618 @@
       }
     ]
   },
+  "HSI_ENMAP": {
+    "id": "HSI_ENMAP",
+    "summary": "HSI_ENMAP (Hyperspectral Imager) is an operational hyperspectral instrument operated by DLR on EnMAP. It is associated with a satellite platform and has public data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "HSI_ENMAP"
+      },
+      {
+        "label": "Name",
+        "value": "Hyperspectral Imager"
+      },
+      {
+        "label": "Acronym",
+        "value": "HSI"
+      },
+      {
+        "label": "Type",
+        "value": "hyperspectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "EnMAP"
+      },
+      {
+        "label": "Operator",
+        "value": "DLR"
+      },
+      {
+        "label": "Start date",
+        "value": "2022-04-01"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "public"
+      }
+    ],
+    "timeline": {
+      "name": "Hyperspectral Imager",
+      "acronym": "HSI",
+      "type": "hyperspectral",
+      "status": "operational",
+      "start_date": "2022-04-01",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "224"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "418.416-2445.3 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "5.8022-11.4329 nm"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "B1",
+        "center_wavelength": "418.416",
+        "bandwidth": "6.99561",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 1",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b1 418.416 6.99561   vnir 1  "
+      },
+      {
+        "id": "B2",
+        "center_wavelength": "424.043",
+        "bandwidth": "6.6675",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 2",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b2 424.043 6.6675   vnir 2  "
+      },
+      {
+        "id": "B3",
+        "center_wavelength": "429.457",
+        "bandwidth": "6.42408",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 3",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b3 429.457 6.42408   vnir 3  "
+      },
+      {
+        "id": "B4",
+        "center_wavelength": "434.686",
+        "bandwidth": "6.25124",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 4",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b4 434.686 6.25124   vnir 4  "
+      },
+      {
+        "id": "B5",
+        "center_wavelength": "439.758",
+        "bandwidth": "6.13485",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 5",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b5 439.758 6.13485   vnir 5  "
+      },
+      {
+        "id": "B6",
+        "center_wavelength": "444.699",
+        "bandwidth": "6.06076",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 6",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b6 444.699 6.06076   vnir 6  "
+      },
+      {
+        "id": "B7",
+        "center_wavelength": "449.539",
+        "bandwidth": "6.01486",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 7",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b7 449.539 6.01486   vnir 7  "
+      },
+      {
+        "id": "B8",
+        "center_wavelength": "454.306",
+        "bandwidth": "5.98302",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 8",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b8 454.306 5.98302   vnir 8  "
+      },
+      {
+        "id": "B9",
+        "center_wavelength": "459.031",
+        "bandwidth": "5.95232",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 9",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b9 459.031 5.95232   vnir 9  "
+      },
+      {
+        "id": "B10",
+        "center_wavelength": "463.73",
+        "bandwidth": "5.9199",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 10",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b10 463.73 5.9199   vnir 10  "
+      },
+      {
+        "id": "B11",
+        "center_wavelength": "468.411",
+        "bandwidth": "5.88775",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 11",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b11 468.411 5.88775   vnir 11  "
+      },
+      {
+        "id": "B12",
+        "center_wavelength": "473.08",
+        "bandwidth": "5.8579",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 12",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b12 473.08 5.8579   vnir 12  "
+      },
+      {
+        "id": "B13",
+        "center_wavelength": "477.744",
+        "bandwidth": "5.83239",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 13",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b13 477.744 5.83239   vnir 13  "
+      },
+      {
+        "id": "B14",
+        "center_wavelength": "482.411",
+        "bandwidth": "5.81325",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 14",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b14 482.411 5.81325   vnir 14  "
+      },
+      {
+        "id": "B15",
+        "center_wavelength": "487.087",
+        "bandwidth": "5.8025",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 15",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b15 487.087 5.8025   vnir 15  "
+      },
+      {
+        "id": "B16",
+        "center_wavelength": "491.78",
+        "bandwidth": "5.8022",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 16",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b16 491.78 5.8022   vnir 16  "
+      },
+      {
+        "id": "B17",
+        "center_wavelength": "496.497",
+        "bandwidth": "5.81407",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 17",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b17 496.497 5.81407   vnir 17  "
+      },
+      {
+        "id": "B18",
+        "center_wavelength": "501.243",
+        "bandwidth": "5.83751",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 18",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b18 501.243 5.83751   vnir 18  "
+      },
+      {
+        "id": "B19",
+        "center_wavelength": "506.02",
+        "bandwidth": "5.87076",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 19",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b19 506.02 5.87076   vnir 19  "
+      },
+      {
+        "id": "B20",
+        "center_wavelength": "510.829",
+        "bandwidth": "5.91208",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 20",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b20 510.829 5.91208   vnir 20  "
+      },
+      {
+        "id": "B21",
+        "center_wavelength": "515.672",
+        "bandwidth": "5.95969",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 21",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b21 515.672 5.95969   vnir 21  "
+      },
+      {
+        "id": "B22",
+        "center_wavelength": "520.551",
+        "bandwidth": "6.01183",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 22",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b22 520.551 6.01183   vnir 22  "
+      },
+      {
+        "id": "B23",
+        "center_wavelength": "525.467",
+        "bandwidth": "6.06674",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 23",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b23 525.467 6.06674   vnir 23  "
+      },
+      {
+        "id": "B24",
+        "center_wavelength": "530.424",
+        "bandwidth": "6.12279",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 24",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b24 530.424 6.12279   vnir 24  "
+      },
+      {
+        "id": "B25",
+        "center_wavelength": "535.422",
+        "bandwidth": "6.1794",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 25",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b25 535.422 6.1794   vnir 25  "
+      },
+      {
+        "id": "B26",
+        "center_wavelength": "540.463",
+        "bandwidth": "6.23648",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 26",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b26 540.463 6.23648   vnir 26  "
+      },
+      {
+        "id": "B27",
+        "center_wavelength": "545.551",
+        "bandwidth": "6.29397",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 27",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b27 545.551 6.29397   vnir 27  "
+      },
+      {
+        "id": "B28",
+        "center_wavelength": "550.687",
+        "bandwidth": "6.35179",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 28",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b28 550.687 6.35179   vnir 28  "
+      },
+      {
+        "id": "B29",
+        "center_wavelength": "555.873",
+        "bandwidth": "6.40987",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 29",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b29 555.873 6.40987   vnir 29  "
+      },
+      {
+        "id": "B30",
+        "center_wavelength": "561.112",
+        "bandwidth": "6.46815",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 30",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b30 561.112 6.46815   vnir 30  "
+      },
+      {
+        "id": "B31",
+        "center_wavelength": "566.405",
+        "bandwidth": "6.52654",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 31",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b31 566.405 6.52654   vnir 31  "
+      },
+      {
+        "id": "B32",
+        "center_wavelength": "571.756",
+        "bandwidth": "6.58497",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 32",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b32 571.756 6.58497   vnir 32  "
+      },
+      {
+        "id": "B33",
+        "center_wavelength": "577.166",
+        "bandwidth": "6.64338",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 33",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b33 577.166 6.64338   vnir 33  "
+      },
+      {
+        "id": "B34",
+        "center_wavelength": "582.636",
+        "bandwidth": "6.70177",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 34",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b34 582.636 6.70177   vnir 34  "
+      },
+      {
+        "id": "B35",
+        "center_wavelength": "588.171",
+        "bandwidth": "6.76072",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 35",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b35 588.171 6.76072   vnir 35  "
+      },
+      {
+        "id": "B36",
+        "center_wavelength": "593.773",
+        "bandwidth": "6.82113",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 36",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b36 593.773 6.82113   vnir 36  "
+      },
+      {
+        "id": "B37",
+        "center_wavelength": "599.446",
+        "bandwidth": "6.88388",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 37",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b37 599.446 6.88388   vnir 37  "
+      },
+      {
+        "id": "B38",
+        "center_wavelength": "605.193",
+        "bandwidth": "6.94987",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 38",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b38 605.193 6.94987   vnir 38  "
+      },
+      {
+        "id": "B39",
+        "center_wavelength": "611.017",
+        "bandwidth": "7.01999",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 39",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b39 611.017 7.01999   vnir 39  "
+      },
+      {
+        "id": "B40",
+        "center_wavelength": "616.923",
+        "bandwidth": "7.09511",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 40",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b40 616.923 7.09511   vnir 40  "
+      },
+      {
+        "id": "B41",
+        "center_wavelength": "622.921",
+        "bandwidth": "7.17533",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 41",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b41 622.921 7.17533   vnir 41  "
+      },
+      {
+        "id": "B42",
+        "center_wavelength": "628.987",
+        "bandwidth": "7.25495",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 42",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b42 628.987 7.25495   vnir 42  "
+      },
+      {
+        "id": "B43",
+        "center_wavelength": "635.112",
+        "bandwidth": "7.33145",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 43",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b43 635.112 7.33145   vnir 43  "
+      },
+      {
+        "id": "B44",
+        "center_wavelength": "641.294",
+        "bandwidth": "7.40537",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 44",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b44 641.294 7.40537   vnir 44  "
+      },
+      {
+        "id": "B45",
+        "center_wavelength": "647.537",
+        "bandwidth": "7.47729",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 45",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b45 647.537 7.47729   vnir 45  "
+      },
+      {
+        "id": "B46",
+        "center_wavelength": "653.841",
+        "bandwidth": "7.54777",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 46",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b46 653.841 7.54777   vnir 46  "
+      },
+      {
+        "id": "B47",
+        "center_wavelength": "660.207",
+        "bandwidth": "7.61738",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 47",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b47 660.207 7.61738   vnir 47  "
+      },
+      {
+        "id": "B48",
+        "center_wavelength": "666.637",
+        "bandwidth": "7.68669",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 48",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b48 666.637 7.68669   vnir 48  "
+      },
+      {
+        "id": "B49",
+        "center_wavelength": "673.131",
+        "bandwidth": "7.75628",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 49",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b49 673.131 7.75628   vnir 49  "
+      },
+      {
+        "id": "B50",
+        "center_wavelength": "679.691",
+        "bandwidth": "7.8267",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 50",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b50 679.691 7.8267   vnir 50  "
+      },
+      {
+        "id": "B51",
+        "center_wavelength": "686.319",
+        "bandwidth": "7.89853",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 51",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b51 686.319 7.89853   vnir 51  "
+      },
+      {
+        "id": "B52",
+        "center_wavelength": "693.014",
+        "bandwidth": "7.97235",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 52",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b52 693.014 7.97235   vnir 52  "
+      },
+      {
+        "id": "B53",
+        "center_wavelength": "699.78",
+        "bandwidth": "8.04871",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 53",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b53 699.78 8.04871   vnir 53  "
+      },
+      {
+        "id": "B54",
+        "center_wavelength": "706.617",
+        "bandwidth": "8.1281",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 54",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b54 706.617 8.1281   vnir 54  "
+      },
+      {
+        "id": "B55",
+        "center_wavelength": "713.524",
+        "bandwidth": "8.2102",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 55",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b55 713.524 8.2102   vnir 55  "
+      },
+      {
+        "id": "B56",
+        "center_wavelength": "720.501",
+        "bandwidth": "8.29433",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 56",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b56 720.501 8.29433   vnir 56  "
+      },
+      {
+        "id": "B57",
+        "center_wavelength": "727.545",
+        "bandwidth": "8.3798",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 57",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b57 727.545 8.3798   vnir 57  "
+      },
+      {
+        "id": "B58",
+        "center_wavelength": "734.654",
+        "bandwidth": "8.46592",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 58",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b58 734.654 8.46592   vnir 58  "
+      },
+      {
+        "id": "B59",
+        "center_wavelength": "741.826",
+        "bandwidth": "8.552",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 59",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b59 741.826 8.552   vnir 59  "
+      },
+      {
+        "id": "B60",
+        "center_wavelength": "749.06",
+        "bandwidth": "8.63735",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 60",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b60 749.06 8.63735   vnir 60  "
+      },
+      {
+        "id": "B61",
+        "center_wavelength": "756.353",
+        "bandwidth": "8.72128",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 61",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b61 756.353 8.72128   vnir 61  "
+      },
+      {
+        "id": "B62",
+        "center_wavelength": "763.703",
+        "bandwidth": "8.80311",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 62",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b62 763.703 8.80311   vnir 62  "
+      },
+      {
+        "id": "B63",
+        "center_wavelength": "771.108",
+        "bandwidth": "8.88214",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 63",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b63 771.108 8.88214   vnir 63  "
+      },
+      {
+        "id": "B64",
+        "center_wavelength": "778.567",
+        "bandwidth": "8.95779",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 64",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b64 778.567 8.95779   vnir 64  "
+      },
+      {
+        "id": "B65",
+        "center_wavelength": "786.078",
+        "bandwidth": "9.03034",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 65",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b65 786.078 9.03034   vnir 65  "
+      },
+      {
+        "id": "B66",
+        "center_wavelength": "793.639",
+        "bandwidth": "9.1005",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 66",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b66 793.639 9.1005   vnir 66  "
+      },
+      {
+        "id": "B67",
+        "center_wavelength": "801.249",
+        "bandwidth": "9.16897",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 67",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b67 801.249 9.16897   vnir 67  "
+      },
+      {
+        "id": "B68",
+        "center_wavelength": "808.905",
+        "bandwidth": "9.23646",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 68",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b68 808.905 9.23646   vnir 68  "
+      },
+      {
+        "id": "B69",
+        "center_wavelength": "816.608",
+        "bandwidth": "9.30368",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 69",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b69 816.608 9.30368   vnir 69  "
+      },
+      {
+        "id": "B70",
+        "center_wavelength": "824.355",
+        "bandwidth": "9.37133",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 70",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b70 824.355 9.37133   vnir 70  "
+      },
+      {
+        "id": "B71",
+        "center_wavelength": "832.145",
+        "bandwidth": "9.44012",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 71",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b71 832.145 9.44012   vnir 71  "
+      },
+      {
+        "id": "B72",
+        "center_wavelength": "839.976",
+        "bandwidth": "9.51076",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 72",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b72 839.976 9.51076   vnir 72  "
+      },
+      {
+        "id": "B73",
+        "center_wavelength": "847.847",
+        "bandwidth": "9.58396",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 73",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b73 847.847 9.58396   vnir 73  "
+      },
+      {
+        "id": "B74",
+        "center_wavelength": "855.757",
+        "bandwidth": "9.66032",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 74",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b74 855.757 9.66032   vnir 74  "
+      },
+      {
+        "id": "B75",
+        "center_wavelength": "863.703",
+        "bandwidth": "9.73971",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 75",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b75 863.703 9.73971   vnir 75  "
+      },
+      {
+        "id": "B76",
+        "center_wavelength": "871.683",
+        "bandwidth": "9.82161",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 76",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b76 871.683 9.82161   vnir 76  "
+      },
+      {
+        "id": "B77",
+        "center_wavelength": "879.693",
+        "bandwidth": "9.90551",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 77",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b77 879.693 9.90551   vnir 77  "
+      },
+      {
+        "id": "B78",
+        "center_wavelength": "887.729",
+        "bandwidth": "9.99089",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 78",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b78 887.729 9.99089   vnir 78  "
+      },
+      {
+        "id": "B79",
+        "center_wavelength": "895.789",
+        "bandwidth": "10.0772",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 79",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b79 895.789 10.0772   vnir 79  "
+      },
+      {
+        "id": "B80",
+        "center_wavelength": "903.87",
+        "bandwidth": "10.164",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 80",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b80 903.87 10.164   vnir 80  "
+      },
+      {
+        "id": "B81",
+        "center_wavelength": "911.968",
+        "bandwidth": "10.2508",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 81",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b81 911.968 10.2508   vnir 81  "
+      },
+      {
+        "id": "B82",
+        "center_wavelength": "920.081",
+        "bandwidth": "10.3369",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 82",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b82 920.081 10.3369   vnir 82  "
+      },
+      {
+        "id": "B83",
+        "center_wavelength": "928.204",
+        "bandwidth": "10.422",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 83",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b83 928.204 10.422   vnir 83  "
+      },
+      {
+        "id": "B84",
+        "center_wavelength": "936.335",
+        "bandwidth": "10.5054",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 84",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b84 936.335 10.5054   vnir 84  "
+      },
+      {
+        "id": "B85",
+        "center_wavelength": "944.47",
+        "bandwidth": "10.5862",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 85",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b85 944.47 10.5862   vnir 85  "
+      },
+      {
+        "id": "B86",
+        "center_wavelength": "952.608",
+        "bandwidth": "10.6589",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 86",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b86 952.608 10.6589   vnir 86  "
+      },
+      {
+        "id": "B87",
+        "center_wavelength": "960.748",
+        "bandwidth": "10.716",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 87",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b87 960.748 10.716   vnir 87  "
+      },
+      {
+        "id": "B88",
+        "center_wavelength": "968.892",
+        "bandwidth": "10.75",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 88",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b88 968.892 10.75   vnir 88  "
+      },
+      {
+        "id": "B89",
+        "center_wavelength": "977.037",
+        "bandwidth": "10.7533",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 89",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b89 977.037 10.7533   vnir 89  "
+      },
+      {
+        "id": "B90",
+        "center_wavelength": "985.186",
+        "bandwidth": "10.7183",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 90",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b90 985.186 10.7183   vnir 90  "
+      },
+      {
+        "id": "B91",
+        "center_wavelength": "993.338",
+        "bandwidth": "10.6375",
+        "common_name": "",
+        "gsd": "",
+        "description": "VNIR 91",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b91 993.338 10.6375   vnir 91  "
+      },
+      {
+        "id": "B92",
+        "center_wavelength": "901.961",
+        "bandwidth": "9.17725",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 1",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b92 901.961 9.17725   swir 1  "
+      },
+      {
+        "id": "B93",
+        "center_wavelength": "911.571",
+        "bandwidth": "9.31901",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 2",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b93 911.571 9.31901   swir 2  "
+      },
+      {
+        "id": "B94",
+        "center_wavelength": "921.32",
+        "bandwidth": "9.45441",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 3",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b94 921.32 9.45441   swir 3  "
+      },
+      {
+        "id": "B95",
+        "center_wavelength": "931.203",
+        "bandwidth": "9.58399",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 4",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b95 931.203 9.58399   swir 4  "
+      },
+      {
+        "id": "B96",
+        "center_wavelength": "941.218",
+        "bandwidth": "9.7083",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 5",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b96 941.218 9.7083   swir 5  "
+      },
+      {
+        "id": "B97",
+        "center_wavelength": "951.36",
+        "bandwidth": "9.82789",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 6",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b97 951.36 9.82789   swir 6  "
+      },
+      {
+        "id": "B98",
+        "center_wavelength": "961.628",
+        "bandwidth": "9.94331",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 7",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b98 961.628 9.94331   swir 7  "
+      },
+      {
+        "id": "B99",
+        "center_wavelength": "972.016",
+        "bandwidth": "10.0551",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 8",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b99 972.016 10.0551   swir 8  "
+      },
+      {
+        "id": "B100",
+        "center_wavelength": "982.523",
+        "bandwidth": "10.1638",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 9",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b100 982.523 10.1638   swir 9  "
+      },
+      {
+        "id": "B101",
+        "center_wavelength": "993.144",
+        "bandwidth": "10.27",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 10",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b101 993.144 10.27   swir 10  "
+      },
+      {
+        "id": "B102",
+        "center_wavelength": "1003.88",
+        "bandwidth": "10.3742",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 11",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b102 1003.88 10.3742   swir 11  "
+      },
+      {
+        "id": "B103",
+        "center_wavelength": "1014.72",
+        "bandwidth": "10.4768",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 12",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b103 1014.72 10.4768   swir 12  "
+      },
+      {
+        "id": "B104",
+        "center_wavelength": "1025.66",
+        "bandwidth": "10.5775",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 13",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b104 1025.66 10.5775   swir 13  "
+      },
+      {
+        "id": "B105",
+        "center_wavelength": "1036.7",
+        "bandwidth": "10.6753",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 14",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b105 1036.7 10.6753   swir 14  "
+      },
+      {
+        "id": "B106",
+        "center_wavelength": "1047.84",
+        "bandwidth": "10.769",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 15",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b106 1047.84 10.769   swir 15  "
+      },
+      {
+        "id": "B107",
+        "center_wavelength": "1059.07",
+        "bandwidth": "10.8578",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 16",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b107 1059.07 10.8578   swir 16  "
+      },
+      {
+        "id": "B108",
+        "center_wavelength": "1070.39",
+        "bandwidth": "10.9405",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 17",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b108 1070.39 10.9405   swir 17  "
+      },
+      {
+        "id": "B109",
+        "center_wavelength": "1081.78",
+        "bandwidth": "11.0162",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 18",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b109 1081.78 11.0162   swir 18  "
+      },
+      {
+        "id": "B110",
+        "center_wavelength": "1093.26",
+        "bandwidth": "11.0839",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 19",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b110 1093.26 11.0839   swir 19  "
+      },
+      {
+        "id": "B111",
+        "center_wavelength": "1104.81",
+        "bandwidth": "11.1437",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 20",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b111 1104.81 11.1437   swir 20  "
+      },
+      {
+        "id": "B112",
+        "center_wavelength": "1116.43",
+        "bandwidth": "11.196",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 21",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b112 1116.43 11.196   swir 21  "
+      },
+      {
+        "id": "B113",
+        "center_wavelength": "1128.1",
+        "bandwidth": "11.2414",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 22",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b113 1128.1 11.2414   swir 22  "
+      },
+      {
+        "id": "B114",
+        "center_wavelength": "1139.84",
+        "bandwidth": "11.2806",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 23",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b114 1139.84 11.2806   swir 23  "
+      },
+      {
+        "id": "B115",
+        "center_wavelength": "1151.62",
+        "bandwidth": "11.3139",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 24",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b115 1151.62 11.3139   swir 24  "
+      },
+      {
+        "id": "B116",
+        "center_wavelength": "1163.44",
+        "bandwidth": "11.3421",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 25",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b116 1163.44 11.3421   swir 25  "
+      },
+      {
+        "id": "B117",
+        "center_wavelength": "1175.3",
+        "bandwidth": "11.3656",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 26",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b117 1175.3 11.3656   swir 26  "
+      },
+      {
+        "id": "B118",
+        "center_wavelength": "1187.2",
+        "bandwidth": "11.385",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 27",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b118 1187.2 11.385   swir 27  "
+      },
+      {
+        "id": "B119",
+        "center_wavelength": "1199.11",
+        "bandwidth": "11.4009",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 28",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b119 1199.11 11.4009   swir 28  "
+      },
+      {
+        "id": "B120",
+        "center_wavelength": "1211.05",
+        "bandwidth": "11.4135",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 29",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b120 1211.05 11.4135   swir 29  "
+      },
+      {
+        "id": "B121",
+        "center_wavelength": "1223",
+        "bandwidth": "11.4229",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 30",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b121 1223 11.4229   swir 30  "
+      },
+      {
+        "id": "B122",
+        "center_wavelength": "1234.97",
+        "bandwidth": "11.4292",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 31",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b122 1234.97 11.4292   swir 31  "
+      },
+      {
+        "id": "B123",
+        "center_wavelength": "1246.94",
+        "bandwidth": "11.4325",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 32",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b123 1246.94 11.4325   swir 32  "
+      },
+      {
+        "id": "B124",
+        "center_wavelength": "1258.93",
+        "bandwidth": "11.4329",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 33",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b124 1258.93 11.4329   swir 33  "
+      },
+      {
+        "id": "B125",
+        "center_wavelength": "1270.92",
+        "bandwidth": "11.4305",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 34",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b125 1270.92 11.4305   swir 34  "
+      },
+      {
+        "id": "B126",
+        "center_wavelength": "1282.92",
+        "bandwidth": "11.4253",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 35",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b126 1282.92 11.4253   swir 35  "
+      },
+      {
+        "id": "B127",
+        "center_wavelength": "1294.91",
+        "bandwidth": "11.4176",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 36",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b127 1294.91 11.4176   swir 36  "
+      },
+      {
+        "id": "B128",
+        "center_wavelength": "1306.9",
+        "bandwidth": "11.4073",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 37",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b128 1306.9 11.4073   swir 37  "
+      },
+      {
+        "id": "B129",
+        "center_wavelength": "1318.88",
+        "bandwidth": "11.3946",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 38",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b129 1318.88 11.3946   swir 38  "
+      },
+      {
+        "id": "B130",
+        "center_wavelength": "1330.85",
+        "bandwidth": "11.3796",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 39",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b130 1330.85 11.3796   swir 39  "
+      },
+      {
+        "id": "B131",
+        "center_wavelength": "1342.82",
+        "bandwidth": "11.3624",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 40",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b131 1342.82 11.3624   swir 40  "
+      },
+      {
+        "id": "B132",
+        "center_wavelength": "1354.76",
+        "bandwidth": "11.343",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 41",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b132 1354.76 11.343   swir 41  "
+      },
+      {
+        "id": "B133",
+        "center_wavelength": "1366.69",
+        "bandwidth": "11.3215",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 42",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b133 1366.69 11.3215   swir 42  "
+      },
+      {
+        "id": "B134",
+        "center_wavelength": "1378.6",
+        "bandwidth": "11.2981",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 43",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b134 1378.6 11.2981   swir 43  "
+      },
+      {
+        "id": "B135",
+        "center_wavelength": "1390.48",
+        "bandwidth": "11.2728",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 44",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b135 1390.48 11.2728   swir 44  "
+      },
+      {
+        "id": "B136",
+        "center_wavelength": "1461.1",
+        "bandwidth": "11.0876",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 45",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b136 1461.1 11.0876   swir 45  "
+      },
+      {
+        "id": "B137",
+        "center_wavelength": "1472.74",
+        "bandwidth": "11.052",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 46",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b137 1472.74 11.052   swir 46  "
+      },
+      {
+        "id": "B138",
+        "center_wavelength": "1484.34",
+        "bandwidth": "11.0151",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 47",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b138 1484.34 11.0151   swir 47  "
+      },
+      {
+        "id": "B139",
+        "center_wavelength": "1495.89",
+        "bandwidth": "10.9772",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 48",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b139 1495.89 10.9772   swir 48  "
+      },
+      {
+        "id": "B140",
+        "center_wavelength": "1507.4",
+        "bandwidth": "10.9383",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 49",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b140 1507.4 10.9383   swir 49  "
+      },
+      {
+        "id": "B141",
+        "center_wavelength": "1518.87",
+        "bandwidth": "10.8984",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 50",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b141 1518.87 10.8984   swir 50  "
+      },
+      {
+        "id": "B142",
+        "center_wavelength": "1530.29",
+        "bandwidth": "10.8577",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 51",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b142 1530.29 10.8577   swir 51  "
+      },
+      {
+        "id": "B143",
+        "center_wavelength": "1541.67",
+        "bandwidth": "10.8161",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 52",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b143 1541.67 10.8161   swir 52  "
+      },
+      {
+        "id": "B144",
+        "center_wavelength": "1553.01",
+        "bandwidth": "10.7738",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 53",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b144 1553.01 10.7738   swir 53  "
+      },
+      {
+        "id": "B145",
+        "center_wavelength": "1564.3",
+        "bandwidth": "10.7308",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 54",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b145 1564.3 10.7308   swir 54  "
+      },
+      {
+        "id": "B146",
+        "center_wavelength": "1575.55",
+        "bandwidth": "10.6872",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 55",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b146 1575.55 10.6872   swir 55  "
+      },
+      {
+        "id": "B147",
+        "center_wavelength": "1586.76",
+        "bandwidth": "10.643",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 56",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b147 1586.76 10.643   swir 56  "
+      },
+      {
+        "id": "B148",
+        "center_wavelength": "1597.91",
+        "bandwidth": "10.5985",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 57",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b148 1597.91 10.5985   swir 57  "
+      },
+      {
+        "id": "B149",
+        "center_wavelength": "1609.02",
+        "bandwidth": "10.5535",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 58",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b149 1609.02 10.5535   swir 58  "
+      },
+      {
+        "id": "B150",
+        "center_wavelength": "1620.09",
+        "bandwidth": "10.5082",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 59",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b150 1620.09 10.5082   swir 59  "
+      },
+      {
+        "id": "B151",
+        "center_wavelength": "1631.11",
+        "bandwidth": "10.4626",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 60",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b151 1631.11 10.4626   swir 60  "
+      },
+      {
+        "id": "B152",
+        "center_wavelength": "1642.07",
+        "bandwidth": "10.4169",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 61",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b152 1642.07 10.4169   swir 61  "
+      },
+      {
+        "id": "B153",
+        "center_wavelength": "1653",
+        "bandwidth": "10.371",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 62",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b153 1653 10.371   swir 62  "
+      },
+      {
+        "id": "B154",
+        "center_wavelength": "1663.87",
+        "bandwidth": "10.3251",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 63",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b154 1663.87 10.3251   swir 63  "
+      },
+      {
+        "id": "B155",
+        "center_wavelength": "1674.7",
+        "bandwidth": "10.2793",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 64",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b155 1674.7 10.2793   swir 64  "
+      },
+      {
+        "id": "B156",
+        "center_wavelength": "1685.47",
+        "bandwidth": "10.2335",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 65",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b156 1685.47 10.2335   swir 65  "
+      },
+      {
+        "id": "B157",
+        "center_wavelength": "1696.2",
+        "bandwidth": "10.1879",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 66",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b157 1696.2 10.1879   swir 66  "
+      },
+      {
+        "id": "B158",
+        "center_wavelength": "1706.87",
+        "bandwidth": "10.1425",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 67",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b158 1706.87 10.1425   swir 67  "
+      },
+      {
+        "id": "B159",
+        "center_wavelength": "1717.5",
+        "bandwidth": "10.0974",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 68",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b159 1717.5 10.0974   swir 68  "
+      },
+      {
+        "id": "B160",
+        "center_wavelength": "1728.08",
+        "bandwidth": "10.0525",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 69",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b160 1728.08 10.0525   swir 69  "
+      },
+      {
+        "id": "B161",
+        "center_wavelength": "1738.6",
+        "bandwidth": "10.0079",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 70",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b161 1738.6 10.0079   swir 70  "
+      },
+      {
+        "id": "B162",
+        "center_wavelength": "1749.08",
+        "bandwidth": "9.96359",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 71",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b162 1749.08 9.96359   swir 71  "
+      },
+      {
+        "id": "B163",
+        "center_wavelength": "1759.51",
+        "bandwidth": "9.91949",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 72",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b163 1759.51 9.91949   swir 72  "
+      },
+      {
+        "id": "B164",
+        "center_wavelength": "1939.14",
+        "bandwidth": "9.16572",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 73",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b164 1939.14 9.16572   swir 73  "
+      },
+      {
+        "id": "B165",
+        "center_wavelength": "1948.69",
+        "bandwidth": "9.12592",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 74",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b165 1948.69 9.12592   swir 74  "
+      },
+      {
+        "id": "B166",
+        "center_wavelength": "1958.2",
+        "bandwidth": "9.08633",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 75",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b166 1958.2 9.08633   swir 75  "
+      },
+      {
+        "id": "B167",
+        "center_wavelength": "1967.66",
+        "bandwidth": "9.04694",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 76",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b167 1967.66 9.04694   swir 76  "
+      },
+      {
+        "id": "B168",
+        "center_wavelength": "1977.08",
+        "bandwidth": "9.00775",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 77",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b168 1977.08 9.00775   swir 77  "
+      },
+      {
+        "id": "B169",
+        "center_wavelength": "1986.45",
+        "bandwidth": "8.96875",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 78",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b169 1986.45 8.96875   swir 78  "
+      },
+      {
+        "id": "B170",
+        "center_wavelength": "1995.79",
+        "bandwidth": "8.92995",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 79",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b170 1995.79 8.92995   swir 79  "
+      },
+      {
+        "id": "B171",
+        "center_wavelength": "2005.08",
+        "bandwidth": "8.89134",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 80",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b171 2005.08 8.89134   swir 80  "
+      },
+      {
+        "id": "B172",
+        "center_wavelength": "2014.33",
+        "bandwidth": "8.85292",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 81",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b172 2014.33 8.85292   swir 81  "
+      },
+      {
+        "id": "B173",
+        "center_wavelength": "2023.54",
+        "bandwidth": "8.81469",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 82",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b173 2023.54 8.81469   swir 82  "
+      },
+      {
+        "id": "B174",
+        "center_wavelength": "2032.7",
+        "bandwidth": "8.77665",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 83",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b174 2032.7 8.77665   swir 83  "
+      },
+      {
+        "id": "B175",
+        "center_wavelength": "2041.83",
+        "bandwidth": "8.73878",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 84",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b175 2041.83 8.73878   swir 84  "
+      },
+      {
+        "id": "B176",
+        "center_wavelength": "2050.92",
+        "bandwidth": "8.70111",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 85",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b176 2050.92 8.70111   swir 85  "
+      },
+      {
+        "id": "B177",
+        "center_wavelength": "2059.96",
+        "bandwidth": "8.66361",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 86",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b177 2059.96 8.66361   swir 86  "
+      },
+      {
+        "id": "B178",
+        "center_wavelength": "2068.97",
+        "bandwidth": "8.62632",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 87",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b178 2068.97 8.62632   swir 87  "
+      },
+      {
+        "id": "B179",
+        "center_wavelength": "2077.93",
+        "bandwidth": "8.58923",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 88",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b179 2077.93 8.58923   swir 88  "
+      },
+      {
+        "id": "B180",
+        "center_wavelength": "2086.86",
+        "bandwidth": "8.55236",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 89",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b180 2086.86 8.55236   swir 89  "
+      },
+      {
+        "id": "B181",
+        "center_wavelength": "2095.74",
+        "bandwidth": "8.51572",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 90",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b181 2095.74 8.51572   swir 90  "
+      },
+      {
+        "id": "B182",
+        "center_wavelength": "2104.59",
+        "bandwidth": "8.47932",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 91",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b182 2104.59 8.47932   swir 91  "
+      },
+      {
+        "id": "B183",
+        "center_wavelength": "2113.4",
+        "bandwidth": "8.44317",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 92",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b183 2113.4 8.44317   swir 92  "
+      },
+      {
+        "id": "B184",
+        "center_wavelength": "2122.17",
+        "bandwidth": "8.40728",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 93",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b184 2122.17 8.40728   swir 93  "
+      },
+      {
+        "id": "B185",
+        "center_wavelength": "2130.9",
+        "bandwidth": "8.37166",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 94",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b185 2130.9 8.37166   swir 94  "
+      },
+      {
+        "id": "B186",
+        "center_wavelength": "2139.6",
+        "bandwidth": "8.33632",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 95",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b186 2139.6 8.33632   swir 95  "
+      },
+      {
+        "id": "B187",
+        "center_wavelength": "2148.26",
+        "bandwidth": "8.30128",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 96",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b187 2148.26 8.30128   swir 96  "
+      },
+      {
+        "id": "B188",
+        "center_wavelength": "2156.88",
+        "bandwidth": "8.26653",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 97",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b188 2156.88 8.26653   swir 97  "
+      },
+      {
+        "id": "B189",
+        "center_wavelength": "2165.47",
+        "bandwidth": "8.2321",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 98",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b189 2165.47 8.2321   swir 98  "
+      },
+      {
+        "id": "B190",
+        "center_wavelength": "2174.02",
+        "bandwidth": "8.198",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 99",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b190 2174.02 8.198   swir 99  "
+      },
+      {
+        "id": "B191",
+        "center_wavelength": "2182.53",
+        "bandwidth": "8.16422",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 100",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b191 2182.53 8.16422   swir 100  "
+      },
+      {
+        "id": "B192",
+        "center_wavelength": "2191.01",
+        "bandwidth": "8.13079",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 101",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b192 2191.01 8.13079   swir 101  "
+      },
+      {
+        "id": "B193",
+        "center_wavelength": "2199.45",
+        "bandwidth": "8.09771",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 102",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b193 2199.45 8.09771   swir 102  "
+      },
+      {
+        "id": "B194",
+        "center_wavelength": "2207.86",
+        "bandwidth": "8.065",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 103",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b194 2207.86 8.065   swir 103  "
+      },
+      {
+        "id": "B195",
+        "center_wavelength": "2216.24",
+        "bandwidth": "8.03267",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 104",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b195 2216.24 8.03267   swir 104  "
+      },
+      {
+        "id": "B196",
+        "center_wavelength": "2224.58",
+        "bandwidth": "8.00072",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 105",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b196 2224.58 8.00072   swir 105  "
+      },
+      {
+        "id": "B197",
+        "center_wavelength": "2232.89",
+        "bandwidth": "7.96916",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 106",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b197 2232.89 7.96916   swir 106  "
+      },
+      {
+        "id": "B198",
+        "center_wavelength": "2241.16",
+        "bandwidth": "7.93802",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 107",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b198 2241.16 7.93802   swir 107  "
+      },
+      {
+        "id": "B199",
+        "center_wavelength": "2249.4",
+        "bandwidth": "7.90728",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 108",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b199 2249.4 7.90728   swir 108  "
+      },
+      {
+        "id": "B200",
+        "center_wavelength": "2257.61",
+        "bandwidth": "7.87694",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 109",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b200 2257.61 7.87694   swir 109  "
+      },
+      {
+        "id": "B201",
+        "center_wavelength": "2265.79",
+        "bandwidth": "7.84695",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 110",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b201 2265.79 7.84695   swir 110  "
+      },
+      {
+        "id": "B202",
+        "center_wavelength": "2273.93",
+        "bandwidth": "7.81727",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 111",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b202 2273.93 7.81727   swir 111  "
+      },
+      {
+        "id": "B203",
+        "center_wavelength": "2282.04",
+        "bandwidth": "7.78785",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 112",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b203 2282.04 7.78785   swir 112  "
+      },
+      {
+        "id": "B204",
+        "center_wavelength": "2290.12",
+        "bandwidth": "7.75866",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 113",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b204 2290.12 7.75866   swir 113  "
+      },
+      {
+        "id": "B205",
+        "center_wavelength": "2298.17",
+        "bandwidth": "7.72966",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 114",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b205 2298.17 7.72966   swir 114  "
+      },
+      {
+        "id": "B206",
+        "center_wavelength": "2306.19",
+        "bandwidth": "7.70079",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 115",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b206 2306.19 7.70079   swir 115  "
+      },
+      {
+        "id": "B207",
+        "center_wavelength": "2314.17",
+        "bandwidth": "7.67203",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 116",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b207 2314.17 7.67203   swir 116  "
+      },
+      {
+        "id": "B208",
+        "center_wavelength": "2322.13",
+        "bandwidth": "7.64333",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 117",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b208 2322.13 7.64333   swir 117  "
+      },
+      {
+        "id": "B209",
+        "center_wavelength": "2330.05",
+        "bandwidth": "7.61464",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 118",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b209 2330.05 7.61464   swir 118  "
+      },
+      {
+        "id": "B210",
+        "center_wavelength": "2337.94",
+        "bandwidth": "7.58593",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 119",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b210 2337.94 7.58593   swir 119  "
+      },
+      {
+        "id": "B211",
+        "center_wavelength": "2345.81",
+        "bandwidth": "7.55715",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 120",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b211 2345.81 7.55715   swir 120  "
+      },
+      {
+        "id": "B212",
+        "center_wavelength": "2353.64",
+        "bandwidth": "7.52827",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 121",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b212 2353.64 7.52827   swir 121  "
+      },
+      {
+        "id": "B213",
+        "center_wavelength": "2361.44",
+        "bandwidth": "7.49924",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 122",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b213 2361.44 7.49924   swir 122  "
+      },
+      {
+        "id": "B214",
+        "center_wavelength": "2369.21",
+        "bandwidth": "7.47001",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 123",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b214 2369.21 7.47001   swir 123  "
+      },
+      {
+        "id": "B215",
+        "center_wavelength": "2376.95",
+        "bandwidth": "7.44055",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 124",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b215 2376.95 7.44055   swir 124  "
+      },
+      {
+        "id": "B216",
+        "center_wavelength": "2384.66",
+        "bandwidth": "7.41082",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 125",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b216 2384.66 7.41082   swir 125  "
+      },
+      {
+        "id": "B217",
+        "center_wavelength": "2392.34",
+        "bandwidth": "7.38077",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 126",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b217 2392.34 7.38077   swir 126  "
+      },
+      {
+        "id": "B218",
+        "center_wavelength": "2400",
+        "bandwidth": "7.35037",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 127",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b218 2400 7.35037   swir 127  "
+      },
+      {
+        "id": "B219",
+        "center_wavelength": "2407.62",
+        "bandwidth": "7.31957",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 128",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b219 2407.62 7.31957   swir 128  "
+      },
+      {
+        "id": "B220",
+        "center_wavelength": "2415.21",
+        "bandwidth": "7.28832",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 129",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b220 2415.21 7.28832   swir 129  "
+      },
+      {
+        "id": "B221",
+        "center_wavelength": "2422.78",
+        "bandwidth": "7.25659",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 130",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b221 2422.78 7.25659   swir 130  "
+      },
+      {
+        "id": "B222",
+        "center_wavelength": "2430.32",
+        "bandwidth": "7.22434",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 131",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b222 2430.32 7.22434   swir 131  "
+      },
+      {
+        "id": "B223",
+        "center_wavelength": "2437.82",
+        "bandwidth": "7.19152",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 132",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b223 2437.82 7.19152   swir 132  "
+      },
+      {
+        "id": "B224",
+        "center_wavelength": "2445.3",
+        "bandwidth": "7.1581",
+        "common_name": "",
+        "gsd": "",
+        "description": "SWIR 133",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b224 2445.3 7.1581   swir 133  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Across Fov",
+        "value": "2.63"
+      },
+      {
+        "label": "Across Ifov",
+        "value": "46.1"
+      },
+      {
+        "label": "Entrance Pupil",
+        "value": "174"
+      },
+      {
+        "label": "Fnumber",
+        "value": "3"
+      },
+      {
+        "label": "Focal Length",
+        "value": "522.4"
+      },
+      {
+        "label": "Gsd",
+        "value": "30"
+      },
+      {
+        "label": "Swath Width",
+        "value": "30"
+      }
+    ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=964"
+      }
+    ],
+    "related": [],
+    "data_links": [
+      {
+        "url": "https://planning.enmap.org/"
+      },
+      {
+        "url": "https://eoweb.dlr.de/"
+      },
+      {
+        "url": "https://geoservice.dlr.de/web/datasets/enmap"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://www.enmap.org/mission/"
+      },
+      {
+        "url": "https://www.enmap.org/data/doc/EnMAP_Specs.pdf"
+      },
+      {
+        "url": "https://www.enmap.org/data/doc/EnMAP_Spectral_Bands_update.xlsx"
+      },
+      {
+        "url": "https://www.enmap.org/data/doc/EN-PCV-ICD-2009-2_HSI_Product_Specification_Level1_Level2.pdf"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.rse.2024.114379"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.rse.2023.113632"
+      }
+    ]
+  },
   "MODIS_AQUA": {
     "id": "MODIS_AQUA",
     "summary": "MODIS_AQUA (Moderate Resolution Imaging Spectroradiometer) is an operational multispectral instrument operated by NASA on Aqua. It is associated with a satellite platform and has public data availability.",

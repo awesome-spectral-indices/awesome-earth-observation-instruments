@@ -651,6 +651,43 @@
     "search_text": "hrv_spot3 high resolution visible hrv spot-3 satellite multispectral cnes 1993-09-26 retired public https://github.com/davemlz https://earth.esa.int/eogateway/missions/spot-3 https://cnes.fr/en/projects/spot https://cnes.fr/projets/spot/instruments https://regards.cnes.fr/html/swh/satellites_en.html https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=19 https://space.oscar.wmo.int/instruments/view/hrv https://space.oscar.wmo.int/satellites/view/spot_3"
   },
   {
+    "id": "HSI_ENMAP",
+    "name": "Hyperspectral Imager",
+    "acronym": "HSI",
+    "platform": "EnMAP",
+    "platforms": [
+      "EnMAP"
+    ],
+    "platform_type": "satellite",
+    "type": "hyperspectral",
+    "operator": "DLR",
+    "operators": [
+      "DLR"
+    ],
+    "start_date": "2022-04-01",
+    "status": "operational",
+    "availability": "public",
+    "contributors": [
+      "https://github.com/davemlz"
+    ],
+    "references": [
+      "https://www.enmap.org/mission/",
+      "https://www.enmap.org/data/doc/EnMAP_Specs.pdf",
+      "https://www.enmap.org/data/doc/EnMAP_Spectral_Bands_update.xlsx",
+      "https://www.enmap.org/data/doc/EN-PCV-ICD-2009-2_HSI_Product_Specification_Level1_Level2.pdf",
+      "https://doi.org/10.1016/j.rse.2024.114379",
+      "https://doi.org/10.1016/j.rse.2023.113632"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [
+      "ceos"
+    ],
+    "href": "/instruments/HSI_ENMAP",
+    "search_text": "hsi_enmap hyperspectral imager hsi enmap satellite hyperspectral dlr 2022-04-01 operational public https://github.com/davemlz https://www.enmap.org/mission/ https://www.enmap.org/data/doc/enmap_specs.pdf https://www.enmap.org/data/doc/enmap_spectral_bands_update.xlsx https://www.enmap.org/data/doc/en-pcv-icd-2009-2_hsi_product_specification_level1_level2.pdf https://doi.org/10.1016/j.rse.2024.114379 https://doi.org/10.1016/j.rse.2023.113632"
+  },
+  {
     "id": "MODIS_AQUA",
     "name": "Moderate Resolution Imaging Spectroradiometer",
     "acronym": "MODIS",

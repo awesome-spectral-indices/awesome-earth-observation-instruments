@@ -1,0 +1,52 @@
+id: HSI_ENMAP
+name: Hyperspectral Imager
+acronym: HSI
+type: hyperspectral
+platform_type: satellite
+platform:
+  - EnMAP
+operator:
+  - DLR
+start_date: 2022-04-01
+status: operational
+availability: public
+contributors:
+  - "https://github.com/davemlz"
+references:
+  - "https://www.enmap.org/mission/"
+  - "https://www.enmap.org/data/doc/EnMAP_Specs.pdf"
+  - "https://www.enmap.org/data/doc/EnMAP_Spectral_Bands_update.xlsx"
+  - "https://www.enmap.org/data/doc/EN-PCV-ICD-2009-2_HSI_Product_Specification_Level1_Level2.pdf"
+  - "https://doi.org/10.1016/j.rse.2024.114379"
+  - "https://doi.org/10.1016/j.rse.2023.113632"
+notes: >-
+  The Environmental Mapping and Analysis Program (EnMAP) is a German mission
+  managed by the DLR Space Agency, with GFZ Potsdam as science lead. The HSI is
+  a pushbroom imager with a VNIR and a SWIR prism spectrometer. Routine
+  operations started on 2022-11-02. Band center wavelengths and FWHM come from
+  the official EnMAP spectral bands table (band averages representative of L1B
+  data from March 2023); the values of a specific product are given in its
+  metadata. Data are free of charge for registered users under the EnMAP data
+  license. The IFOV is the official 9.5 arcsec converted to microradians.
+
+data_links:
+  - "https://planning.enmap.org/"
+  - "https://eoweb.dlr.de/"
+  - "https://geoservice.dlr.de/web/datasets/enmap"
+
+extensions:
+
+  spectral:
+    bands: HSI_ENMAP_BANDS.csv
+
+  imaging:
+    swath_width: 30
+    across_fov: 2.63
+    across_ifov: 46.1
+    focal_length: 522.4
+    entrance_pupil: 174
+    fnumber: 3.0
+    gsd: 30
+
+  cross_links:
+    ceos: "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=964"

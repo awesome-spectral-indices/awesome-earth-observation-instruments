@@ -138,6 +138,7 @@ Use the table of contents below to jump directly to available categories and sub
 | Id | Name | Platforms | Status | Earth Engine | Planetary Computer |
 | --- | --- | --- | --- | --- | --- |
 | [EMIT](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/EMIT) | Earth Surface Mineral Dust Source Investigation | ISS | **operational :white_check_mark:** | [:link: link](https://developers.google.com/earth-engine/datasets/catalog/NASA_EMIT_L2A_RFL) |  |
+| [HSI_ENMAP](https://awesome-spectral-indices.github.io/awesome-earth-observation-instruments/instruments/HSI_ENMAP) | Hyperspectral Imager | EnMAP | **operational :white_check_mark:** |  |  |
 
 <a id="catalogue-satellite-radar"></a>
 
