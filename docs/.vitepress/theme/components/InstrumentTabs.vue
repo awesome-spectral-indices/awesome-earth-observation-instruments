@@ -32,6 +32,11 @@ const showSpectral = computed(
   () => !hasRadar.value || Boolean(details[props.instrumentId]?.bands.length)
 )
 
+const SPECTRAL_TABS = new Set(['spectral-comparison', 'bands'])
+const visibleTabs = computed(() =>
+  showSpectral.value ? [...tabs] : tabs.filter((tab) => !SPECTRAL_TABS.has(tab.id))
+)
+
 const activeTab = ref<(typeof tabs)[number]['id']>('characteristics')
 const tabButtons = ref<HTMLButtonElement[]>([])
 
@@ -39,7 +44,7 @@ function selectTab(tabId: (typeof tabs)[number]['id'], focus = false) {
   activeTab.value = tabId
 
   if (focus) {
-    const index = tabs.findIndex((tab) => tab.id === tabId)
+    const index = visibleTabs.value.findIndex((tab) => tab.id === tabId)
     tabButtons.value[index]?.focus()
   }
 }
@@ -47,15 +52,16 @@ function selectTab(tabId: (typeof tabs)[number]['id'], focus = false) {
 function handleKeydown(event: KeyboardEvent, index: number) {
   let nextIndex: number | null = null
 
-  if (event.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length
-  if (event.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length
+  const count = visibleTabs.value.length
+  if (event.key === 'ArrowRight') nextIndex = (index + 1) % count
+  if (event.key === 'ArrowLeft') nextIndex = (index - 1 + count) % count
   if (event.key === 'Home') nextIndex = 0
-  if (event.key === 'End') nextIndex = tabs.length - 1
+  if (event.key === 'End') nextIndex = count - 1
 
   if (nextIndex === null) return
 
   event.preventDefault()
-  selectTab(tabs[nextIndex].id, true)
+  selectTab(visibleTabs.value[nextIndex].id, true)
 }
 </script>
 
@@ -63,7 +69,7 @@ function handleKeydown(event: KeyboardEvent, index: number) {
   <div class="instrument-tabs">
     <div class="tab-list" role="tablist" aria-label="Instrument information">
       <button
-        v-for="(tab, index) in tabs"
+        v-for="(tab, index) in visibleTabs"
         :id="`instrument-tab-${tab.id}`"
         :key="tab.id"
         :ref="(element) => { if (element) tabButtons[index] = element as HTMLButtonElement }"
@@ -115,6 +121,7 @@ function handleKeydown(event: KeyboardEvent, index: number) {
     </section>
 
     <section
+      v-if="showSpectral"
       v-show="activeTab === 'spectral-comparison'"
       id="instrument-panel-spectral-comparison"
       role="tabpanel"
@@ -126,6 +133,7 @@ function handleKeydown(event: KeyboardEvent, index: number) {
     </section>
 
     <section
+      v-if="showSpectral"
       v-show="activeTab === 'bands'"
       id="instrument-panel-bands"
       role="tabpanel"
