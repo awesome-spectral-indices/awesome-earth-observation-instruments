@@ -50,11 +50,11 @@ metadata = {
     "availability": instrument.availability,
 }
 
-# Get the bands as a pandas DataFrame (returns None if it is not available)
-instrument.bands()
+# Get the radar frequencies as a pandas DataFrame
+instrument.frequencies()
 
-# Get the Spectral Response Function as a pandas DataFrame (returns None if it is not available)
-instrument.srf()
+# Get the acquisition modes as a pandas DataFrame
+instrument.radar_modes()
 
 # Check the available extensions
 print(instrument.extension_names)

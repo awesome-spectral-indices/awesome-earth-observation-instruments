@@ -319,46 +319,65 @@ def render_notes(instrument: dict[str, Any]) -> str:
     return "\n".join(lines)
 
 
-def render_xeo_example(instrument_id: Any) -> str:
+def render_xeo_example(instrument: dict[str, Any]) -> str:
     """Render a Python example for exploring the instrument with xeo."""
 
-    return "\n".join(
-        [
-            "## Explore it with `xeo`",
-            "",
-            "```python",
-            "import xeo",
-            "",
-            f"instrument = xeo.instruments.{text_value(instrument_id)}",
-            "",
-            "# Extract metadata",
-            "metadata = {",
-            '    "id": instrument.id,',
-            '    "name": instrument.name,',
-            '    "acronym": instrument.acronym,',
-            '    "type": instrument.type,',
-            '    "platform_type": instrument.platform_type,',
-            '    "platform": instrument.platform,',
-            '    "operator": instrument.operator,',
-            '    "start_date": instrument.start_date,',
-            '    "end_date": instrument.end_date,',
-            '    "status": instrument.status,',
-            '    "availability": instrument.availability,',
-            "}",
-            "",
+    instrument_id = text_value(instrument.get("id", ""))
+    extensions = instrument.get("extensions") or {}
+    has_radar = "radar" in extensions
+    # Radar-only instruments have no spectral data, so only show the radar methods.
+    show_spectral = "spectral" in extensions or not has_radar
+
+    lines = [
+        "## Explore it with `xeo`",
+        "",
+        "```python",
+        "import xeo",
+        "",
+        f"instrument = xeo.instruments.{instrument_id}",
+        "",
+        "# Extract metadata",
+        "metadata = {",
+        '    "id": instrument.id,',
+        '    "name": instrument.name,',
+        '    "acronym": instrument.acronym,',
+        '    "type": instrument.type,',
+        '    "platform_type": instrument.platform_type,',
+        '    "platform": instrument.platform,',
+        '    "operator": instrument.operator,',
+        '    "start_date": instrument.start_date,',
+        '    "end_date": instrument.end_date,',
+        '    "status": instrument.status,',
+        '    "availability": instrument.availability,',
+        "}",
+        "",
+    ]
+    if show_spectral:
+        lines += [
             "# Get the bands as a pandas DataFrame (returns None if it is not available)",
             "instrument.bands()",
             "",
             "# Get the Spectral Response Function as a pandas DataFrame (returns None if it is not available)",
             "instrument.srf()",
             "",
-            "# Check the available extensions",
-            "print(instrument.extension_names)",
-            "for name, extension in instrument.extensions.items():",
-            '    print(name, "->", list(extension))',
-            "```",
         ]
-    )
+    if has_radar:
+        lines += [
+            "# Get the radar frequencies as a pandas DataFrame",
+            "instrument.frequencies()",
+            "",
+            "# Get the acquisition modes as a pandas DataFrame",
+            "instrument.radar_modes()",
+            "",
+        ]
+    lines += [
+        "# Check the available extensions",
+        "print(instrument.extension_names)",
+        "for name, extension in instrument.extensions.items():",
+        '    print(name, "->", list(extension))',
+        "```",
+    ]
+    return "\n".join(lines)
 
 
 def render_instrument_page(instrument: dict[str, Any]) -> str:
@@ -372,7 +391,7 @@ def render_instrument_page(instrument: dict[str, Any]) -> str:
         f'<InstrumentSection instrument-id="{instrument_id}" section="summary" />',
         render_notes(instrument),
         f'<InstrumentTabs instrument-id="{instrument_id}" />',
-        render_xeo_example(instrument_id),
+        render_xeo_example(instrument),
     ]
     return "\n\n".join(section for section in sections if section).rstrip() + "\n"
 

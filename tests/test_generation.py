@@ -395,3 +395,15 @@ def test_radar_extension_is_valid(tmp_path: Path) -> None:
 def test_invalid_radar_extensions_are_rejected(tmp_path: Path, changes: dict) -> None:
     with pytest.raises(ValidationError):
         validate_instrument(write_instrument(tmp_path, **changes))
+
+
+def test_xeo_example_matches_the_instrument_extensions() -> None:
+    from vitepress import render_xeo_example
+
+    radar = render_xeo_example({"id": "R", "extensions": {"radar": {}}})
+    spectral = render_xeo_example({"id": "S", "extensions": {"spectral": {}}})
+    core_only = render_xeo_example({"id": "C"})
+
+    assert "radar_modes()" in radar and "bands()" not in radar
+    assert "bands()" in spectral and "radar_modes()" not in spectral
+    assert "bands()" in core_only and "radar_modes()" not in core_only
