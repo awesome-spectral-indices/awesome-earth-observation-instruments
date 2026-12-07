@@ -1,7 +1,7 @@
 {
     "name": "Awesome Earth Observation Instruments",
     "version": "0.4.0",
-    "updated": "2026-11-30T15:26:37Z",
+    "updated": "2026-12-07T13:09:56Z",
     "link": "https://github.com/awesome-spectral-indices/awesome-earth-observation-instruments/raw/refs/heads/main/catalogue/catalogue.json",
     "instruments": {
         "ALTUMAL04_lte_MICASENSE": {
@@ -7543,6 +7543,167 @@
                 "HYC_PRISMA"
             ]
         },
+        "PMS2_GF2": {
+            "id": "PMS2_GF2",
+            "name": "Panchromatic and Multispectral Camera 2",
+            "acronym": "PMS-2",
+            "family": "PMS",
+            "type": "multispectral",
+            "platform_type": "satellite",
+            "platform": [
+                "Gaofen-2"
+            ],
+            "operator": [
+                "CNSA",
+                "CRESDA"
+            ],
+            "start_date": "2014-08-19",
+            "status": "operational",
+            "availability": "private",
+            "contributors": [
+                "https://github.com/OscarPellicer"
+            ],
+            "references": [
+                "https://doi.org/10.3133/cir1468",
+                "https://www.eoportal.org/satellite-missions/gaofen-2",
+                "https://iafastro.directory/iac/archive/browse/IAC-15/B1/2/28343/",
+                "https://space.oscar.wmo.int/satellites/view/gf_2"
+            ],
+            "notes": "Two identical panchromatic and multispectral cameras (PMS1 and PMS2) are mounted side by side and together cover a 45 km swath. Band limits and nadir GSDs follow the Gaofen-2 sheet of the USGS 2020 JACIE Remote Sensing Satellite Compendium, which rounds them to 0.8 m panchromatic and 3.2 m multispectral; the manufacturer (CAST) gives 0.81 m and 3.24 m. Centre wavelengths and bandwidths are derived from the limits. The two cameras have their own spectral responses, distributed by CRESDA, so no single SRF CSV is included.",
+            "data_links": [
+                "http://www.cnsageo.com/"
+            ],
+            "extensions": {
+                "spectral": {
+                    "bands": {
+                        "PAN": {
+                            "center_wavelength": 675,
+                            "bandwidth": 450,
+                            "band_description": "Panchromatic",
+                            "common_name": "pan",
+                            "gsd": 0.8
+                        },
+                        "B1": {
+                            "center_wavelength": 485,
+                            "bandwidth": 70,
+                            "band_description": "Blue",
+                            "common_name": "blue",
+                            "gsd": 3.2
+                        },
+                        "B2": {
+                            "center_wavelength": 555,
+                            "bandwidth": 70,
+                            "band_description": "Green",
+                            "common_name": "green",
+                            "gsd": 3.2
+                        },
+                        "B3": {
+                            "center_wavelength": 660,
+                            "bandwidth": 60,
+                            "band_description": "Red",
+                            "common_name": "red",
+                            "gsd": 3.2
+                        },
+                        "B4": {
+                            "center_wavelength": 830,
+                            "bandwidth": 120,
+                            "band_description": "Near infrared",
+                            "common_name": "nir08",
+                            "gsd": 3.2
+                        }
+                    }
+                },
+                "imaging": {
+                    "swath_width": 45,
+                    "across_fov": 2.1,
+                    "focal_length": 7800
+                }
+            },
+            "family_members": [
+                "PMS_GF1"
+            ],
+            "platform_companions": []
+        },
+        "PMS_GF1": {
+            "id": "PMS_GF1",
+            "name": "Panchromatic and Multispectral Camera",
+            "acronym": "PMS",
+            "type": "multispectral",
+            "platform_type": "satellite",
+            "platform": [
+                "Gaofen-1"
+            ],
+            "operator": [
+                "CNSA",
+                "CRESDA"
+            ],
+            "start_date": "2013-04-26",
+            "status": "operational",
+            "availability": "private",
+            "contributors": [
+                "https://github.com/OscarPellicer"
+            ],
+            "references": [
+                "https://doi.org/10.3133/cir1468",
+                "https://www.eoportal.org/satellite-missions/gaofen-1",
+                "https://space.oscar.wmo.int/satellites/view/gf_1"
+            ],
+            "notes": "Two identical panchromatic and multispectral cameras (PMS1 and PMS2) are mounted side by side and together cover a 60 km swath. Band limits and nadir GSDs (2 m panchromatic, 8 m multispectral) follow the Gaofen-1 sheet of the USGS 2020 JACIE Remote Sensing Satellite Compendium; centre wavelengths and bandwidths are derived from the limits. The two cameras have their own spectral responses, distributed by CRESDA, so no single SRF CSV is included. The follow-on Gaofen-1 02/03/04 satellites, launched in 2018, carry a camera with the same nominal bands and are not covered by this record.",
+            "data_links": [
+                "http://www.cnsageo.com/"
+            ],
+            "extensions": {
+                "spectral": {
+                    "bands": {
+                        "PAN": {
+                            "center_wavelength": 675,
+                            "bandwidth": 450,
+                            "band_description": "Panchromatic",
+                            "common_name": "pan",
+                            "gsd": 2
+                        },
+                        "B1": {
+                            "center_wavelength": 485,
+                            "bandwidth": 70,
+                            "band_description": "Blue",
+                            "common_name": "blue",
+                            "gsd": 8
+                        },
+                        "B2": {
+                            "center_wavelength": 555,
+                            "bandwidth": 70,
+                            "band_description": "Green",
+                            "common_name": "green",
+                            "gsd": 8
+                        },
+                        "B3": {
+                            "center_wavelength": 660,
+                            "bandwidth": 60,
+                            "band_description": "Red",
+                            "common_name": "red",
+                            "gsd": 8
+                        },
+                        "B4": {
+                            "center_wavelength": 830,
+                            "bandwidth": 120,
+                            "band_description": "Near infrared",
+                            "common_name": "nir08",
+                            "gsd": 8
+                        }
+                    }
+                },
+                "imaging": {
+                    "swath_width": 60
+                }
+            },
+            "family": "PMS",
+            "family_members": [
+                "PMS2_GF2"
+            ],
+            "platform_companions": [
+                "WFV_GF1"
+            ]
+        },
         "REDEDGE3_MICASENSE": {
             "id": "REDEDGE3_MICASENSE",
             "name": "RedEdge-3",
@@ -9283,6 +9444,83 @@
                 "VGT2_SPOT5"
             ],
             "platform_companions": []
+        },
+        "WFV_GF1": {
+            "id": "WFV_GF1",
+            "name": "Wide Field of View Camera",
+            "acronym": "WFV",
+            "type": "multispectral",
+            "platform_type": "satellite",
+            "platform": [
+                "Gaofen-1"
+            ],
+            "operator": [
+                "CNSA",
+                "CRESDA"
+            ],
+            "start_date": "2013-04-26",
+            "status": "operational",
+            "availability": "private",
+            "contributors": [
+                "https://github.com/OscarPellicer"
+            ],
+            "references": [
+                "https://doi.org/10.3133/cir1468",
+                "https://doi.org/10.3133/ofr20211030B",
+                "https://doi.org/10.3390/rs8050411",
+                "https://www.eoportal.org/satellite-missions/gaofen-1",
+                "https://space.oscar.wmo.int/instruments/view/wfv",
+                "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1730"
+            ],
+            "notes": "Four identical wide-field cameras (WFV1 to WFV4), mounted at different across-track angles, together cover an 800 km swath. Band limits and the 16 m nadir GSD follow the Gaofen-1 sheet of the USGS 2020 JACIE Remote Sensing Satellite Compendium and the USGS system characterization report; centre wavelengths and bandwidths are derived from the limits. Each of the four cameras has its own spectral response, distributed by CRESDA, so no single SRF CSV is included. The later Gaofen-6 WFV is a different, eight-band instrument and is not covered by this record.",
+            "data_links": [
+                "http://www.cnsageo.com/"
+            ],
+            "extensions": {
+                "spectral": {
+                    "bands": {
+                        "B1": {
+                            "center_wavelength": 485,
+                            "bandwidth": 70,
+                            "band_description": "Blue",
+                            "common_name": "blue",
+                            "gsd": 16
+                        },
+                        "B2": {
+                            "center_wavelength": 555,
+                            "bandwidth": 70,
+                            "band_description": "Green",
+                            "common_name": "green",
+                            "gsd": 16
+                        },
+                        "B3": {
+                            "center_wavelength": 660,
+                            "bandwidth": 60,
+                            "band_description": "Red",
+                            "common_name": "red",
+                            "gsd": 16
+                        },
+                        "B4": {
+                            "center_wavelength": 830,
+                            "bandwidth": 120,
+                            "band_description": "Near infrared",
+                            "common_name": "nir08",
+                            "gsd": 16
+                        }
+                    }
+                },
+                "imaging": {
+                    "swath_width": 800
+                },
+                "cross_links": {
+                    "ceos": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1730"
+                }
+            },
+            "family": "WFV",
+            "family_members": [],
+            "platform_companions": [
+                "PMS_GF1"
+            ]
         },
         "WV110_WV2": {
             "id": "WV110_WV2",

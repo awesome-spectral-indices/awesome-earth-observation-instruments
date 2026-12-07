@@ -1,0 +1,45 @@
+id: WFV_GF1
+name: Wide Field of View Camera
+acronym: WFV
+type: multispectral
+platform_type: satellite
+platform:
+  - Gaofen-1
+operator:
+  - CNSA
+  - CRESDA
+start_date: 2013-04-26
+status: operational
+availability: private
+contributors:
+  - "https://github.com/OscarPellicer"
+references:
+  - "https://doi.org/10.3133/cir1468"
+  - "https://doi.org/10.3133/ofr20211030B"
+  - "https://doi.org/10.3390/rs8050411"
+  - "https://www.eoportal.org/satellite-missions/gaofen-1"
+  - "https://space.oscar.wmo.int/instruments/view/wfv"
+  - "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1730"
+notes: >-
+  Four identical wide-field cameras (WFV1 to WFV4), mounted at different
+  across-track angles, together cover an 800 km swath. Band limits and the
+  16 m nadir GSD follow the Gaofen-1 sheet of the USGS 2020 JACIE Remote
+  Sensing Satellite Compendium and the USGS system characterization report;
+  centre wavelengths and bandwidths are derived from the limits. Each of the
+  four cameras has its own spectral response, distributed by CRESDA, so no
+  single SRF CSV is included. The later Gaofen-6 WFV is a different, eight-band
+  instrument and is not covered by this record.
+
+data_links:
+  - "http://www.cnsageo.com/"
+
+extensions:
+
+  spectral:
+    bands: WFV_GF1_BANDS.csv
+
+  imaging:
+    swath_width: 800
+
+  cross_links:
+    ceos: "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1730"

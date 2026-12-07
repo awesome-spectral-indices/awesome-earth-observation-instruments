@@ -15303,6 +15303,366 @@
       }
     ]
   },
+  "PMS2_GF2": {
+    "id": "PMS2_GF2",
+    "summary": "PMS2_GF2 (Panchromatic and Multispectral Camera 2) is an operational multispectral instrument operated by CNSA, CRESDA on Gaofen-2. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "PMS2_GF2"
+      },
+      {
+        "label": "Name",
+        "value": "Panchromatic and Multispectral Camera 2"
+      },
+      {
+        "label": "Acronym",
+        "value": "PMS-2"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "Gaofen-2"
+      },
+      {
+        "label": "Operator",
+        "value": "CNSA, CRESDA"
+      },
+      {
+        "label": "Start date",
+        "value": "2014-08-19"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "Panchromatic and Multispectral Camera 2",
+      "acronym": "PMS-2",
+      "type": "multispectral",
+      "status": "operational",
+      "start_date": "2014-08-19",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "5"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "485-830 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "60-450 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "0.8-3.2 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "675",
+        "bandwidth": "450",
+        "common_name": "pan",
+        "gsd": "0.8",
+        "description": "Panchromatic",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 675 450 pan 0.8 panchromatic  "
+      },
+      {
+        "id": "B1",
+        "center_wavelength": "485",
+        "bandwidth": "70",
+        "common_name": "blue",
+        "gsd": "3.2",
+        "description": "Blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b1 485 70 blue 3.2 blue  "
+      },
+      {
+        "id": "B2",
+        "center_wavelength": "555",
+        "bandwidth": "70",
+        "common_name": "green",
+        "gsd": "3.2",
+        "description": "Green",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b2 555 70 green 3.2 green  "
+      },
+      {
+        "id": "B3",
+        "center_wavelength": "660",
+        "bandwidth": "60",
+        "common_name": "red",
+        "gsd": "3.2",
+        "description": "Red",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b3 660 60 red 3.2 red  "
+      },
+      {
+        "id": "B4",
+        "center_wavelength": "830",
+        "bandwidth": "120",
+        "common_name": "nir08",
+        "gsd": "3.2",
+        "description": "Near infrared",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b4 830 120 nir08 3.2 near infrared  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Across Fov",
+        "value": "2.1"
+      },
+      {
+        "label": "Focal Length",
+        "value": "7800"
+      },
+      {
+        "label": "Swath Width",
+        "value": "45"
+      }
+    ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
+    "data_access": [],
+    "external_catalogues": [],
+    "related": [
+      {
+        "id": "PMS_GF1",
+        "name": "Panchromatic and Multispectral Camera",
+        "platform": "Gaofen-1",
+        "href": "/instruments/PMS_GF1",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "http://www.cnsageo.com/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://doi.org/10.3133/cir1468"
+      },
+      {
+        "url": "https://www.eoportal.org/satellite-missions/gaofen-2"
+      },
+      {
+        "url": "https://iafastro.directory/iac/archive/browse/IAC-15/B1/2/28343/"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/gf_2"
+      }
+    ]
+  },
+  "PMS_GF1": {
+    "id": "PMS_GF1",
+    "summary": "PMS_GF1 (Panchromatic and Multispectral Camera) is an operational multispectral instrument operated by CNSA, CRESDA on Gaofen-1. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "PMS_GF1"
+      },
+      {
+        "label": "Name",
+        "value": "Panchromatic and Multispectral Camera"
+      },
+      {
+        "label": "Acronym",
+        "value": "PMS"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "Gaofen-1"
+      },
+      {
+        "label": "Operator",
+        "value": "CNSA, CRESDA"
+      },
+      {
+        "label": "Start date",
+        "value": "2013-04-26"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "Panchromatic and Multispectral Camera",
+      "acronym": "PMS",
+      "type": "multispectral",
+      "status": "operational",
+      "start_date": "2013-04-26",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "5"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "485-830 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "60-450 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "2-8 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "PAN",
+        "center_wavelength": "675",
+        "bandwidth": "450",
+        "common_name": "pan",
+        "gsd": "2",
+        "description": "Panchromatic",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "pan 675 450 pan 2 panchromatic  "
+      },
+      {
+        "id": "B1",
+        "center_wavelength": "485",
+        "bandwidth": "70",
+        "common_name": "blue",
+        "gsd": "8",
+        "description": "Blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b1 485 70 blue 8 blue  "
+      },
+      {
+        "id": "B2",
+        "center_wavelength": "555",
+        "bandwidth": "70",
+        "common_name": "green",
+        "gsd": "8",
+        "description": "Green",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b2 555 70 green 8 green  "
+      },
+      {
+        "id": "B3",
+        "center_wavelength": "660",
+        "bandwidth": "60",
+        "common_name": "red",
+        "gsd": "8",
+        "description": "Red",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b3 660 60 red 8 red  "
+      },
+      {
+        "id": "B4",
+        "center_wavelength": "830",
+        "bandwidth": "120",
+        "common_name": "nir08",
+        "gsd": "8",
+        "description": "Near infrared",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b4 830 120 nir08 8 near infrared  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "60"
+      }
+    ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
+    "data_access": [],
+    "external_catalogues": [],
+    "related": [
+      {
+        "id": "PMS2_GF2",
+        "name": "Panchromatic and Multispectral Camera 2",
+        "platform": "Gaofen-2",
+        "href": "/instruments/PMS2_GF2",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "WFV_GF1",
+        "name": "Wide Field of View Camera",
+        "platform": "Gaofen-1",
+        "href": "/instruments/WFV_GF1",
+        "reason": "same platform"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "http://www.cnsageo.com/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://doi.org/10.3133/cir1468"
+      },
+      {
+        "url": "https://www.eoportal.org/satellite-missions/gaofen-1"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/satellites/view/gf_1"
+      }
+    ]
+  },
   "REDEDGE3_MICASENSE": {
     "id": "REDEDGE3_MICASENSE",
     "summary": "REDEDGE3_MICASENSE (RedEdge-3) is a legacy multispectral instrument operated by MicaSense on UAV. It is associated with a uav platform and has private data availability.",
@@ -19054,6 +19414,180 @@
       },
       {
         "url": "https://developers.google.com/earth-engine/datasets/catalog/VITO_PROBAV_C1_S1_TOC_333M"
+      }
+    ]
+  },
+  "WFV_GF1": {
+    "id": "WFV_GF1",
+    "summary": "WFV_GF1 (Wide Field of View Camera) is an operational multispectral instrument operated by CNSA, CRESDA on Gaofen-1. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "WFV_GF1"
+      },
+      {
+        "label": "Name",
+        "value": "Wide Field of View Camera"
+      },
+      {
+        "label": "Acronym",
+        "value": "WFV"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "Gaofen-1"
+      },
+      {
+        "label": "Operator",
+        "value": "CNSA, CRESDA"
+      },
+      {
+        "label": "Start date",
+        "value": "2013-04-26"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "Wide Field of View Camera",
+      "acronym": "WFV",
+      "type": "multispectral",
+      "status": "operational",
+      "start_date": "2013-04-26",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "4"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "485-830 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "60-120 nm"
+      },
+      {
+        "label": "Ground sampling distance",
+        "value": "16 m"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "B1",
+        "center_wavelength": "485",
+        "bandwidth": "70",
+        "common_name": "blue",
+        "gsd": "16",
+        "description": "Blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b1 485 70 blue 16 blue  "
+      },
+      {
+        "id": "B2",
+        "center_wavelength": "555",
+        "bandwidth": "70",
+        "common_name": "green",
+        "gsd": "16",
+        "description": "Green",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b2 555 70 green 16 green  "
+      },
+      {
+        "id": "B3",
+        "center_wavelength": "660",
+        "bandwidth": "60",
+        "common_name": "red",
+        "gsd": "16",
+        "description": "Red",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b3 660 60 red 16 red  "
+      },
+      {
+        "id": "B4",
+        "center_wavelength": "830",
+        "bandwidth": "120",
+        "common_name": "nir08",
+        "gsd": "16",
+        "description": "Near infrared",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "b4 830 120 nir08 16 near infrared  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Swath Width",
+        "value": "800"
+      }
+    ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
+    "data_access": [],
+    "external_catalogues": [
+      {
+        "label": "CEOS EO Handbook",
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1730"
+      }
+    ],
+    "related": [
+      {
+        "id": "PMS_GF1",
+        "name": "Panchromatic and Multispectral Camera",
+        "platform": "Gaofen-1",
+        "href": "/instruments/PMS_GF1",
+        "reason": "same platform"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "http://www.cnsageo.com/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://doi.org/10.3133/cir1468"
+      },
+      {
+        "url": "https://doi.org/10.3133/ofr20211030B"
+      },
+      {
+        "url": "https://doi.org/10.3390/rs8050411"
+      },
+      {
+        "url": "https://www.eoportal.org/satellite-missions/gaofen-1"
+      },
+      {
+        "url": "https://space.oscar.wmo.int/instruments/view/wfv"
+      },
+      {
+        "url": "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1730"
       }
     ]
   },
