@@ -15303,6 +15303,583 @@
       }
     ]
   },
+  "PS2_PLANETSCOPE": {
+    "id": "PS2_PLANETSCOPE",
+    "summary": "PS2_PLANETSCOPE (Dove Classic Imager) is a retired multispectral instrument operated by Planet Labs PBC on PlanetScope. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "PS2_PLANETSCOPE"
+      },
+      {
+        "label": "Name",
+        "value": "Dove Classic Imager"
+      },
+      {
+        "label": "Acronym",
+        "value": "PS2"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "PlanetScope"
+      },
+      {
+        "label": "Operator",
+        "value": "Planet Labs PBC"
+      },
+      {
+        "label": "Start date",
+        "value": "2014-01-09"
+      },
+      {
+        "label": "End date",
+        "value": "2022-04-29"
+      },
+      {
+        "label": "Status",
+        "value": "retired"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "Dove Classic Imager",
+      "acronym": "PS2",
+      "type": "multispectral",
+      "status": "retired",
+      "start_date": "2014-01-09",
+      "end_date": "2022-04-29"
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "4"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "485-820 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "60-90 nm"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "BLUE",
+        "center_wavelength": "485",
+        "bandwidth": "60",
+        "common_name": "blue",
+        "gsd": "",
+        "description": "Blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "blue 485 60 blue  blue  "
+      },
+      {
+        "id": "GREEN",
+        "center_wavelength": "545",
+        "bandwidth": "90",
+        "common_name": "green",
+        "gsd": "",
+        "description": "Green",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "green 545 90 green  green  "
+      },
+      {
+        "id": "RED",
+        "center_wavelength": "630",
+        "bandwidth": "80",
+        "common_name": "red",
+        "gsd": "",
+        "description": "Red",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red 630 80 red  red  "
+      },
+      {
+        "id": "NIR",
+        "center_wavelength": "820",
+        "bandwidth": "80",
+        "common_name": "nir08",
+        "gsd": "",
+        "description": "Near infrared",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "nir 820 80 nir08  near infrared  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Across Fov",
+        "value": "3"
+      },
+      {
+        "label": "Along Fov",
+        "value": "1"
+      },
+      {
+        "label": "Swath Width",
+        "value": "24"
+      }
+    ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
+    "data_access": [],
+    "external_catalogues": [],
+    "related": [
+      {
+        "id": "PS2_SD_PLANETSCOPE",
+        "name": "Dove-R Imager",
+        "platform": "PlanetScope",
+        "href": "/instruments/PS2_SD_PLANETSCOPE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "PSB_SD_PLANETSCOPE",
+        "name": "SuperDove Imager",
+        "platform": "PlanetScope",
+        "href": "/instruments/PSB_SD_PLANETSCOPE",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://www.planet.com/explorer/"
+      },
+      {
+        "url": "https://docs.planet.com/data/imagery/planetscope/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://planet.widen.net/s/vswqcrm9zw/planet-userdocumentation-psscene-productspec"
+      },
+      {
+        "url": "https://docs.planet.com/data/imagery/planetscope/"
+      },
+      {
+        "url": "https://doi.org/10.3133/ofr20211030C"
+      },
+      {
+        "url": "https://www.eoportal.org/satellite-missions/planet"
+      }
+    ]
+  },
+  "PS2_SD_PLANETSCOPE": {
+    "id": "PS2_SD_PLANETSCOPE",
+    "summary": "PS2_SD_PLANETSCOPE (Dove-R Imager) is a retired multispectral instrument operated by Planet Labs PBC on PlanetScope. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "PS2_SD_PLANETSCOPE"
+      },
+      {
+        "label": "Name",
+        "value": "Dove-R Imager"
+      },
+      {
+        "label": "Acronym",
+        "value": "PS2.SD"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "PlanetScope"
+      },
+      {
+        "label": "Operator",
+        "value": "Planet Labs PBC"
+      },
+      {
+        "label": "Start date",
+        "value": "2018-11-29"
+      },
+      {
+        "label": "End date",
+        "value": "2022-04-22"
+      },
+      {
+        "label": "Status",
+        "value": "retired"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "Dove-R Imager",
+      "acronym": "PS2.SD",
+      "type": "multispectral",
+      "status": "retired",
+      "start_date": "2018-11-29",
+      "end_date": "2022-04-22"
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "4"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "490.5-867 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "32-53 nm"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "BLUE",
+        "center_wavelength": "490.5",
+        "bandwidth": "53",
+        "common_name": "blue",
+        "gsd": "",
+        "description": "Blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "blue 490.5 53 blue  blue  "
+      },
+      {
+        "id": "GREEN",
+        "center_wavelength": "566",
+        "bandwidth": "38",
+        "common_name": "green",
+        "gsd": "",
+        "description": "Green",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "green 566 38 green  green  "
+      },
+      {
+        "id": "RED",
+        "center_wavelength": "666",
+        "bandwidth": "32",
+        "common_name": "red",
+        "gsd": "",
+        "description": "Red",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red 666 32 red  red  "
+      },
+      {
+        "id": "NIR",
+        "center_wavelength": "867",
+        "bandwidth": "42",
+        "common_name": "nir08",
+        "gsd": "",
+        "description": "Near infrared",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "nir 867 42 nir08  near infrared  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Across Fov",
+        "value": "3"
+      },
+      {
+        "label": "Along Fov",
+        "value": "2"
+      },
+      {
+        "label": "Swath Width",
+        "value": "24"
+      }
+    ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
+    "data_access": [],
+    "external_catalogues": [],
+    "related": [
+      {
+        "id": "PS2_PLANETSCOPE",
+        "name": "Dove Classic Imager",
+        "platform": "PlanetScope",
+        "href": "/instruments/PS2_PLANETSCOPE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "PSB_SD_PLANETSCOPE",
+        "name": "SuperDove Imager",
+        "platform": "PlanetScope",
+        "href": "/instruments/PSB_SD_PLANETSCOPE",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://www.planet.com/explorer/"
+      },
+      {
+        "url": "https://docs.planet.com/data/imagery/planetscope/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://planet.widen.net/s/vswqcrm9zw/planet-userdocumentation-psscene-productspec"
+      },
+      {
+        "url": "https://docs.planet.com/data/imagery/planetscope/"
+      },
+      {
+        "url": "https://doi.org/10.3133/ofr20211030D"
+      }
+    ]
+  },
+  "PSB_SD_PLANETSCOPE": {
+    "id": "PSB_SD_PLANETSCOPE",
+    "summary": "PSB_SD_PLANETSCOPE (SuperDove Imager) is an operational multispectral instrument operated by Planet Labs PBC on PlanetScope. It is associated with a satellite platform and has private data availability.",
+    "quick_facts": [
+      {
+        "label": "Instrument id",
+        "value": "PSB_SD_PLANETSCOPE"
+      },
+      {
+        "label": "Name",
+        "value": "SuperDove Imager"
+      },
+      {
+        "label": "Acronym",
+        "value": "PSB.SD"
+      },
+      {
+        "label": "Type",
+        "value": "multispectral"
+      },
+      {
+        "label": "Platform type",
+        "value": "satellite"
+      },
+      {
+        "label": "Platform",
+        "value": "PlanetScope"
+      },
+      {
+        "label": "Operator",
+        "value": "Planet Labs PBC"
+      },
+      {
+        "label": "Start date",
+        "value": "2020-03-15"
+      },
+      {
+        "label": "Status",
+        "value": "operational"
+      },
+      {
+        "label": "Availability",
+        "value": "private"
+      }
+    ],
+    "timeline": {
+      "name": "SuperDove Imager",
+      "acronym": "PSB.SD",
+      "type": "multispectral",
+      "status": "operational",
+      "start_date": "2020-03-15",
+      "end_date": ""
+    },
+    "spectral_summary": [
+      {
+        "label": "Total bands",
+        "value": "8"
+      },
+      {
+        "label": "Wavelength range",
+        "value": "441.5-865 nm"
+      },
+      {
+        "label": "Bandwidth range",
+        "value": "16-50 nm"
+      },
+      {
+        "label": "Spectral response function",
+        "value": "Not available"
+      }
+    ],
+    "bands": [
+      {
+        "id": "COASTAL_BLUE",
+        "center_wavelength": "441.5",
+        "bandwidth": "21",
+        "common_name": "coastal",
+        "gsd": "",
+        "description": "Coastal blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "coastal_blue 441.5 21 coastal  coastal blue  "
+      },
+      {
+        "id": "BLUE",
+        "center_wavelength": "490",
+        "bandwidth": "50",
+        "common_name": "blue",
+        "gsd": "",
+        "description": "Blue",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "blue 490 50 blue  blue  "
+      },
+      {
+        "id": "GREEN_I",
+        "center_wavelength": "531",
+        "bandwidth": "36",
+        "common_name": "green05",
+        "gsd": "",
+        "description": "Green I",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "green_i 531 36 green05  green i  "
+      },
+      {
+        "id": "GREEN",
+        "center_wavelength": "565",
+        "bandwidth": "36",
+        "common_name": "green",
+        "gsd": "",
+        "description": "Green (green II)",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "green 565 36 green  green (green ii)  "
+      },
+      {
+        "id": "YELLOW",
+        "center_wavelength": "610",
+        "bandwidth": "20",
+        "common_name": "yellow",
+        "gsd": "",
+        "description": "Yellow",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "yellow 610 20 yellow  yellow  "
+      },
+      {
+        "id": "RED",
+        "center_wavelength": "665",
+        "bandwidth": "30",
+        "common_name": "red",
+        "gsd": "",
+        "description": "Red",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red 665 30 red  red  "
+      },
+      {
+        "id": "RED_EDGE",
+        "center_wavelength": "705",
+        "bandwidth": "16",
+        "common_name": "rededge071",
+        "gsd": "",
+        "description": "Red edge",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "red_edge 705 16 rededge071  red edge  "
+      },
+      {
+        "id": "NIR",
+        "center_wavelength": "865",
+        "bandwidth": "40",
+        "common_name": "nir08",
+        "gsd": "",
+        "description": "Near infrared",
+        "snr": "",
+        "ne_delta_t": "",
+        "search_text": "nir 865 40 nir08  near infrared  "
+      }
+    ],
+    "imaging": [
+      {
+        "label": "Across Fov",
+        "value": "4"
+      },
+      {
+        "label": "Along Fov",
+        "value": "2.3"
+      },
+      {
+        "label": "Swath Width",
+        "value": "32.5"
+      }
+    ],
+    "radar": {
+      "summary": [],
+      "frequencies": [],
+      "modes": []
+    },
+    "data_access": [],
+    "external_catalogues": [],
+    "related": [
+      {
+        "id": "PS2_PLANETSCOPE",
+        "name": "Dove Classic Imager",
+        "platform": "PlanetScope",
+        "href": "/instruments/PS2_PLANETSCOPE",
+        "reason": "same instrument family"
+      },
+      {
+        "id": "PS2_SD_PLANETSCOPE",
+        "name": "Dove-R Imager",
+        "platform": "PlanetScope",
+        "href": "/instruments/PS2_SD_PLANETSCOPE",
+        "reason": "same instrument family"
+      }
+    ],
+    "data_links": [
+      {
+        "url": "https://www.planet.com/explorer/"
+      },
+      {
+        "url": "https://docs.planet.com/data/imagery/planetscope/"
+      }
+    ],
+    "references": [
+      {
+        "url": "https://planet.widen.net/s/vswqcrm9zw/planet-userdocumentation-psscene-productspec"
+      },
+      {
+        "url": "https://docs.planet.com/data/imagery/planetscope/"
+      },
+      {
+        "url": "https://doi.org/10.3133/ofr20211030F"
+      }
+    ]
+  },
   "REDEDGE3_MICASENSE": {
     "id": "REDEDGE3_MICASENSE",
     "summary": "REDEDGE3_MICASENSE (RedEdge-3) is a legacy multispectral instrument operated by MicaSense on UAV. It is associated with a uav platform and has private data availability.",
