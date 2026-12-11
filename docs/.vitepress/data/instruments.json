@@ -1392,6 +1392,73 @@
     "search_text": "pan_prisma panchromatic camera pan prisma satellite other asi 2019-03-22 operational public https://github.com/davemlz https://www.asi.it/en/earth-science/prisma/ https://www.asi.it/wp-content/uploads/2025/06/sacco_asi_prisma.pdf https://www.asi.it/wp-content/uploads/2021/02/prisma-mission-status-v1f-1.pdf https://earth.esa.int/eogateway/documents/20142/2982981/9_lopintoe_v1.pdf/f78ba4ef-28c5-7d0e-85c9-642f72d6fdbe https://doi.org/10.1016/j.rse.2021.112499"
   },
   {
+    "id": "PMS2_GF2",
+    "name": "Panchromatic and Multispectral Camera 2",
+    "acronym": "PMS-2",
+    "platform": "Gaofen-2",
+    "platforms": [
+      "Gaofen-2"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "CNSA, CRESDA",
+    "operators": [
+      "CNSA",
+      "CRESDA"
+    ],
+    "start_date": "2014-08-19",
+    "status": "operational",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/OscarPellicer"
+    ],
+    "references": [
+      "https://doi.org/10.3133/cir1468",
+      "https://www.eoportal.org/satellite-missions/gaofen-2",
+      "https://iafastro.directory/iac/archive/browse/IAC-15/B1/2/28343/",
+      "https://space.oscar.wmo.int/satellites/view/gf_2"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [],
+    "href": "/instruments/PMS2_GF2",
+    "search_text": "pms2_gf2 panchromatic and multispectral camera 2 pms-2 gaofen-2 satellite multispectral cnsa cresda 2014-08-19 operational private https://github.com/oscarpellicer https://doi.org/10.3133/cir1468 https://www.eoportal.org/satellite-missions/gaofen-2 https://iafastro.directory/iac/archive/browse/iac-15/b1/2/28343/ https://space.oscar.wmo.int/satellites/view/gf_2"
+  },
+  {
+    "id": "PMS_GF1",
+    "name": "Panchromatic and Multispectral Camera",
+    "acronym": "PMS",
+    "platform": "Gaofen-1",
+    "platforms": [
+      "Gaofen-1"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "CNSA, CRESDA",
+    "operators": [
+      "CNSA",
+      "CRESDA"
+    ],
+    "start_date": "2013-04-26",
+    "status": "operational",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/OscarPellicer"
+    ],
+    "references": [
+      "https://doi.org/10.3133/cir1468",
+      "https://www.eoportal.org/satellite-missions/gaofen-1",
+      "https://space.oscar.wmo.int/satellites/view/gf_1"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [],
+    "href": "/instruments/PMS_GF1",
+    "search_text": "pms_gf1 panchromatic and multispectral camera pms gaofen-1 satellite multispectral cnsa cresda 2013-04-26 operational private https://github.com/oscarpellicer https://doi.org/10.3133/cir1468 https://www.eoportal.org/satellite-missions/gaofen-1 https://space.oscar.wmo.int/satellites/view/gf_1"
+  },
+  {
     "id": "REDEDGE3_MICASENSE",
     "name": "RedEdge-3",
     "acronym": "RedEdge-3",
@@ -2012,6 +2079,44 @@
     ],
     "href": "/instruments/VGT3_PROBAV",
     "search_text": "vgt3_probav vegetation vgt-3 proba-v satellite multispectral esa 2013-05-07 retired public https://github.com/davemlz https://earth.esa.int/eogateway/instruments/vegetation-proba-v https://earth.esa.int/eogateway/instruments/vegetation-proba-v/description https://cnes.fr/projets/vegetation https://cnes.fr/projets/vegetation/instruments https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1664 https://proba-v.vgt.vito.be/sites/probavvgt/files/downloads/proba-v_c2_products_user_manual.pdf https://proba-v.vgt.vito.be/en/quality/spectral-response-functions https://proba-v.vgt.vito.be/en/proba-v-ready-close-its-eyes https://developers.google.com/earth-engine/datasets/catalog/vito_probav_c1_s1_toc_333m"
+  },
+  {
+    "id": "WFV_GF1",
+    "name": "Wide Field of View Camera",
+    "acronym": "WFV",
+    "platform": "Gaofen-1",
+    "platforms": [
+      "Gaofen-1"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "CNSA, CRESDA",
+    "operators": [
+      "CNSA",
+      "CRESDA"
+    ],
+    "start_date": "2013-04-26",
+    "status": "operational",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/OscarPellicer"
+    ],
+    "references": [
+      "https://doi.org/10.3133/cir1468",
+      "https://doi.org/10.3133/ofr20211030B",
+      "https://doi.org/10.3390/rs8050411",
+      "https://www.eoportal.org/satellite-missions/gaofen-1",
+      "https://space.oscar.wmo.int/instruments/view/wfv",
+      "https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentID=1730"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [
+      "ceos"
+    ],
+    "href": "/instruments/WFV_GF1",
+    "search_text": "wfv_gf1 wide field of view camera wfv gaofen-1 satellite multispectral cnsa cresda 2013-04-26 operational private https://github.com/oscarpellicer https://doi.org/10.3133/cir1468 https://doi.org/10.3133/ofr20211030b https://doi.org/10.3390/rs8050411 https://www.eoportal.org/satellite-missions/gaofen-1 https://space.oscar.wmo.int/instruments/view/wfv https://database.eohandbook.com/database/instrumentsummary.aspx?instrumentid=1730"
   },
   {
     "id": "WV110_WV2",

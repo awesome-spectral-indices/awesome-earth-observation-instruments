@@ -1,0 +1,43 @@
+id: PMS2_GF2
+name: Panchromatic and Multispectral Camera 2
+acronym: PMS-2
+family: PMS
+type: multispectral
+platform_type: satellite
+platform:
+  - Gaofen-2
+operator:
+  - CNSA
+  - CRESDA
+start_date: 2014-08-19
+status: operational
+availability: private
+contributors:
+  - "https://github.com/OscarPellicer"
+references:
+  - "https://doi.org/10.3133/cir1468"
+  - "https://www.eoportal.org/satellite-missions/gaofen-2"
+  - "https://iafastro.directory/iac/archive/browse/IAC-15/B1/2/28343/"
+  - "https://space.oscar.wmo.int/satellites/view/gf_2"
+notes: >-
+  Two identical panchromatic and multispectral cameras (PMS1 and PMS2) are
+  mounted side by side and together cover a 45 km swath. Band limits and nadir
+  GSDs follow the Gaofen-2 sheet of the USGS 2020 JACIE Remote Sensing
+  Satellite Compendium, which rounds them to 0.8 m panchromatic and 3.2 m
+  multispectral; the manufacturer (CAST) gives 0.81 m and 3.24 m. Centre
+  wavelengths and bandwidths are derived from the limits. The two cameras have
+  their own spectral responses, distributed by CRESDA, so no single SRF CSV is
+  included.
+
+data_links:
+  - "http://www.cnsageo.com/"
+
+extensions:
+
+  spectral:
+    bands: PMS2_GF2_BANDS.csv
+
+  imaging:
+    swath_width: 45
+    across_fov: 2.1
+    focal_length: 7800
