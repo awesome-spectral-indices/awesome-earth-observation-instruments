@@ -1,0 +1,46 @@
+id: PSB_SD_PLANETSCOPE
+name: SuperDove Imager
+acronym: PSB.SD
+family: PlanetScope
+type: multispectral
+platform_type: satellite
+platform:
+  - PlanetScope
+operator:
+  - Planet Labs PBC
+start_date: 2020-03-15
+status: operational
+availability: private
+contributors:
+  - "https://github.com/OscarPellicer"
+references:
+  - "https://planet.widen.net/s/vswqcrm9zw/planet-userdocumentation-psscene-productspec"
+  - "https://docs.planet.com/data/imagery/planetscope/"
+  - "https://doi.org/10.3133/ofr20211030F"
+notes: >-
+  Third-generation PlanetScope sensor (SuperDove), an eight-band frame imager
+  with a butcher-block filter. All PlanetScope imagery acquired since 29 April
+  2022 comes from PSB.SD sensors. Band limits follow Table 2-A of the
+  PlanetScope Product Specifications (June 2026); the Green (green II) lower
+  limit, misprinted there, is 547 nm as on Planet's PlanetScope documentation
+  page. Centre wavelengths and bandwidths are derived from the limits. Planet
+  gives the nadir GSD as 3.7-4.2 m depending on altitude, so no single per-band
+  GSD is recorded; orthorectified products are resampled to 3 m. Planet states
+  that PSB.SD satellites started producing imagery in mid-March 2020 without
+  giving a day, so the start date is nominal. Planet publishes relative
+  spectral responses per satellite through its support site rather than as a
+  single sensor-level table, so no SRF CSV is included.
+
+data_links:
+  - "https://www.planet.com/explorer/"
+  - "https://docs.planet.com/data/imagery/planetscope/"
+
+extensions:
+
+  spectral:
+    bands: PSB_SD_PLANETSCOPE_BANDS.csv
+
+  imaging:
+    swath_width: 32.5
+    across_fov: 4.0
+    along_fov: 2.3

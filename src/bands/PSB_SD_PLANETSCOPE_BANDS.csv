@@ -1,0 +1,9 @@
+band,center_wavelength,bandwidth,band_description,common_name
+COASTAL_BLUE,441.5,21,Coastal blue,coastal
+BLUE,490,50,Blue,blue
+GREEN_I,531,36,Green I,green05
+GREEN,565,36,Green (green II),green
+YELLOW,610,20,Yellow,yellow
+RED,665,30,Red,red
+RED_EDGE,705,16,Red edge,rededge071
+NIR,865,40,Near infrared,nir08

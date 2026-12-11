@@ -1392,6 +1392,103 @@
     "search_text": "pan_prisma panchromatic camera pan prisma satellite other asi 2019-03-22 operational public https://github.com/davemlz https://www.asi.it/en/earth-science/prisma/ https://www.asi.it/wp-content/uploads/2025/06/sacco_asi_prisma.pdf https://www.asi.it/wp-content/uploads/2021/02/prisma-mission-status-v1f-1.pdf https://earth.esa.int/eogateway/documents/20142/2982981/9_lopintoe_v1.pdf/f78ba4ef-28c5-7d0e-85c9-642f72d6fdbe https://doi.org/10.1016/j.rse.2021.112499"
   },
   {
+    "id": "PS2_PLANETSCOPE",
+    "name": "Dove Classic Imager",
+    "acronym": "PS2",
+    "platform": "PlanetScope",
+    "platforms": [
+      "PlanetScope"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "Planet Labs PBC",
+    "operators": [
+      "Planet Labs PBC"
+    ],
+    "start_date": "2014-01-09",
+    "status": "retired",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/OscarPellicer"
+    ],
+    "references": [
+      "https://planet.widen.net/s/vswqcrm9zw/planet-userdocumentation-psscene-productspec",
+      "https://docs.planet.com/data/imagery/planetscope/",
+      "https://doi.org/10.3133/ofr20211030C",
+      "https://www.eoportal.org/satellite-missions/planet"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [],
+    "href": "/instruments/PS2_PLANETSCOPE",
+    "search_text": "ps2_planetscope dove classic imager ps2 planetscope satellite multispectral planet labs pbc 2014-01-09 retired private https://github.com/oscarpellicer https://planet.widen.net/s/vswqcrm9zw/planet-userdocumentation-psscene-productspec https://docs.planet.com/data/imagery/planetscope/ https://doi.org/10.3133/ofr20211030c https://www.eoportal.org/satellite-missions/planet"
+  },
+  {
+    "id": "PS2_SD_PLANETSCOPE",
+    "name": "Dove-R Imager",
+    "acronym": "PS2.SD",
+    "platform": "PlanetScope",
+    "platforms": [
+      "PlanetScope"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "Planet Labs PBC",
+    "operators": [
+      "Planet Labs PBC"
+    ],
+    "start_date": "2018-11-29",
+    "status": "retired",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/OscarPellicer"
+    ],
+    "references": [
+      "https://planet.widen.net/s/vswqcrm9zw/planet-userdocumentation-psscene-productspec",
+      "https://docs.planet.com/data/imagery/planetscope/",
+      "https://doi.org/10.3133/ofr20211030D"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [],
+    "href": "/instruments/PS2_SD_PLANETSCOPE",
+    "search_text": "ps2_sd_planetscope dove-r imager ps2.sd planetscope satellite multispectral planet labs pbc 2018-11-29 retired private https://github.com/oscarpellicer https://planet.widen.net/s/vswqcrm9zw/planet-userdocumentation-psscene-productspec https://docs.planet.com/data/imagery/planetscope/ https://doi.org/10.3133/ofr20211030d"
+  },
+  {
+    "id": "PSB_SD_PLANETSCOPE",
+    "name": "SuperDove Imager",
+    "acronym": "PSB.SD",
+    "platform": "PlanetScope",
+    "platforms": [
+      "PlanetScope"
+    ],
+    "platform_type": "satellite",
+    "type": "multispectral",
+    "operator": "Planet Labs PBC",
+    "operators": [
+      "Planet Labs PBC"
+    ],
+    "start_date": "2020-03-15",
+    "status": "operational",
+    "availability": "private",
+    "contributors": [
+      "https://github.com/OscarPellicer"
+    ],
+    "references": [
+      "https://planet.widen.net/s/vswqcrm9zw/planet-userdocumentation-psscene-productspec",
+      "https://docs.planet.com/data/imagery/planetscope/",
+      "https://doi.org/10.3133/ofr20211030F"
+    ],
+    "has_bands": true,
+    "has_srf": false,
+    "data_access_points": [],
+    "cross_links": [],
+    "href": "/instruments/PSB_SD_PLANETSCOPE",
+    "search_text": "psb_sd_planetscope superdove imager psb.sd planetscope satellite multispectral planet labs pbc 2020-03-15 operational private https://github.com/oscarpellicer https://planet.widen.net/s/vswqcrm9zw/planet-userdocumentation-psscene-productspec https://docs.planet.com/data/imagery/planetscope/ https://doi.org/10.3133/ofr20211030f"
+  },
+  {
     "id": "REDEDGE3_MICASENSE",
     "name": "RedEdge-3",
     "acronym": "RedEdge-3",

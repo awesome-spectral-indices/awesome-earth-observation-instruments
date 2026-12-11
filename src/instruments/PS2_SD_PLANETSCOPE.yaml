@@ -1,0 +1,47 @@
+id: PS2_SD_PLANETSCOPE
+name: Dove-R Imager
+acronym: PS2.SD
+family: PlanetScope
+type: multispectral
+platform_type: satellite
+platform:
+  - PlanetScope
+operator:
+  - Planet Labs PBC
+start_date: 2018-11-29
+end_date: 2022-04-22
+status: retired
+availability: private
+contributors:
+  - "https://github.com/OscarPellicer"
+references:
+  - "https://planet.widen.net/s/vswqcrm9zw/planet-userdocumentation-psscene-productspec"
+  - "https://docs.planet.com/data/imagery/planetscope/"
+  - "https://doi.org/10.3133/ofr20211030D"
+notes: >-
+  Second-generation PlanetScope sensor (Dove-R), a four-band frame imager with
+  a butcher-block filter that places blue, green, red, and NIR stripes along
+  track. Band limits follow Table 2-A of the PlanetScope Product Specifications
+  (June 2026); centre wavelengths and bandwidths are derived from those limits.
+  Planet gives the nadir GSD as 3.0-4.1 m depending on altitude, so no single
+  per-band GSD is recorded; orthorectified products are resampled to 3 m.
+  Planet states that the first PS2.SD satellites were launched in November
+  2018; the start date is Planet's only launch that month (Flock 3r on PSLV-C43).
+  PS2.SD imagery is in the archive from March 2019 (sparsely) to the end date.
+  Planet publishes relative spectral responses per satellite through its
+  support site rather than as a single sensor-level table, so no SRF CSV is
+  included.
+
+data_links:
+  - "https://www.planet.com/explorer/"
+  - "https://docs.planet.com/data/imagery/planetscope/"
+
+extensions:
+
+  spectral:
+    bands: PS2_SD_PLANETSCOPE_BANDS.csv
+
+  imaging:
+    swath_width: 24
+    across_fov: 3.0
+    along_fov: 2.0

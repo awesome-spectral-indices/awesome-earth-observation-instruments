@@ -1,7 +1,7 @@
 {
     "name": "Awesome Earth Observation Instruments",
     "version": "0.4.0",
-    "updated": "2026-11-30T15:26:37Z",
+    "updated": "2026-12-07T13:06:19Z",
     "link": "https://github.com/awesome-spectral-indices/awesome-earth-observation-instruments/raw/refs/heads/main/catalogue/catalogue.json",
     "instruments": {
         "ALTUMAL04_lte_MICASENSE": {
@@ -7542,6 +7542,243 @@
             "platform_companions": [
                 "HYC_PRISMA"
             ]
+        },
+        "PS2_PLANETSCOPE": {
+            "id": "PS2_PLANETSCOPE",
+            "name": "Dove Classic Imager",
+            "acronym": "PS2",
+            "family": "PlanetScope",
+            "type": "multispectral",
+            "platform_type": "satellite",
+            "platform": [
+                "PlanetScope"
+            ],
+            "operator": [
+                "Planet Labs PBC"
+            ],
+            "start_date": "2014-01-09",
+            "end_date": "2022-04-29",
+            "status": "retired",
+            "availability": "private",
+            "contributors": [
+                "https://github.com/OscarPellicer"
+            ],
+            "references": [
+                "https://planet.widen.net/s/vswqcrm9zw/planet-userdocumentation-psscene-productspec",
+                "https://docs.planet.com/data/imagery/planetscope/",
+                "https://doi.org/10.3133/ofr20211030C",
+                "https://www.eoportal.org/satellite-missions/planet"
+            ],
+            "notes": "First-generation PlanetScope sensor (Dove Classic), a four-band frame imager with a split-frame VIS+NIR filter, flown on hundreds of 3U CubeSats. Band limits follow Table 2-A of the PlanetScope Product Specifications (June 2026); centre wavelengths and bandwidths are derived from those limits. Planet gives the nadir GSD as 3.0-4.1 m depending on altitude, so no single per-band GSD is recorded; orthorectified products are resampled to 3 m. The start date is the launch of the first Flock 1 satellites (January 2014); the end date is the last PS2 acquisition in the PlanetScope archive. Planet publishes relative spectral responses per satellite through its support site rather than as a single sensor-level table, so no SRF CSV is included.",
+            "data_links": [
+                "https://www.planet.com/explorer/",
+                "https://docs.planet.com/data/imagery/planetscope/"
+            ],
+            "extensions": {
+                "spectral": {
+                    "bands": {
+                        "BLUE": {
+                            "center_wavelength": 485,
+                            "bandwidth": 60,
+                            "band_description": "Blue",
+                            "common_name": "blue"
+                        },
+                        "GREEN": {
+                            "center_wavelength": 545,
+                            "bandwidth": 90,
+                            "band_description": "Green",
+                            "common_name": "green"
+                        },
+                        "RED": {
+                            "center_wavelength": 630,
+                            "bandwidth": 80,
+                            "band_description": "Red",
+                            "common_name": "red"
+                        },
+                        "NIR": {
+                            "center_wavelength": 820,
+                            "bandwidth": 80,
+                            "band_description": "Near infrared",
+                            "common_name": "nir08"
+                        }
+                    }
+                },
+                "imaging": {
+                    "swath_width": 24,
+                    "across_fov": 3.0,
+                    "along_fov": 1.0
+                }
+            },
+            "family_members": [
+                "PS2_SD_PLANETSCOPE",
+                "PSB_SD_PLANETSCOPE"
+            ],
+            "platform_companions": []
+        },
+        "PS2_SD_PLANETSCOPE": {
+            "id": "PS2_SD_PLANETSCOPE",
+            "name": "Dove-R Imager",
+            "acronym": "PS2.SD",
+            "family": "PlanetScope",
+            "type": "multispectral",
+            "platform_type": "satellite",
+            "platform": [
+                "PlanetScope"
+            ],
+            "operator": [
+                "Planet Labs PBC"
+            ],
+            "start_date": "2018-11-29",
+            "end_date": "2022-04-22",
+            "status": "retired",
+            "availability": "private",
+            "contributors": [
+                "https://github.com/OscarPellicer"
+            ],
+            "references": [
+                "https://planet.widen.net/s/vswqcrm9zw/planet-userdocumentation-psscene-productspec",
+                "https://docs.planet.com/data/imagery/planetscope/",
+                "https://doi.org/10.3133/ofr20211030D"
+            ],
+            "notes": "Second-generation PlanetScope sensor (Dove-R), a four-band frame imager with a butcher-block filter that places blue, green, red, and NIR stripes along track. Band limits follow Table 2-A of the PlanetScope Product Specifications (June 2026); centre wavelengths and bandwidths are derived from those limits. Planet gives the nadir GSD as 3.0-4.1 m depending on altitude, so no single per-band GSD is recorded; orthorectified products are resampled to 3 m. Planet states that the first PS2.SD satellites were launched in November 2018; the start date is Planet's only launch that month (Flock 3r on PSLV-C43). PS2.SD imagery is in the archive from March 2019 (sparsely) to the end date. Planet publishes relative spectral responses per satellite through its support site rather than as a single sensor-level table, so no SRF CSV is included.",
+            "data_links": [
+                "https://www.planet.com/explorer/",
+                "https://docs.planet.com/data/imagery/planetscope/"
+            ],
+            "extensions": {
+                "spectral": {
+                    "bands": {
+                        "BLUE": {
+                            "center_wavelength": 490.5,
+                            "bandwidth": 53,
+                            "band_description": "Blue",
+                            "common_name": "blue"
+                        },
+                        "GREEN": {
+                            "center_wavelength": 566.0,
+                            "bandwidth": 38,
+                            "band_description": "Green",
+                            "common_name": "green"
+                        },
+                        "RED": {
+                            "center_wavelength": 666.0,
+                            "bandwidth": 32,
+                            "band_description": "Red",
+                            "common_name": "red"
+                        },
+                        "NIR": {
+                            "center_wavelength": 867.0,
+                            "bandwidth": 42,
+                            "band_description": "Near infrared",
+                            "common_name": "nir08"
+                        }
+                    }
+                },
+                "imaging": {
+                    "swath_width": 24,
+                    "across_fov": 3.0,
+                    "along_fov": 2.0
+                }
+            },
+            "family_members": [
+                "PS2_PLANETSCOPE",
+                "PSB_SD_PLANETSCOPE"
+            ],
+            "platform_companions": []
+        },
+        "PSB_SD_PLANETSCOPE": {
+            "id": "PSB_SD_PLANETSCOPE",
+            "name": "SuperDove Imager",
+            "acronym": "PSB.SD",
+            "family": "PlanetScope",
+            "type": "multispectral",
+            "platform_type": "satellite",
+            "platform": [
+                "PlanetScope"
+            ],
+            "operator": [
+                "Planet Labs PBC"
+            ],
+            "start_date": "2020-03-15",
+            "status": "operational",
+            "availability": "private",
+            "contributors": [
+                "https://github.com/OscarPellicer"
+            ],
+            "references": [
+                "https://planet.widen.net/s/vswqcrm9zw/planet-userdocumentation-psscene-productspec",
+                "https://docs.planet.com/data/imagery/planetscope/",
+                "https://doi.org/10.3133/ofr20211030F"
+            ],
+            "notes": "Third-generation PlanetScope sensor (SuperDove), an eight-band frame imager with a butcher-block filter. All PlanetScope imagery acquired since 29 April 2022 comes from PSB.SD sensors. Band limits follow Table 2-A of the PlanetScope Product Specifications (June 2026); the Green (green II) lower limit, misprinted there, is 547 nm as on Planet's PlanetScope documentation page. Centre wavelengths and bandwidths are derived from the limits. Planet gives the nadir GSD as 3.7-4.2 m depending on altitude, so no single per-band GSD is recorded; orthorectified products are resampled to 3 m. Planet states that PSB.SD satellites started producing imagery in mid-March 2020 without giving a day, so the start date is nominal. Planet publishes relative spectral responses per satellite through its support site rather than as a single sensor-level table, so no SRF CSV is included.",
+            "data_links": [
+                "https://www.planet.com/explorer/",
+                "https://docs.planet.com/data/imagery/planetscope/"
+            ],
+            "extensions": {
+                "spectral": {
+                    "bands": {
+                        "COASTAL_BLUE": {
+                            "center_wavelength": 441.5,
+                            "bandwidth": 21,
+                            "band_description": "Coastal blue",
+                            "common_name": "coastal"
+                        },
+                        "BLUE": {
+                            "center_wavelength": 490.0,
+                            "bandwidth": 50,
+                            "band_description": "Blue",
+                            "common_name": "blue"
+                        },
+                        "GREEN_I": {
+                            "center_wavelength": 531.0,
+                            "bandwidth": 36,
+                            "band_description": "Green I",
+                            "common_name": "green05"
+                        },
+                        "GREEN": {
+                            "center_wavelength": 565.0,
+                            "bandwidth": 36,
+                            "band_description": "Green (green II)",
+                            "common_name": "green"
+                        },
+                        "YELLOW": {
+                            "center_wavelength": 610.0,
+                            "bandwidth": 20,
+                            "band_description": "Yellow",
+                            "common_name": "yellow"
+                        },
+                        "RED": {
+                            "center_wavelength": 665.0,
+                            "bandwidth": 30,
+                            "band_description": "Red",
+                            "common_name": "red"
+                        },
+                        "RED_EDGE": {
+                            "center_wavelength": 705.0,
+                            "bandwidth": 16,
+                            "band_description": "Red edge",
+                            "common_name": "rededge071"
+                        },
+                        "NIR": {
+                            "center_wavelength": 865.0,
+                            "bandwidth": 40,
+                            "band_description": "Near infrared",
+                            "common_name": "nir08"
+                        }
+                    }
+                },
+                "imaging": {
+                    "swath_width": 32.5,
+                    "across_fov": 4.0,
+                    "along_fov": 2.3
+                }
+            },
+            "family_members": [
+                "PS2_PLANETSCOPE",
+                "PS2_SD_PLANETSCOPE"
+            ],
+            "platform_companions": []
         },
         "REDEDGE3_MICASENSE": {
             "id": "REDEDGE3_MICASENSE",

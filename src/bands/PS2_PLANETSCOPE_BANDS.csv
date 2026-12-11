@@ -1,0 +1,5 @@
+band,center_wavelength,bandwidth,band_description,common_name
+BLUE,485,60,Blue,blue
+GREEN,545,90,Green,green
+RED,630,80,Red,red
+NIR,820,80,Near infrared,nir08
